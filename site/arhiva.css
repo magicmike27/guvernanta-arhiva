@@ -13,3 +13,9 @@
 .document-dialog.document-lipsa{height:fit-content}
 .document-lipsa .document-frame,.document-lipsa .pdf-viewer{display:none}
 .arhiva-banda{margin:48px 0 0;padding:14px 20px;background:#102343;color:#fff;font:600 15px/1.5 Inter,system-ui,sans-serif;text-align:center}
+.arhiva-banda{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:4px 14px}
+.arhiva-profiluri{display:flex;gap:4px}
+.arhiva-profiluri a{display:grid;place-items:center;width:44px;height:44px;color:inherit;border-radius:50%}
+.arhiva-profiluri a:hover{background:rgba(255,255,255,.14)}
+.arhiva-profiluri a:focus-visible{outline:2px solid #fff}
+.arhiva-profiluri svg{width:22px;height:22px;fill:currentColor}
