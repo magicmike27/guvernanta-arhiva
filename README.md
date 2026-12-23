@@ -26,7 +26,7 @@ Ai nevoie doar de [Python 3](https://www.python.org/downloads/).
 
 ## Publică propria copie
 
-`site/` este un site static. Îl poți încărca pe orice găzduire de fișiere statice, fără bază de date și fără server special.
+`site/` este un site static. Îl poți încărca pe orice găzduire de fișiere statice, fără bază de date și fără server special. Pașii, inclusiv varianta fără terminal, sunt în [REPORNESTE.md](REPORNESTE.md).
 
 ## Verifică dacă o copie este completă
 

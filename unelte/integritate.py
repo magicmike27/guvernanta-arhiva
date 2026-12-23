@@ -23,7 +23,7 @@ def calculeaza():
         p.relative_to(RADACINA).as_posix(): amprenta(p)
         for dosar in ("documente-mari", "site")
         for p in sorted((RADACINA / dosar).rglob("*"))
-        if p.is_file() and p.name != ".DS_Store"
+        if p.is_file() and p.name != ".DS_Store" and not p.name.startswith("._")  # fișiere create de macOS
     }
 
 
