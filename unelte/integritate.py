@@ -1,4 +1,4 @@
-"""Scrie sau verifică amprentele SHA-256 ale fișierelor din site/.
+"""Scrie sau verifică amprentele SHA-256 ale fișierelor din site/ și documente-mari/.
 
 Folosire: python3 unelte/integritate.py verifica | actualizeaza
 """
@@ -21,7 +21,8 @@ def amprenta(cale):
 def calculeaza():
     return {
         p.relative_to(RADACINA).as_posix(): amprenta(p)
-        for p in sorted((RADACINA / "site").rglob("*"))
+        for dosar in ("documente-mari", "site")
+        for p in sorted((RADACINA / dosar).rglob("*"))
         if p.is_file() and p.name != ".DS_Store"
     }
 

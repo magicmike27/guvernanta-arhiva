@@ -4,7 +4,7 @@ Copie independentă a datelor publice de pe guvernanta.gov.ro, platforma despre 
 
 Acesta nu este un site oficial al Guvernului României.
 
-**Stadiu:** site-ul și baza de date sunt recuperate din [Wayback Machine](https://web.archive.org/web/20261002083210/https://guvernanta.gov.ro/). Datele despre companii și persoane sunt cele din captura din 2 octombrie 2026 și pot fi depășite. Lipsesc deocamdată logourile companiilor și documentele: CV-uri, contracte de mandat și rapoarte de remunerare. Până când le adăugăm, site-ul spune la fiecare că nu este încă în arhivă.
+**Stadiu:** site-ul și baza de date sunt recuperate din [Wayback Machine](https://web.archive.org/web/20261002083210/https://guvernanta.gov.ro/). Datele despre companii și persoane sunt cele din captura din 2 octombrie 2026 și pot fi depășite. Documentele (CV-uri, contracte de mandat, rapoarte de remunerare) se adaugă în loturi, după verificare; nota din capul site-ului arată câte sunt publicate, iar la celelalte site-ul spune că nu sunt încă în arhivă. Lipsesc deocamdată logourile companiilor.
 
 Față de original, am scos stema și marcajul Guvernului, Google Analytics și Google Fonts, și am adăugat nota de arhivă independentă, cartonul „Gata mentenanța” de la intrare și banda cu semnătura. Baza de date nu a fost modificată.
 
@@ -20,6 +20,7 @@ Ai nevoie doar de [Python 3](https://www.python.org/downloads/).
 ## Salvează o copie
 
 - **Pe calculator:** descarcă ZIP-ul, ca mai sus.
+- **Fără internet:** documentele peste 25 MiB sunt în `documente-mari/`, fiindcă unele găzduiri nu le acceptă, iar site-ul le încarcă de pe GitHub. Ca să meargă și fără internet, verifică întâi copia, apoi copiază conținutul `documente-mari/` peste `site/`.
 - **Cu tot istoricul:** apasă **Code**, copiază adresa HTTPS și rulează `git clone --mirror ADRESA`.
 - **În contul tău de GitHub:** apasă **Fork**.
 
@@ -31,25 +32,26 @@ Ai nevoie doar de [Python 3](https://www.python.org/downloads/).
 
 `python3 unelte/integritate.py verifica`
 
-Comanda compară fiecare fișier din `site/` cu amprenta lui SHA-256 din `SHA256SUMS`. Arată fișierele lipsă, modificate sau adăugate față de lista din aceeași copie. Nu dovedește singură că lista este cea originală: pentru asta, compară `SHA256SUMS` cu cel din repo-ul inițial.
+Comanda compară fiecare fișier din `site/` și `documente-mari/` cu amprenta lui SHA-256 din `SHA256SUMS`. Arată fișierele lipsă, modificate sau adăugate față de lista din aceeași copie. Nu dovedește singură că lista este cea originală: pentru asta, compară `SHA256SUMS` cu cel din repo-ul inițial.
 
 ## De unde vin datele
 
-`SURSE.csv` notează, pentru fiecare fișier de date sau document, adresa de unde a fost luat, data descărcării și modificările făcute.
+`SURSE.csv` notează, pentru fiecare fișier de date al site-ului (documentele sunt în `DOCUMENTE.csv`), adresa de unde a fost luat, data descărcării și modificările făcute.
 
 ## Documente identice și documente cu date personale mascate
 
 - **Documentele fără date private** se publică identice cu originalul, octet cu octet.
 - **Documentele cu CNP, serie de buletin, adresă de domiciliu sau telefon personal** se publică în copii în care doar aceste date sunt acoperite vizibil. Site-ul afișează la ele mențiunea „Date personale mascate”. Restul conținutului nu se schimbă.
+- **Documentele cu date deja acoperite în original:** Guvernul acoperise vizual unele date, dar ele se puteau citi din fișier. În copie am scos doar datele ascunse; pagina arată la fel ca originalul.
 
-La publicarea documentelor, `DOCUMENTE.csv` va avea pentru fiecare starea, data descărcării, amprenta SHA-256 a originalului și amprenta fișierului publicat. La documentele identice, cele două amprente sunt egale. La cele mascate, lista arată tipul de date acoperite, fără valori și fără adresa originalului. Aceeași listă se vede pe pagina `mascate.html` a site-ului.
+`DOCUMENTE.csv` are pentru fiecare starea, data descărcării, amprenta SHA-256 a originalului și amprenta fișierului publicat. La documentele identice, cele două amprente sunt egale. La cele mascate, lista arată tipul de date acoperite, fără valori și fără adresa originalului. Aceeași listă se vede pe pagina `mascate.html` a site-ului.
 
 Baza de date este în `site/data/registry.json`, iar topul financiar în `site/top_companii.json`.
 
 ## Dacă adaugi date
 
 1. Folosește numai surse publice și trece fiecare fișier în `SURSE.csv`.
-2. Nu modifica documentele, cu o singură excepție: maschează vizibil CNP-ul, seria de buletin, adresa de domiciliu și telefonul personal **înainte** de primul commit. Ce ajunge în istoricul Git rămâne accesibil și după ștergere.
+2. Nu modifica documentele, cu o excepție: maschează vizibil CNP-ul, seria de buletin, adresa de domiciliu și telefonul personal și scoate datele rămase sub o acoperire **înainte** de primul commit. Ce ajunge în istoricul Git rămâne accesibil și după ștergere.
 3. Folosește `unelte/adauga_documente.py`, care verifică amprentele și scrie listele.
 4. Rulează `python3 unelte/integritate.py actualizeaza`.
 

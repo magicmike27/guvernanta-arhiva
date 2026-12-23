@@ -8,6 +8,9 @@ APROBATE.txt: câte o cale pe linie; aceste documente se copiază neschimbate.
 MASCATE.csv: cale, tip_date (tipuri separate prin "; ", niciodată valori).
 COPII_MASCATE: folderul cu copiile mascate, la aceleași căi ca originalele.
 
+Fișierele peste 25 MiB ajung în documente-mari/, nu în site/, fiindcă unele
+găzduiri statice (de exemplu Cloudflare Pages) le refuză. Site-ul le ia de acolo.
+
 Orice problemă oprește totul înainte să se copieze ceva. Rezultatul este
 DOCUMENTE.csv (toate documentele) și site/documente.json, citit de site.
 """
@@ -21,7 +24,9 @@ from integritate import RADACINA, amprenta
 
 PREFIX = "CUI_Documente_Companii_Stat/"
 MAXIM = 100 * 1024 * 1024  # GitHub refuză fișierele mai mari
-TIPURI = {"CNP", "serie de buletin", "adresă de domiciliu", "telefon personal"}
+MAXIM_SITE = 25 * 1024 * 1024  # Cloudflare Pages refuză fișierele mai mari
+TIPURI = {"CNP", "serie de buletin", "adresă de domiciliu", "telefon personal",
+          "date deja acoperite în original"}  # ascunse vizual de Guvern, dar rămase în fișier
 CAMPURI = ["cale", "stare", "tip_date", "sha256_original", "sha256_publicat", "url_sursa", "data"]
 
 
@@ -38,10 +43,10 @@ def cai_din_registru(nod):
     return set().union(*map(cai_din_registru, nod)) if hasattr(nod, "__iter__") else set()
 
 
-def scrie_json(publicate, mascate):
+def scrie_json(publicate, mari, mascate):
     registru = json.loads((RADACINA / "site/data/registry.json").read_text(encoding="utf-8"))
     total = cai_din_registru(registru)
-    continut = {"total": len(total), "publicate": publicate, "mascate": mascate}
+    continut = {"total": len(total), "publicate": publicate, "mari": mari, "mascate": mascate}
     (RADACINA / "site" / "documente.json").write_bytes(
         (json.dumps(continut, ensure_ascii=False, indent=1) + "\n").encode("utf-8"))
 
@@ -97,7 +102,9 @@ def main():
     lista = RADACINA / "DOCUMENTE.csv"
     publicate = citeste_csv(lista) if lista.exists() else {}
     for cale, (fisier, rand) in noi.items():
-        destinatie = RADACINA / "site" / cale
+        mare = fisier.stat().st_size > MAXIM_SITE
+        destinatie = RADACINA / ("documente-mari" if mare else "site") / cale
+        (RADACINA / ("site" if mare else "documente-mari") / cale).unlink(missing_ok=True)
         destinatie.parent.mkdir(parents=True, exist_ok=True)
         shutil.copyfile(fisier, destinatie)
         if amprenta(destinatie) != rand["sha256_publicat"]:
@@ -114,7 +121,8 @@ def main():
          "sha256_original": r["sha256_original"], "sha256_publicat": r["sha256_publicat"]}
         for r in ordonate if r["tip_date"]
     ]
-    scrie_json([r["cale"] for r in ordonate], json_mascate)
+    mari = [r["cale"] for r in ordonate if (RADACINA / "documente-mari" / r["cale"]).is_file()]
+    scrie_json([r["cale"] for r in ordonate], mari, json_mascate)
     print(f"{len(aprobate)} documente identice și {len(mascate)} mascate adăugate. "
           "Rulează acum integritate.py actualizeaza.")
     return 0

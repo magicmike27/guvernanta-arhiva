@@ -41,10 +41,13 @@
     }).catch(() => { stare.textContent = "Lista nu a putut fi încărcată."; });
   }
 
+  // Fișierele peste 25 MiB nu încap pe unele găzduiri: le luăm din repo, dacă nu sunt lângă site.
+  const DOCUMENTE_MARI = "https://raw.githubusercontent.com/magicmike27/guvernanta-arhiva/main/documente-mari/";
+
   if (typeof openDocument !== "function") return;
   const deschide = openDocument;
   let cerere = 0;
-  openDocument = (url, titlu) => {
+  openDocument = async (url, titlu) => {
     const aceasta = ++cerere;
     const dialog = document.getElementById("documentDialog");
     dialog.classList.remove("document-lipsa");
@@ -69,6 +72,10 @@
       const d = mascate.find(x => alDocumentului(x.cale));
       if (d) arata(`Date personale mascate: ${d.tip_date.join(", ")}.`, true);
     }).catch(() => { if (aceasta === cerere) arata("Nu am putut verifica starea documentului în arhivă."); });
-    return deschide(url, titlu);
+    const mare = await arhiva.then(({ mari }) => mari.find(alDocumentului)).catch(() => {});
+    if (mare && !(await fetch(url, { method: "HEAD" }).catch(() => ({}))).ok) {
+      url = DOCUMENTE_MARI + mare.split("/").map(encodeURIComponent).join("/");
+    }
+    if (aceasta === cerere) return deschide(url, titlu);
   };
 })();
