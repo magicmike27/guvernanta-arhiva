@@ -6,6 +6,9 @@
   });
   arhiva.catch(() => {});
 
+  // Fișierele peste 25 MiB nu încap pe unele găzduiri: le luăm din repo, dacă nu sunt lângă site.
+  const DOCUMENTE_MARI = "https://raw.githubusercontent.com/magicmike27/guvernanta-arhiva/main/documente-mari/";
+
   const text = (parinte, eticheta, continut) => {
     const el = document.createElement(eticheta);
     el.textContent = continut;
@@ -15,34 +18,35 @@
 
   const nota = document.querySelector(".arhiva-nota");
   if (nota) {
-    arhiva.then(({ total, publicate }) => {
+    arhiva.then(({ total, publicate, companii = [] }) => {
       const numar = n => n.toLocaleString("ro-RO");
       const stare = publicate.length === total ? `Toate cele ${numar(total)} de documente sunt publicate.`
         : publicate.length ? `Documente publicate: ${numar(publicate.length)} din ${numar(total)}. Restul urmează după recuperare și verificare.`
           : `Cele ${numar(total)} de documente urmează după recuperare și verificare.`;
-      text(nota, "span", stare).className = "arhiva-stare";
+      const inPlus = companii.length ? ` În plus, ${numar(companii.length)} de documente luate de pe site-urile companiilor.` : "";
+      text(nota, "span", stare + inPlus).className = "arhiva-stare";
     }).catch(() => {});
   }
 
   const tabel = document.getElementById("documenteMascate");
   if (tabel) {
     const stare = document.getElementById("documenteMascateStare");
-    arhiva.then(({ mascate }) => {
+    arhiva.then(({ mascate: platforma, companii = [] }) => {
+      const mascate = [...platforma, ...companii.filter(d => d.tip_date.length)];
       stare.textContent = mascate.length ? `Documente mascate: ${mascate.length}` : "Niciun document mascat nu este publicat deocamdată.";
       tabel.hidden = !mascate.length;
       for (const d of mascate) {
         const rand = tabel.tBodies[0].insertRow();
-        const legatura = text(rand.insertCell(), "a", d.cale.split("/").slice(1).join("/"));
-        legatura.href = d.cale.split("/").map(encodeURIComponent).join("/");
+        const celula = rand.insertCell();
+        const legatura = text(celula, "a", d.cale.split("/").slice(1).join("/"));
+        legatura.href = (d.mare ? DOCUMENTE_MARI : "") + d.cale.split("/").map(encodeURIComponent).join("/");
+        if (d.pentru) text(celula, "small", " (de pe site-ul companiei)");
         rand.insertCell().textContent = d.tip_date.join(", ");
         text(rand.insertCell(), "code", d.sha256_original);
         text(rand.insertCell(), "code", d.sha256_publicat);
       }
     }).catch(() => { stare.textContent = "Lista nu a putut fi încărcată."; });
   }
-
-  // Fișierele peste 25 MiB nu încap pe unele găzduiri: le luăm din repo, dacă nu sunt lângă site.
-  const DOCUMENTE_MARI = "https://raw.githubusercontent.com/magicmike27/guvernanta-arhiva/main/documente-mari/";
 
   if (typeof openDocument !== "function") return;
   const deschide = openDocument;
@@ -62,17 +66,37 @@
       if (cuLista) { p.append(" "); text(p, "a", "Vezi lista și amprentele").href = "mascate.html"; }
       document.getElementById("documentDialogTitle").after(p);
     };
-    arhiva.then(({ publicate, mascate }) => {
+    arhiva.then(({ publicate, mascate, companii = [] }) => {
       if (aceasta !== cerere) return;
+      const alCompaniei = companii.find(x => alDocumentului(x.cale));
+      if (alCompaniei) {
+        arata("Luat de pe site-ul companiei, nu de pe guvernanta.gov.ro. Poate fi altă versiune."
+          + (alCompaniei.tip_date.length ? ` Date personale mascate: ${alCompaniei.tip_date.join(", ")}.` : ""), alCompaniei.tip_date.length > 0);
+        return;
+      }
       if (!publicate.some(alDocumentului)) {
         dialog.classList.add("document-lipsa");
         arata("Documentul nu este încă în arhivă. Îl publicăm după ce îl recuperăm și îl verificăm.");
+        const gasite = companii.filter(x => x.pentru.some(alDocumentului));
+        if (gasite.length) {
+          const p = document.getElementById("documentNota");
+          text(p, "strong", " Pe site-ul companiei am găsit documente care ar putea corespunde, poate în altă versiune:");
+          const lista = document.createElement("ul");
+          for (const x of gasite) {
+            const nume = x.cale.split("/").pop().replace(/-[0-9a-f]{8}\.pdf$/i, "").replace(/[-_]+/g, " ").trim();
+            const buton = text(text(lista, "li", ""), "button", /^[0-9a-f]{16,}$/i.test(nume) ? titlu || "Document" : nume);
+            buton.type = "button";
+            buton.addEventListener("click", () => openDocument(x.cale.split("/").map(encodeURIComponent).join("/"), buton.textContent));
+          }
+          p.append(lista);
+        }
         return;
       }
       const d = mascate.find(x => alDocumentului(x.cale));
       if (d) arata(`Date personale mascate: ${d.tip_date.join(", ")}.`, true);
     }).catch(() => { if (aceasta === cerere) arata("Nu am putut verifica starea documentului în arhivă."); });
-    const mare = await arhiva.then(({ mari }) => mari.find(alDocumentului)).catch(() => {});
+    const mare = await arhiva.then(({ mari, companii = [] }) =>
+      [...mari, ...companii.filter(x => x.mare).map(x => x.cale)].find(alDocumentului)).catch(() => {});
     if (mare && !(await fetch(url, { method: "HEAD" }).catch(() => ({}))).ok) {
       url = DOCUMENTE_MARI + mare.split("/").map(encodeURIComponent).join("/");
     }

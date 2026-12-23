@@ -47,7 +47,10 @@ def scrie_json(publicate, mari, mascate):
     registru = json.loads((RADACINA / "site/data/registry.json").read_text(encoding="utf-8"))
     total = cai_din_registru(registru)
     continut = {"total": len(total), "publicate": publicate, "mari": mari, "mascate": mascate}
-    (RADACINA / "site" / "documente.json").write_bytes(
+    fisier = RADACINA / "site" / "documente.json"
+    if fisier.exists():  # lista scrisă de adauga_surse_companii.py
+        continut["companii"] = json.loads(fisier.read_text(encoding="utf-8")).get("companii", [])
+    fisier.write_bytes(
         (json.dumps(continut, ensure_ascii=False, indent=1) + "\n").encode("utf-8"))
 
 

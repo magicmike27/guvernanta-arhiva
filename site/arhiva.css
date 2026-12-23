@@ -19,3 +19,5 @@
 .arhiva-profiluri a:hover{background:rgba(255,255,255,.14)}
 .arhiva-profiluri a:focus-visible{outline:2px solid #fff}
 .arhiva-profiluri svg{width:22px;height:22px;fill:currentColor}
+.document-nota ul{margin:.4rem 0 0;padding-left:1.2rem;max-height:9rem;overflow:auto}
+.document-nota li button{padding:.15rem 0;border:0;background:none;color:inherit;font:inherit;text-align:left;text-decoration:underline;cursor:pointer}

@@ -36,7 +36,7 @@ Comanda compară fiecare fișier din `site/` și `documente-mari/` cu amprenta l
 
 ## De unde vin datele
 
-`SURSE.csv` notează, pentru fiecare fișier de date al site-ului (documentele sunt în `DOCUMENTE.csv`), adresa de unde a fost luat, data descărcării și modificările făcute.
+`SURSE.csv` notează, pentru fiecare fișier de date al site-ului (documentele sunt în `DOCUMENTE.csv` și `DOCUMENTE-COMPANII.csv`), adresa de unde a fost luat, data descărcării și modificările făcute.
 
 `LOGOURI.csv` arată, pentru fiecare logo, pagina de unde a fost luat și modificările făcute (de exemplu, conversia în PNG). `sha256_imagine` este amprenta imaginii înainte de publicare, iar `sha256_publicat` este amprenta fișierului din repo. Ele diferă, pentru că la salvare fișierul a primit o etichetă de proveniență (C2PA), care nu schimbă imaginea.
 
@@ -44,9 +44,13 @@ Comanda compară fiecare fișier din `site/` și `documente-mari/` cu amprenta l
 
 - **Documentele fără date private** se publică identice cu originalul, octet cu octet.
 - **Documentele cu CNP, serie de buletin, adresă de domiciliu sau telefon personal** se publică în copii în care doar aceste date sunt acoperite vizibil. Site-ul afișează la ele mențiunea „Date personale mascate”. Restul conținutului nu se schimbă.
-- **Documentele cu date deja acoperite în original:** Guvernul acoperise vizual unele date, dar ele se puteau citi din fișier. În copie am scos doar datele ascunse; pagina arată la fel ca originalul.
+- **Documentele cu date deja acoperite în original:** Guvernul sau compania acoperise vizual unele date, dar ele se puteau citi din fișier. În copie am scos doar datele ascunse; pagina arată la fel ca originalul.
 
 `DOCUMENTE.csv` are pentru fiecare starea, data descărcării, amprenta SHA-256 a originalului și amprenta fișierului publicat. La documentele identice, cele două amprente sunt egale. La cele mascate, lista arată tipul de date acoperite, fără valori și fără adresa originalului. Aceeași listă se vede pe pagina `mascate.html` a site-ului.
+
+## Documente luate de pe site-urile companiilor
+
+Când un document de pe platformă nu este încă recuperat, am căutat documente pe site-ul oficial al companiei. Cele găsite sunt în `documente-companii/`, separat de cele de pe platformă, și **pot fi alte versiuni sau din alți ani**. Site-ul le arată doar când documentul de pe platformă lipsește, cu această mențiune, și nu le numără printre documentele platformei. `DOCUMENTE-COMPANII.csv` are pentru fiecare documentul de pe platformă căruia ar putea să-i corespundă, sursa și amprentele. Pentru ele se aplică aceleași reguli de mascare, iar scriptul este `unelte/adauga_surse_companii.py`.
 
 Baza de date este în `site/data/registry.json`, iar topul financiar în `site/top_companii.json`.
 
