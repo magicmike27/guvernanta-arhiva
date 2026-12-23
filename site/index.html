@@ -26,9 +26,11 @@
 <link rel="stylesheet" href="arhiva.css">
 <link rel="stylesheet" href="intro.css">
 <script>
-/* Cartonul apare o dată pe vizită. Linkurile directe și animațiile reduse intră direct în site. */
+/* Cartonul apare o dată pe vizită. Linkurile directe și animațiile reduse intră direct în site.
+   Parametrii adăugați de rețele, ca fbclid, nu contează ca link direct. */
 (function(){var vazut=false;try{vazut=sessionStorage.getItem("introVazut")}catch(e){}
-if(!vazut&&!location.search&&!location.hash&&!matchMedia("(prefers-reduced-motion: reduce)").matches)document.documentElement.classList.add("cu-intro")})();
+var p=new URLSearchParams(location.search),direct=p.has("tab")||p.has("person")||location.hash;
+if(!vazut&&!direct&&!matchMedia("(prefers-reduced-motion: reduce)").matches)document.documentElement.classList.add("cu-intro")})();
 </script></head>
 <body>
 <section class="intro" aria-label="Mentenanță">
