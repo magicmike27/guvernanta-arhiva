@@ -9,7 +9,7 @@ MASCATE.csv: cale, tip_date (tipuri separate prin "; ", niciodată valori).
 COPII_MASCATE: folderul cu copiile mascate, la aceleași căi ca originalele.
 
 Orice problemă oprește totul înainte să se copieze ceva. Rezultatul este
-DOCUMENTE.csv (toate documentele) și site/documente-mascate.json.
+DOCUMENTE.csv (toate documentele) și site/documente.json, citit de site.
 """
 import csv
 import json
@@ -28,6 +28,22 @@ CAMPURI = ["cale", "stare", "tip_date", "sha256_original", "sha256_publicat", "u
 def citeste_csv(cale):
     with open(cale, encoding="utf-8", newline="") as f:
         return {r["cale"]: r for r in csv.DictReader(f)}
+
+
+def cai_din_registru(nod):
+    if isinstance(nod, dict):
+        nod = nod.values()
+    if isinstance(nod, str):
+        return {nod} if nod.startswith(PREFIX) and Path(nod).suffix else set()
+    return set().union(*map(cai_din_registru, nod)) if hasattr(nod, "__iter__") else set()
+
+
+def scrie_json(publicate, mascate):
+    registru = json.loads((RADACINA / "site/data/registry.json").read_text(encoding="utf-8"))
+    total = cai_din_registru(registru)
+    continut = {"total": len(total), "publicate": publicate, "mascate": mascate}
+    (RADACINA / "site" / "documente.json").write_bytes(
+        (json.dumps(continut, ensure_ascii=False, indent=1) + "\n").encode("utf-8"))
 
 
 def main():
@@ -98,8 +114,7 @@ def main():
          "sha256_original": r["sha256_original"], "sha256_publicat": r["sha256_publicat"]}
         for r in ordonate if r["tip_date"]
     ]
-    (RADACINA / "site" / "documente-mascate.json").write_bytes(
-        (json.dumps(json_mascate, ensure_ascii=False, indent=1) + "\n").encode("utf-8"))
+    scrie_json([r["cale"] for r in ordonate], json_mascate)
     print(f"{len(aprobate)} documente identice și {len(mascate)} mascate adăugate. "
           "Rulează acum integritate.py actualizeaza.")
     return 0

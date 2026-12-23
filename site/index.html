@@ -17,8 +17,22 @@
   
   
   <link rel="stylesheet" href="styles.css?v=20260922-1" />
-<link rel="stylesheet" href="arhiva.css"></head>
-<body><aside class="arhiva-nota"><strong>Arhivă independentă, nu este un site oficial.</strong> Datele au fost publicate de Guvernul României pe guvernanta.gov.ro și recuperate din <a href="https://web.archive.org/web/20261002083210/https://guvernanta.gov.ro/">Wayback Machine</a>, din captura din 2 octombrie 2026. Pot fi depășite.</aside>
+<link rel="stylesheet" href="arhiva.css">
+<link rel="stylesheet" href="intro.css">
+<script>
+/* Cartonul apare o dată pe vizită. Linkurile directe și animațiile reduse intră direct în site. */
+(function(){var vazut=false;try{vazut=sessionStorage.getItem("introVazut")}catch(e){}
+if(!vazut&&!location.search&&!location.hash&&!matchMedia("(prefers-reduced-motion: reduce)").matches)document.documentElement.classList.add("cu-intro")})();
+</script></head>
+<body>
+<section class="intro" aria-label="Mentenanță">
+  <button class="intro-carton" type="button" aria-label="Arhivă independentă, nu este site-ul Guvernului. Site aflat temporar în mentenanță. Dezlipește cartonul.">
+    <span class="intro-spate" aria-hidden="true"><span class="intro-titlu">Gata mentenanța</span></span>
+    <span class="intro-fata" aria-hidden="true"><span class="intro-eticheta">Arhivă independentă, nu este site-ul Guvernului</span><span class="intro-titlu">Site aflat temporar în mentenanță</span></span>
+    <svg class="intro-colt" aria-hidden="true"><defs><linearGradient id="introLumina" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#aebccb"/><stop offset=".16" stop-color="#e6edf4"/><stop offset=".34" stop-color="#fff"/><stop offset=".62" stop-color="#eaf0f6"/><stop offset="1" stop-color="#d3dde8"/></linearGradient><filter id="introNeclar" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="9"/></filter></defs><path id="introUmbra" fill="#102343" fill-opacity=".3" filter="url(#introNeclar)" transform="translate(-3 8)"/><path id="introFoaie" fill="url(#introLumina)"/></svg>
+  </button>
+  <a class="intro-direct" href="?tab=institutions">Intră direct pe site</a>
+</section><aside class="arhiva-nota"><strong>Arhivă independentă, nu este un site oficial.</strong> Datele au fost publicate de Guvernul României pe guvernanta.gov.ro și recuperate din <a href="https://web.archive.org/web/20261002083210/https://guvernanta.gov.ro/">Wayback Machine</a>, din captura din 2 octombrie 2026. Pot fi depășite.</aside>
   <main class="shell">
     <section class="content">
       <header class="page-head">
@@ -91,7 +105,7 @@
         <a href="https://gov.ro/ro/conditii-legale">Condiții legale</a>
       </nav>
     </footer>
-  </main>
+  </main><div class="arhiva-banda">Site făcut cu încăpățânare de Rareș N. Antal</div>
 
   <dialog id="institutionDialog" aria-labelledby="dialogTitle">
     <button class="dialog-close" id="dialogClose" aria-label="Închide">×</button>
@@ -126,5 +140,5 @@
   </dialog>
 
   <script src="app.js?v=20260928-1" defer></script><script src="arhiva.js" defer></script>
-</body>
+<script src="intro.js" onerror="document.documentElement.classList.remove('cu-intro')"></script></body>
 </html>

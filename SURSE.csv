@@ -16,3 +16,6 @@ site/vendor/pdfjs/,https://www.npmjs.com/package/pdfjs-dist,2026-12-23,"vizualiz
 site/vendor/inter/,https://www.npmjs.com/package/@fontsource-variable/inter,2026-12-23,"font, licență OFL-1.1"
 site/arhiva.js,,2026-12-23,adăugat de arhivă: mențiunea „Date personale mascate”
 site/mascate.html,,2026-12-23,adăugat de arhivă: lista documentelor mascate
+site/intro.js,https://guvernanta.gov.ro/,2026-12-23,"adăugat de arhivă: cartonul de mentenanță văzut pe site-ul oficial, refăcut fără siglă și cu mențiunea de arhivă independentă"
+site/404.html,,2026-12-23,adăugat de arhivă: mesaj pentru paginile și documentele lipsă
+site/previzualizare.png,,2026-12-23,adăugat de arhivă: imaginea pentru rețelele sociale
