@@ -4,7 +4,7 @@ Copie independentă a datelor publice de pe guvernanta.gov.ro, platforma despre 
 
 Acesta nu este un site oficial al Guvernului României.
 
-**Stadiu:** site-ul și baza de date sunt recuperate din [Wayback Machine](https://web.archive.org/web/20261002083210/https://guvernanta.gov.ro/). Datele despre companii și persoane sunt cele din captura din 2 octombrie 2026 și pot fi depășite. Documentele (CV-uri, contracte de mandat, rapoarte de remunerare) se adaugă în loturi, după verificare; nota din capul site-ului arată câte sunt publicate, iar la celelalte site-ul spune că nu sunt încă în arhivă. Lipsesc deocamdată logourile companiilor.
+**Stadiu:** site-ul și baza de date sunt recuperate din [Wayback Machine](https://web.archive.org/web/20261002083210/https://guvernanta.gov.ro/). Datele despre companii și persoane sunt cele din captura din 2 octombrie 2026 și pot fi depășite. Documentele (CV-uri, contracte de mandat, rapoarte de remunerare) se adaugă în loturi, după verificare; nota din capul site-ului arată câte sunt publicate, iar la celelalte site-ul spune că nu sunt încă în arhivă. Logourile nu mai erau disponibile pe guvernanta.gov.ro, așa că le-am luat de pe site-urile oficiale ale companiilor. Pot diferi de cele folosite de Guvern. Unde lipsește un logo, site-ul arată inițialele companiei.
 
 Față de original, am scos stema și marcajul Guvernului, Google Analytics și Google Fonts, și am adăugat nota de arhivă independentă, cartonul „Gata mentenanța” de la intrare și banda cu semnătura. Baza de date nu a fost modificată.
 
@@ -38,6 +38,8 @@ Comanda compară fiecare fișier din `site/` și `documente-mari/` cu amprenta l
 
 `SURSE.csv` notează, pentru fiecare fișier de date al site-ului (documentele sunt în `DOCUMENTE.csv`), adresa de unde a fost luat, data descărcării și modificările făcute.
 
+`LOGOURI.csv` arată, pentru fiecare logo, pagina de unde a fost luat și modificările făcute (de exemplu, conversia în PNG). `sha256_imagine` este amprenta imaginii înainte de publicare, iar `sha256_publicat` este amprenta fișierului din repo. Ele diferă, pentru că la salvare fișierul a primit o etichetă de proveniență (C2PA), care nu schimbă imaginea.
+
 ## Documente identice și documente cu date personale mascate
 
 - **Documentele fără date private** se publică identice cu originalul, octet cu octet.
@@ -57,4 +59,4 @@ Baza de date este în `site/data/registry.json`, iar topul financiar în `site/t
 
 ## Licență
 
-Instrucțiunile și uneltele din acest repo sunt sub licența MIT (vezi `LICENSE`). Fontul Inter și PDF.js au licențele lor, în `site/vendor/`. Licența MIT nu acoperă codul original al site-ului, documentele și datele arhivate, care rămân sub regimul sursei lor.
+Instrucțiunile și uneltele din acest repo sunt sub licența MIT (vezi `LICENSE`). Fontul Inter și PDF.js au licențele lor, în `site/vendor/`. Licența MIT nu acoperă codul original al site-ului, documentele, logourile și datele arhivate, care rămân sub regimul sursei lor.
