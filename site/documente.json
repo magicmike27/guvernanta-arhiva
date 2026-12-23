@@ -38,6 +38,7 @@
   "CUI_Documente_Companii_Stat/11054529/CV_Marian_Marius_Chiper.pdf",
   "CUI_Documente_Companii_Stat/11054529/CV_Marian_Zamfir.pdf",
   "CUI_Documente_Companii_Stat/11054529/CV_Mihaela_Mocanu.pdf",
+  "CUI_Documente_Companii_Stat/11054529/Contract Mandat/CM_Template_CA.docx",
   "CUI_Documente_Companii_Stat/11054529/Contract Mandat/CM_Template_DG.pdf",
   "CUI_Documente_Companii_Stat/11054529/RAR_CNCF_CFR.pdf",
   "CUI_Documente_Companii_Stat/11054545/CM/AA1_CM_Gabriel_Popa.pdf",
@@ -202,6 +203,7 @@
   "CUI_Documente_Companii_Stat/11945506/CV_Iuliana_Musat_Redacted.pdf",
   "CUI_Documente_Companii_Stat/11945506/CV_Mugurel_Serban_Redacted.pdf",
   "CUI_Documente_Companii_Stat/11945506/Contract mandat/CM_Template_CA.pdf",
+  "CUI_Documente_Companii_Stat/11945506/Contract mandat/CM_Template_DG.docx",
   "CUI_Documente_Companii_Stat/12397185/CV_Anca_Mitu.pdf",
   "CUI_Documente_Companii_Stat/12397185/CV_Constanta_Coman.pdf",
   "CUI_Documente_Companii_Stat/12397185/CV_Ioana_Maria_Tira.pdf",
@@ -471,14 +473,854 @@
   "CUI_Documente_Companii_Stat/14373832/CM/CM_ Viorel_Salvador_Caragea-redacted.pdf",
   "CUI_Documente_Companii_Stat/14373832/CM/CM_Carmen_Ochian-redacted.pdf",
   "CUI_Documente_Companii_Stat/14373832/CM/CM_Cornelia_Nastase-redacted.pdf",
-  "CUI_Documente_Companii_Stat/14373832/CM/CM_Dumitru_Mischie_Redacted.pdf"
+  "CUI_Documente_Companii_Stat/14373832/CM/CM_Dumitru_Mischie_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/14373832/CM/CM_Mihaela_Cotiga_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/14373832/CM/CM_Ovidiu_Neacsu_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/14373832/CV_ Viorel_Salvador_Caragea.pdf",
+  "CUI_Documente_Companii_Stat/14373832/CV_Carmen_Ochian.pdf",
+  "CUI_Documente_Companii_Stat/14373832/CV_Mihaela_Cotiga.pdf",
+  "CUI_Documente_Companii_Stat/14373832/CV_Mischie_Dumitru.pdf",
+  "CUI_Documente_Companii_Stat/14373832/CV_Nastase_Cornelia.pdf",
+  "CUI_Documente_Companii_Stat/14373832/RAR_SADU.pdf",
+  "CUI_Documente_Companii_Stat/14423850/CM/AA1_Aurelia_Vaduva.pdf",
+  "CUI_Documente_Companii_Stat/14423850/CM/AA1_CM_Aurelia_Vaduva.pdf",
+  "CUI_Documente_Companii_Stat/14423850/CM/AA1_CM_Mihai_Rafu.pdf",
+  "CUI_Documente_Companii_Stat/14423850/CM/AA_CM_Mihai_Rafiu.pdf",
+  "CUI_Documente_Companii_Stat/14423850/CM/CM_Aurelia_Vaduva.pdf",
+  "CUI_Documente_Companii_Stat/14423850/CM/CM_Ion_Popescu.pdf",
+  "CUI_Documente_Companii_Stat/14423850/CM/CM_Mihai_Rafiu.pdf",
+  "CUI_Documente_Companii_Stat/14423850/CM/CM_Template_CA.pdf",
+  "CUI_Documente_Companii_Stat/14423850/CV-Ion-Daniel-Popescu_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/14423850/CV_Aurelia_Vaduva.pdf",
+  "CUI_Documente_Companii_Stat/14423850/CV_Dan_Puricescu_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/14423850/CV_Dumitru_Chirita (1)_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/14423850/CV_Mihaela_Maria_Bardas.pdf",
+  "CUI_Documente_Companii_Stat/14423850/CV_Mihai_Rafiu_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/14423850/RAR_UMB_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/14469423/CM/CM_Ciprian_Bozian.pdf",
+  "CUI_Documente_Companii_Stat/14469423/CM/CM_Gabriel_Radu.pdf",
+  "CUI_Documente_Companii_Stat/14469423/CM/CM_Ioan_Barsan.pdf",
+  "CUI_Documente_Companii_Stat/14469423/CM/CM_Marius_Cristian_Sava.pdf",
+  "CUI_Documente_Companii_Stat/14469423/CV_Ciprian_Bozian_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/14469423/CV_Gabriel_Radu_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/14469423/CV_Ioan_Barsan_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/14469423/CV_Marius_Cristian_Sava.pdf",
+  "CUI_Documente_Companii_Stat/14531223/CV_Andreea_Elena_Petru_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/14531223/CV_Andrei_Cristian_Nicolaescu_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/14531223/CV_Brie_Olimpiu_Mihail_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/14531223/CV_Chifelea_Marin_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/14531223/Contract de mandat/CM_Andreea_Elena_Petru_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/14531223/Contract de mandat/CM_Andrei_Cristian_Nicolaescu_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/14531223/Contract de mandat/CM_Brie_Olimpiu_Mihail_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/14531223/Contract de mandat/CM_Chifelea_Marin_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/14531223/RAR_METROM.pdf",
+  "CUI_Documente_Companii_Stat/14814475/CM/CM_Ecaterina_Paun_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/14814475/CM/CM_Gabriel_Giorgian_Giorgi_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/14814475/CM/CM_Georgiana_Popescu_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/14814475/CM/CM_Ioana_Talau_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/14814475/CM/CM_Robert_Ciprian_Guta_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/14814475/CV_Ecaterina_Paun.pdf",
+  "CUI_Documente_Companii_Stat/14814475/CV_Gabriel_Giorgian_Giorgi.pdf",
+  "CUI_Documente_Companii_Stat/14814475/CV_Georgiana_Popescu.pdf",
+  "CUI_Documente_Companii_Stat/14814475/CV_Ioana_Talau_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/14814475/CV_Robert_Ciprian_Guta.pdf",
+  "CUI_Documente_Companii_Stat/14814475/RAPORT_MEDSERV_TRIM1_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/14814483/CM/CM_Template_CA.pdf",
+  "CUI_Documente_Companii_Stat/14814483/CM/CM_Template_DG.pdf",
+  "CUI_Documente_Companii_Stat/14814483/CV_Adela_Brinzan_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/14814483/CV_Dorina_Jianu_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/14814483/CV_Iustin_Mota_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/14814483/CV_Oprea_Dumitru_Oprea.pdf",
+  "CUI_Documente_Companii_Stat/14814483/RAR_MINPREST_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/14893410/CV_Adrian_Olteanu.pdf",
+  "CUI_Documente_Companii_Stat/14893410/CV_George_Adrian_Turmac.pdf",
+  "CUI_Documente_Companii_Stat/14893410/CV_Nelu_Vasile_Barbu.pdf",
+  "CUI_Documente_Companii_Stat/14893410/CV_Osman_Akan.pdf",
+  "CUI_Documente_Companii_Stat/14893410/CV_Vlad_Sacareanu.pdf",
+  "CUI_Documente_Companii_Stat/14893410/Contract de Mandat/CM_Template_CA.pdf",
+  "CUI_Documente_Companii_Stat/14893410/RAR_PALATCFR.pdf",
+  "CUI_Documente_Companii_Stat/14923006/CONTRACTE DE MANDAT/CM_Alexandru_Cosmin_Gheorghe.pdf",
+  "CUI_Documente_Companii_Stat/14923006/CONTRACTE DE MANDAT/CM_Dan_Artur_Stratan.pdf",
+  "CUI_Documente_Companii_Stat/14923006/CONTRACTE DE MANDAT/CM_Gavrila_Marius_Baias.pdf",
+  "CUI_Documente_Companii_Stat/14923006/CONTRACTE DE MANDAT/CM_Laura_Daniela_Mihai.pdf",
+  "CUI_Documente_Companii_Stat/14923006/CONTRACTE DE MANDAT/CM_Liviu_Malureanu.pdf",
+  "CUI_Documente_Companii_Stat/14923006/CV_Alexandra_Nebunu.pdf",
+  "CUI_Documente_Companii_Stat/14923006/CV_Dan_Artur_Stratan.pdf",
+  "CUI_Documente_Companii_Stat/14923006/CV_Gavrila_Marius_Baias.pdf",
+  "CUI_Documente_Companii_Stat/14923006/CV_Laura_Daniela_Mihai.pdf",
+  "CUI_Documente_Companii_Stat/14923006/CV_Liviu_Malureanu.pdf",
+  "CUI_Documente_Companii_Stat/14923006/CV_Mihai_Dorin_Bobora_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/14923006/RAR_CONVERSMIN_2024.pdf",
+  "CUI_Documente_Companii_Stat/14966210/CM/CM_Cristian_Alexandru_Micu_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/14966210/CM/CM_George_Radu_Pipa_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/14966210/CM/CM_Ionel_Scriosteanu_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/14966210/CM/CM_Iulian_Florin_Mantescu_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/14966210/CM/CM_Petru_Cesa_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/14966210/CM/CM_Raluca_Mihaela_Sandu_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/14966210/CV_Alexandru_Radu.pdf",
+  "CUI_Documente_Companii_Stat/14966210/CV_Cristian_Alexandru_Micu_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/14966210/CV_George_Radu_Pipa_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/14966210/CV_Ionel_Scriosteanu.pdf",
+  "CUI_Documente_Companii_Stat/14966210/CV_Iulian_Florin_Mantescu_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/14966210/CV_Petru_Pesa_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/14966210/CV_Raluca_Mihaela_Sandu.pdf",
+  "CUI_Documente_Companii_Stat/14966210/RAR_INFOFER_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/15061510/CM/AA1_CM_Template_CA.pdf",
+  "CUI_Documente_Companii_Stat/15061510/CM/AA2_CM_Template_CA.pdf",
+  "CUI_Documente_Companii_Stat/15061510/CM/AA3_CM_Template_CA.pdf",
+  "CUI_Documente_Companii_Stat/15061510/CM/CM_Template_CA(1).pdf",
+  "CUI_Documente_Companii_Stat/15061510/CM/CM_Template_CA.pdf",
+  "CUI_Documente_Companii_Stat/15061510/CM/CM_Template_DE.pdf",
+  "CUI_Documente_Companii_Stat/15061510/CM/CM_Template_DG.pdf",
+  "CUI_Documente_Companii_Stat/15061510/CV_Alin_Ene.pdf",
+  "CUI_Documente_Companii_Stat/15061510/CV_Decebal_Baescu.pdf",
+  "CUI_Documente_Companii_Stat/15061510/CV_Florin_Nicolae_Marza.pdf",
+  "CUI_Documente_Companii_Stat/15061510/CV_Ionescu_Mirela.pdf",
+  "CUI_Documente_Companii_Stat/15061510/CV_Veronica_Soare.pdf",
+  "CUI_Documente_Companii_Stat/15061510/CV_Victor_Andrei_Dimitriu.pdf",
+  "CUI_Documente_Companii_Stat/15061510/RAR_TELETRANS.pdf",
+  "CUI_Documente_Companii_Stat/15189596/CONTRACTE DE MANDAT/AA_CM_Irina_Mihaela_Barbu.pdf",
+  "CUI_Documente_Companii_Stat/15189596/CONTRACTE DE MANDAT/AA_CM_Marcel_Vilca.pdf",
+  "CUI_Documente_Companii_Stat/15189596/CONTRACTE DE MANDAT/AA_CM_Silviu_Vaduva.pdf",
+  "CUI_Documente_Companii_Stat/15189596/CONTRACTE DE MANDAT/AA_CM_Stefan_Dan_Meran.pdf",
+  "CUI_Documente_Companii_Stat/15189596/CONTRACTE DE MANDAT/CM_Ionut_Ciucur.pdf",
+  "CUI_Documente_Companii_Stat/15189596/CONTRACTE DE MANDAT/CM_Irina_Mihaela_Barbu.pdf",
+  "CUI_Documente_Companii_Stat/15189596/CONTRACTE DE MANDAT/CM_Marcel_Vilca.pdf",
+  "CUI_Documente_Companii_Stat/15189596/CONTRACTE DE MANDAT/CM_Mirela_Adriana_Pavel_CA.pdf",
+  "CUI_Documente_Companii_Stat/15189596/CONTRACTE DE MANDAT/CM_Mirela_Adriana_Pavel_DG.pdf",
+  "CUI_Documente_Companii_Stat/15189596/CONTRACTE DE MANDAT/CM_Silviu_Vaduva.pdf",
+  "CUI_Documente_Companii_Stat/15189596/CONTRACTE DE MANDAT/CM_Stefan_Dan_Meran.pdf",
+  "CUI_Documente_Companii_Stat/15189596/CV_Ionut_Ciucur.pdf",
+  "CUI_Documente_Companii_Stat/15189596/CV_Irina_Mihaela_Barbu.pdf",
+  "CUI_Documente_Companii_Stat/15189596/CV_Marcel_Vilca.pdf",
+  "CUI_Documente_Companii_Stat/15189596/CV_Mirela_Adriana_Pavel.pdf",
+  "CUI_Documente_Companii_Stat/15189596/CV_Silviu_Vaduva.pdf",
+  "CUI_Documente_Companii_Stat/15189596/CV_Stefan_Dan_Meran.pdf",
+  "CUI_Documente_Companii_Stat/15189596/RAR_ELECTROCENTRALE_BUCURESTI_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/15551423/CM/CM_Any_Nadine_Moldoveanu_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/15551423/CM/CM_George_Cazacu_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/15551423/CM/CM_Iolanda_Tamas_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/15551423/CM/CM_Liviu_Malureanu_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/15551423/CV_Any_Nadine_Moldoveanu.pdf",
+  "CUI_Documente_Companii_Stat/15551423/CV_George_Cazacu_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/15551423/CV_Iolanda_Tamas.pdf",
+  "CUI_Documente_Companii_Stat/15551423/CV_Liviu_Malureanu.pdf",
+  "CUI_Documente_Companii_Stat/15657042/CONTRACTE DE MANDAT/CM_Andreea_Elena_Petru_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/15657042/CONTRACTE DE MANDAT/CM_Cristin_Giesswein_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/15657042/CONTRACTE DE MANDAT/CM_Nicu_Falcoi.pdf",
+  "CUI_Documente_Companii_Stat/15657042/CONTRACTE DE MANDAT/CM_Octavian_Barbu.pdf",
+  "CUI_Documente_Companii_Stat/15657042/CV_Andreea_Elena_Petru.pdf",
+  "CUI_Documente_Companii_Stat/15657042/CV_Cristin_Giesswein.pdf",
+  "CUI_Documente_Companii_Stat/15657042/CV_Nicu_Falcoi.pdf",
+  "CUI_Documente_Companii_Stat/15657042/CV_Octavian_Barbu.pdf",
+  "CUI_Documente_Companii_Stat/1573170/CONTRACTE DE MANDAT/AA_CM_Ana_Maria_Bud.pdf",
+  "CUI_Documente_Companii_Stat/1573170/CONTRACTE DE MANDAT/AA_CM_Eugen_Burcea.pdf",
+  "CUI_Documente_Companii_Stat/1573170/CONTRACTE DE MANDAT/CM_Ana_Maria_Bud.pdf",
+  "CUI_Documente_Companii_Stat/1573170/CONTRACTE DE MANDAT/CM_Claudiu_Daniel_Teliceanu.pdf",
+  "CUI_Documente_Companii_Stat/1573170/CONTRACTE DE MANDAT/CM_Daniel_Andrei_George_Rosca_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/1573170/CONTRACTE DE MANDAT/CM_Eugen_Burcea.pdf",
+  "CUI_Documente_Companii_Stat/1573170/CV_Ana_Maria_Bud_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/1573170/CV_Claudiu_Daniel_Teliceanu.pdf",
+  "CUI_Documente_Companii_Stat/1573170/CV_Daniel_Andrei_George_Rosca.pdf",
+  "CUI_Documente_Companii_Stat/1573170/CV_Eugen_Burcea_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/1573170/RAR_BTT.pdf",
+  "CUI_Documente_Companii_Stat/1589932/CM/AA_CM_Constanta_Coman_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/1589932/CM/AA_CM_Florentina_Susnea_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/1589932/CM/AA_CM_Laurentiu_Andrei_Ilie.pdf",
+  "CUI_Documente_Companii_Stat/1589932/CM/AA_CM_Marius_Adrian_Cojoc_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/1589932/CM/CM_CA_ Marius_Adrian_Cojoc.pdf",
+  "CUI_Documente_Companii_Stat/1589932/CM/CM_Constanta_Coman.pdf",
+  "CUI_Documente_Companii_Stat/1589932/CM/CM_Cristian_Citu_Radu.pdf",
+  "CUI_Documente_Companii_Stat/1589932/CM/CM_DG_Marius_Adrian_Cojoc.pdf",
+  "CUI_Documente_Companii_Stat/1589932/CM/CM_Florentina_Susnea.pdf",
+  "CUI_Documente_Companii_Stat/1589932/CM/CM_Laurentiu_Andrei_Ilie.pdf",
+  "CUI_Documente_Companii_Stat/1589932/CV_Constanta_Coman_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/1589932/CV_Cristian_Citu_Radu_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/1589932/CV_Florentina_Susnea_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/1589932/CV_Laurentiu_Andrei_Ilie_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/1589932/CV_Marius_Adrian_Cojoc_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/1589932/RAR_ROMATSA_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/1589983/CM/AA2_CM_Claudiu_Saftoiu_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/1589983/CM/AA_CM_Claudiu_Saftoiu_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/1589983/CM/CM_Claudiu_Saftoiu2_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/1589983/CM/CM_Claudiu_Saftoiu_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/1589983/CV_Claudiu_Saftoiu_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/1589983/CV_Daniela_Bogdan_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/1589983/CV_Darie_Grosu_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/1589983/CV_Gabriela_Toma_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/1589983/RAR_EDP.pdf",
+  "CUI_Documente_Companii_Stat/1590040/CM/CM_Cristian_Bordei_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/1590040/CM/CM_Dragos_Octavian_Constantin_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/1590040/CM/CM_Mihai_Ghinescu_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/1590040/CM/CM_Mihnea_Jida_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/1590040/CM/CM_Sofia_Elena_Cozac_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/1590040/CM/CM_Template_DG.pdf",
+  "CUI_Documente_Companii_Stat/1590040/CV_Cristian_Bordei.pdf",
+  "CUI_Documente_Companii_Stat/1590040/CV_Dragos_Octavian_Constantin.pdf",
+  "CUI_Documente_Companii_Stat/1590040/CV_Dumitru_Florian_Staicu.pdf",
+  "CUI_Documente_Companii_Stat/1590040/CV_Mihai_Ghinescu_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/1590040/CV_Mihnea_Jida_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/1590040/CV_Sofia_Elena_Cozac.pdf",
+  "CUI_Documente_Companii_Stat/1590040/RAR SNAM.pdf",
+  "CUI_Documente_Companii_Stat/1590120/CM/CM_Jean_Visan.pdf",
+  "CUI_Documente_Companii_Stat/1590120/CM/CM_Template_CA.pdf",
+  "CUI_Documente_Companii_Stat/1590120/CV_Corneliu_Mugurel_Cozmanciuc_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/1590120/CV_Dan_Achim_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/1590120/CV_Ion_Chisalita_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/1590120/CV_Jean_Visan_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/1590120/CV_Speranta_Georgeta_Ionescu_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/1590120/RAR_RNP_ROMSILVA.pdf",
+  "CUI_Documente_Companii_Stat/1590236/CM/CM_Mihai_Alecu.pdf",
+  "CUI_Documente_Companii_Stat/1590236/CM/CM_Template_CA.pdf",
+  "CUI_Documente_Companii_Stat/1590236/CV-Alina-Mihaela-Nita-unlocked_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/1590236/CV_Bogdan_Stelian_Mindrescu (1)_unlocked_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/1590236/CV_Cosmin_Lascut_Costa_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/1590236/CV_Costel_Dorin_Stefan.pdf",
+  "CUI_Documente_Companii_Stat/1590236/CV_Ioan_Dragos_Moraru_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/1590236/CV_Mihai_Alecu_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/1590236/CV_Petronel_Chiriac.pdf",
+  "CUI_Documente_Companii_Stat/1590236/RAR_RAR.pdf",
+  "CUI_Documente_Companii_Stat/1590430/CONTRACTE DE MANDAT/CM_Template_CA.pdf",
+  "CUI_Documente_Companii_Stat/1590430/CONTRACTE DE MANDAT/CM_Template_DG.pdf",
+  "CUI_Documente_Companii_Stat/1590430/CV_Constantin_Dan_Dobrea.pdf",
+  "CUI_Documente_Companii_Stat/1590430/CV_Gabriela_Alina_Fanita.pdf",
+  "CUI_Documente_Companii_Stat/1590430/CV_George_Dorobantu.pdf",
+  "CUI_Documente_Companii_Stat/1590430/CV_Rocsana_Dolores_Ungureanu.pdf",
+  "CUI_Documente_Companii_Stat/1590430/RAR_SALROM.pdf",
+  "CUI_Documente_Companii_Stat/16054368/CV_Alin_Nicolae_Dumitru.pdf",
+  "CUI_Documente_Companii_Stat/16054368/CV_Costin_Mihalache.pdf",
+  "CUI_Documente_Companii_Stat/16054368/CV_Cristian_Ovidiu_Catalin_Pistol_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/16054368/CV_Ileana_Mirela_Birchi.pdf",
+  "CUI_Documente_Companii_Stat/16054368/CV_Ionut_Masala_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/16054368/CV_Mirel_Alexandru_Marcu.pdf",
+  "CUI_Documente_Companii_Stat/16054368/CV_Septimiu_Buzasu.pdf",
+  "CUI_Documente_Companii_Stat/16054368/Contarcte mandat/CM_Alin_Dumitru.pdf",
+  "CUI_Documente_Companii_Stat/16054368/Contarcte mandat/CM_Costin_Mihalache.pdf",
+  "CUI_Documente_Companii_Stat/16054368/Contarcte mandat/CM_Cristian_Pistol_CA.pdf",
+  "CUI_Documente_Companii_Stat/16054368/Contarcte mandat/CM_Cristian_Pistol_DG.pdf",
+  "CUI_Documente_Companii_Stat/16054368/Contarcte mandat/CM_Ileana_Birchi.pdf",
+  "CUI_Documente_Companii_Stat/16054368/Contarcte mandat/CM_Ionut_Masala.pdf",
+  "CUI_Documente_Companii_Stat/16054368/Contarcte mandat/CM_Mirel_Marcu.pdf",
+  "CUI_Documente_Companii_Stat/16054368/Contarcte mandat/CM_Septimiu_Buzasu.pdf",
+  "CUI_Documente_Companii_Stat/16054368/RAR_CNAIR.pdf",
+  "CUI_Documente_Companii_Stat/16184414/CM/CM_Template_CA.pdf",
+  "CUI_Documente_Companii_Stat/16184414/CV_Constantin_Cristian_Tapalaga_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/16184414/CV_Cristina_Teodora_Balaceanu.pdf",
+  "CUI_Documente_Companii_Stat/16184414/CV_Florin_Gabriel_Bulumac_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/16184414/CV_Petronel_Munteanu_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/16184414/RAR_ROMFILATELIA_2024.pdf",
+  "CUI_Documente_Companii_Stat/16368506/CM/CM_Daniela_Badita.pdf",
+  "CUI_Documente_Companii_Stat/16368506/CM/CM_Marius_Rof.pdf",
+  "CUI_Documente_Companii_Stat/16368506/CV_Daniela_Badita.pdf",
+  "CUI_Documente_Companii_Stat/16368506/CV_Marius_Rof.pdf",
+  "CUI_Documente_Companii_Stat/16368506/RAR_FACUGIR_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/1644670/CM/AA1_CM_Angela_Stela_Ivan.pdf",
+  "CUI_Documente_Companii_Stat/1644670/CM/AA1_CM_Dorian_Dumitru.pdf",
+  "CUI_Documente_Companii_Stat/1644670/CM/AA1_CM_Romeo_Marin.pdf",
+  "CUI_Documente_Companii_Stat/1644670/CM/AA2_CM_Angela_Stela_Ivan.pdf",
+  "CUI_Documente_Companii_Stat/1644670/CM/AA2_CM_Dorian_Dumitru.pdf",
+  "CUI_Documente_Companii_Stat/1644670/CM/AA2_CM_Romeo_Marin.pdf",
+  "CUI_Documente_Companii_Stat/1644670/CM/CM_Angela_Stela_Ivan.pdf",
+  "CUI_Documente_Companii_Stat/1644670/CM/CM_Dorian_Dumitru.pdf",
+  "CUI_Documente_Companii_Stat/1644670/CM/CM_Dragos_Ionita.pdf",
+  "CUI_Documente_Companii_Stat/1644670/CM/CM_Romeo_Marin.pdf",
+  "CUI_Documente_Companii_Stat/1644670/CV_Angela_Stela_Ivan.pdf",
+  "CUI_Documente_Companii_Stat/1644670/CV_Dorian_Dumitru.pdf",
+  "CUI_Documente_Companii_Stat/1644670/CV_Dragos_Ionita.pdf",
+  "CUI_Documente_Companii_Stat/1644670/CV_Romeo_Marin.pdf",
+  "CUI_Documente_Companii_Stat/1644670/RAR_AFDJ_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/16695222/CM/CM_Malenda_ionel.pdf",
+  "CUI_Documente_Companii_Stat/16695222/CM/CM_Silviana_Mateescu.pdf",
+  "CUI_Documente_Companii_Stat/16695222/CM/CM_Traian_Pana.pdf",
+  "CUI_Documente_Companii_Stat/16695222/CM/CM_Vasile_Cocos.pdf",
+  "CUI_Documente_Companii_Stat/16695222/CV_Ionel_Malenda_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/16695222/CV_Silviana_Mateescu_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/16695222/CV_Traian_Pana_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/16695222/CV_Vasile_Cocos_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/16828396/CM/CM_Template_CA.pdf",
+  "CUI_Documente_Companii_Stat/16828396/CV_Ana_Maria_Dascalu.pdf",
+  "CUI_Documente_Companii_Stat/16828396/CV_Dumitru_Nancu.pdf",
+  "CUI_Documente_Companii_Stat/16828396/CV_Monica_Hunyadi.pdf",
+  "CUI_Documente_Companii_Stat/16828396/CV_Petre_Ungureanu_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/16828396/CV_Razvan_Stefan_Radulescu_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/16828396/RAR_ELECTRIFICARE_CFR_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/1769224/CM/CM_Nicusor_Ciulea.pdf",
+  "CUI_Documente_Companii_Stat/1769224/CM/CM_Template_CA.pdf",
+  "CUI_Documente_Companii_Stat/1769224/CM/CM_Template_DG.pdf",
+  "CUI_Documente_Companii_Stat/1769224/CV_Adriana_Florina_Stan_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/1769224/CV_Cristian_Ciutrila_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/1769224/CV_Dan_Puricescu_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/1769224/CV_Mircea_Augustin_Trifan.pdf",
+  "CUI_Documente_Companii_Stat/1769224/CV_Nicusor_Ciulea.pdf",
+  "CUI_Documente_Companii_Stat/1769224/RAR_UMCUGIR_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/18856244/CM/CM_Template_CA.pdf",
+  "CUI_Documente_Companii_Stat/18856244/CV_Alin_Mihael_Danila_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/18856244/CV_Bogdan_Stefan_Chitescu_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/18856244/CV_Elena_Popescu_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/18856244/CV_Ervin_Molnar.pdf",
+  "CUI_Documente_Companii_Stat/18856244/CV_Ionut_Sorin_Banciu.pdf",
+  "CUI_Documente_Companii_Stat/18856244/CV_Oana_Silvia_Dragomir_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/18856244/CV_Relu_Adam.pdf",
+  "CUI_Documente_Companii_Stat/18856244/CV_Valentin_Laurentiu_Stefan.pdf",
+  "CUI_Documente_Companii_Stat/18856244/RAR_ESZ.pdf",
+  "CUI_Documente_Companii_Stat/1890659/CONTRACTE MANDAT/AA_CM_Corneliu_Buzu.pdf",
+  "CUI_Documente_Companii_Stat/1890659/CONTRACTE MANDAT/AA_CM_Florin_Aurel_Neghina.pdf",
+  "CUI_Documente_Companii_Stat/1890659/CONTRACTE MANDAT/AA_CM_Mihai_Marian_Constantin.pdf",
+  "CUI_Documente_Companii_Stat/1890659/CONTRACTE MANDAT/CM_Carmen_Ursu.pdf",
+  "CUI_Documente_Companii_Stat/1890659/CONTRACTE MANDAT/CM_Corneliu_Buzu-redacted.pdf",
+  "CUI_Documente_Companii_Stat/1890659/CONTRACTE MANDAT/CM_Florin_Aurel_Neghina.pdf",
+  "CUI_Documente_Companii_Stat/1890659/CONTRACTE MANDAT/CM_Mihai_Marian_Constantin-redacted.pdf",
+  "CUI_Documente_Companii_Stat/1890659/CV_Aurel_Florin_Neghina-redacted.pdf",
+  "CUI_Documente_Companii_Stat/1890659/CV_Corneliu_Buzu-redacted.pdf",
+  "CUI_Documente_Companii_Stat/1923799/CM/CM_Daniel_Ghita.pdf",
+  "CUI_Documente_Companii_Stat/1923799/CM/CM_Template_CA.pdf",
+  "CUI_Documente_Companii_Stat/1923799/CV_Adriana_Zavincu.pdf",
+  "CUI_Documente_Companii_Stat/1923799/CV_Daniel_Ghita.pdf",
+  "CUI_Documente_Companii_Stat/1923799/CV_Roxana_Avramescu.pdf",
+  "CUI_Documente_Companii_Stat/1923799/RAR_PISCICOLA.pdf",
+  "CUI_Documente_Companii_Stat/1973096/CM/CM_Template_CA.pdf",
+  "CUI_Documente_Companii_Stat/1973096/CV_Andrei_Tiberiu_Novac.pdf",
+  "CUI_Documente_Companii_Stat/1973096/CV_Bogdan_Mircea_Babici.pdf",
+  "CUI_Documente_Companii_Stat/1973096/CV_Catalin_Lungu.pdf",
+  "CUI_Documente_Companii_Stat/1973096/CV_Corina_Luminita_Vulpes.pdf",
+  "CUI_Documente_Companii_Stat/1973096/CV_Ioan_Nani.pdf",
+  "CUI_Documente_Companii_Stat/1973096/CV_Ionut_Sebastian_Iavor.pdf",
+  "CUI_Documente_Companii_Stat/1973096/CV_Laura_Cristina_Stanislav_Bogdan.pdf",
+  "CUI_Documente_Companii_Stat/1973096/CV_Madalina_Anca_Bonifate.pdf",
+  "CUI_Documente_Companii_Stat/1973096/CV_Stefania_Alexandru.pdf",
+  "CUI_Documente_Companii_Stat/1973096/RAR_ANTIBIOTICE_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/2117946/CONTRACTE DE MANDAT/CM_Cristina_Matei.pdf",
+  "CUI_Documente_Companii_Stat/2117946/CONTRACTE DE MANDAT/CM_Cristina_Monica_Niculescu.pdf",
+  "CUI_Documente_Companii_Stat/2117946/CONTRACTE DE MANDAT/CM_Ioan_Narcis_Chisalita.pdf",
+  "CUI_Documente_Companii_Stat/2117946/CONTRACTE DE MANDAT/CM_Ion_Spanu.pdf",
+  "CUI_Documente_Companii_Stat/2117946/CV_Brusturean_Alina_Petronela (1).pdf",
+  "CUI_Documente_Companii_Stat/2117946/CV_CRISTINA_MATEI.pdf",
+  "CUI_Documente_Companii_Stat/2117946/CV_Cristina_Monica_Niculescu.pdf",
+  "CUI_Documente_Companii_Stat/2117946/CV_Ioan_Narcis_Chisalita.pdf",
+  "CUI_Documente_Companii_Stat/2117946/CV_Ion_Spanu.pdf",
+  "CUI_Documente_Companii_Stat/21727401/CONTRACTE DE MANDAT/CM_Catalin_Aurel_Leabu_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/21727401/CONTRACTE DE MANDAT/CM_Cristina_Elena_Oprea.pdf",
+  "CUI_Documente_Companii_Stat/21727401/CONTRACTE DE MANDAT/CM_Magdalena_Voinescu_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/21727401/CONTRACTE DE MANDAT/CM_Marin_Dumitru.pdf",
+  "CUI_Documente_Companii_Stat/21727401/CV_Catalin_Aurel_Leabu_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/21727401/CV_Cristina_Elena_Oprea_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/21727401/CV_Dumitru_Marin_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/2326144/CM/CM_Alexandra_Andreea_Costache.pdf",
+  "CUI_Documente_Companii_Stat/2326144/CM/CM_Cosmin_Alexandru_Rusu.pdf",
+  "CUI_Documente_Companii_Stat/2326144/CM/CM_Iulian_Diaconu.pdf",
+  "CUI_Documente_Companii_Stat/2326144/CM/CM_Misa_Popic.pdf",
+  "CUI_Documente_Companii_Stat/2326144/CM/CM_Nicolae_Tutunaru.pdf",
+  "CUI_Documente_Companii_Stat/2326144/CM/CM_Simona_Smarandache_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/2326144/CV_Alexandra_Andreea_Costache.pdf",
+  "CUI_Documente_Companii_Stat/2326144/CV_Cosmin_Alexandru_Rusu.pdf",
+  "CUI_Documente_Companii_Stat/2326144/CV_Iulian_Diaconu.pdf",
+  "CUI_Documente_Companii_Stat/2326144/CV_Misa_Popic.pdf",
+  "CUI_Documente_Companii_Stat/2326144/CV_Nicolae_Tutunaru.pdf",
+  "CUI_Documente_Companii_Stat/2326144/CV_Simona_Smarandache.pdf",
+  "CUI_Documente_Companii_Stat/2326144/RAR_AVIOANECRAIOVA_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/2351555/CM/AA2_CM_Anca_Mitu.pdf",
+  "CUI_Documente_Companii_Stat/2351555/CM/AA2_CM_Dragos_Condrea.pdf",
+  "CUI_Documente_Companii_Stat/2351555/CM/AA2_CM_Laura_Raluca_Alina_Dragota.pdf",
+  "CUI_Documente_Companii_Stat/2351555/CM/AA2_CM_Marius_Grajdan.pdf",
+  "CUI_Documente_Companii_Stat/2351555/CM/AA3_CM_Anca_Mitu.pdf",
+  "CUI_Documente_Companii_Stat/2351555/CM/AA3_CM_Dragos_Condrea.pdf",
+  "CUI_Documente_Companii_Stat/2351555/CM/AA3_CM_Laura_Raluca_Alina_Dragota.pdf",
+  "CUI_Documente_Companii_Stat/2351555/CM/AA3_CM_Marius_Grajdan.pdf",
+  "CUI_Documente_Companii_Stat/2351555/CM/AA_CM_Vasilica_Grigoriu.pdf",
+  "CUI_Documente_Companii_Stat/2351555/CM/CM_Anca_Mitu.pdf",
+  "CUI_Documente_Companii_Stat/2351555/CM/CM_Daniela_Cringasu.pdf",
+  "CUI_Documente_Companii_Stat/2351555/CM/CM_Dragos_Condrea.pdf",
+  "CUI_Documente_Companii_Stat/2351555/CM/CM_Laura_Raluca_Alina_Dragota.pdf",
+  "CUI_Documente_Companii_Stat/2351555/CM/CM_Marius_Grajdan.pdf",
+  "CUI_Documente_Companii_Stat/2351555/CM/CM_Vasilica_Grigoriu.pdf",
+  "CUI_Documente_Companii_Stat/2351555/CM/Raport_ICP_30.06.2026_DG.pdf",
+  "CUI_Documente_Companii_Stat/2351555/CV_Anca_Mitu.pdf",
+  "CUI_Documente_Companii_Stat/2351555/CV_Daniela_Cringasu.pdf",
+  "CUI_Documente_Companii_Stat/2351555/CV_Dragos_Cornea.pdf",
+  "CUI_Documente_Companii_Stat/2351555/CV_Laura_Raluca_Alina_Dragota.pdf",
+  "CUI_Documente_Companii_Stat/2351555/CV_Marius_Grajdan.pdf",
+  "CUI_Documente_Companii_Stat/2351555/CV_Vasilica_Grigoriu.pdf",
+  "CUI_Documente_Companii_Stat/2351555/RAR.pdf",
+  "CUI_Documente_Companii_Stat/2410163/CM/CM_Template_CA.pdf",
+  "CUI_Documente_Companii_Stat/2410163/CM/CM_Viorel_Sorin_Ciutureanu.pdf",
+  "CUI_Documente_Companii_Stat/2410163/CV_Calin_Victor_Dobre.pdf",
+  "CUI_Documente_Companii_Stat/2410163/CV_George_Silvian_Misa_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/2410163/CV_George_Teseleanu_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/2410163/CV_Mihai_Calin_Precup_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/2410163/CV_Paul_Cononov_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/2410163/CV_Ramona_Ungur.pdf",
+  "CUI_Documente_Companii_Stat/2410163/CV_Sebastian_Valentin_Bodu_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/2410163/CV_Viorel_Sorin_Ciutureanu_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/2410163/RAR_OILTERMINAL_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/2413593/CM/CM_Constantin_Brezoi_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/2413593/CM/CM_Doru_Jianu_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/2413593/CM/CM_Florin_Andrei_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/2413593/CM/CM_George_Constantin_Brezoi_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/2413593/CM/CM_Sofia_Elena_Cozac_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/2413593/CV_Doru_Jianu_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/2413593/CV_Florin_Andrei_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/2413593/CV_George_Constantin_Brezoi_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/2413593/CV_Sofia_Elena_Cozac.pdf",
+  "CUI_Documente_Companii_Stat/2423562/CM/CM_Constantin Marian Mihai.pdf",
+  "CUI_Documente_Companii_Stat/2423562/CM/CM_Dima_Lascu_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/2423562/CM/CM_Florin_Aurel_Neghina1_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/2423562/CM/CM_Florin_Danut_Buzatu_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/2423562/CM/CM_Ioana_Dumitrache_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/2423562/CM/CM_Victor_Frunza_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/2423562/CV_Florin_Aurel_Neghina.pdf",
+  "CUI_Documente_Companii_Stat/2423562/CV_Florin_Danut_Buzatu_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/2423562/CV_Ioana_Dumitrache_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/2423562/CV_Lascu_Dima.pdf",
+  "CUI_Documente_Companii_Stat/2423562/CV_Victor_Alexandru_Frunza_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/24979799/CONTRACTE DE MANDAT/CM_Diana_Stefana_Baciuna.pdf",
+  "CUI_Documente_Companii_Stat/24979799/CONTRACTE DE MANDAT/CM_Emil_Razvan_Pirjol.pdf",
+  "CUI_Documente_Companii_Stat/24979799/CONTRACTE DE MANDAT/CM_Florentina_Sloata.pdf",
+  "CUI_Documente_Companii_Stat/24979799/CONTRACTE DE MANDAT/CM_Ionut_Alin_Grigore.pdf",
+  "CUI_Documente_Companii_Stat/24979799/CONTRACTE DE MANDAT/CM_Valentin_Gabriel_Avram.pdf",
+  "CUI_Documente_Companii_Stat/24979799/CONTRACTE DE MANDAT/CM_Vasile_Felix_Cozma.pdf",
+  "CUI_Documente_Companii_Stat/24979799/CV_Diana_Stefana_Baciuna.pdf",
+  "CUI_Documente_Companii_Stat/24979799/CV_Emil_Razvan_Pirjol.pdf",
+  "CUI_Documente_Companii_Stat/24979799/CV_Florentina_Sloata.pdf",
+  "CUI_Documente_Companii_Stat/24979799/CV_Ionut_Alin_Grigore.pdf",
+  "CUI_Documente_Companii_Stat/24979799/CV_Valentin_Gabriel_Avram.pdf",
+  "CUI_Documente_Companii_Stat/24979799/CV_Vasile_Felix_Cozma_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/24979799/RAR_CNIT.pdf",
+  "CUI_Documente_Companii_Stat/25252500/CV_Adrian_Razvan_Florescu_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/25252500/CV_Andrei_Razvan_Micu_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/25252500/CV_Bogdan_Iulian_Popa_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/25252500/CV_Gabriel_Vasile_Oltean_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/25252500/RAR_EXIMASIG_2024.pdf",
+  "CUI_Documente_Companii_Stat/25252500/cm/CM_Template_CADG.pdf",
+  "CUI_Documente_Companii_Stat/25344972/CM/CM_Template_CA.pdf",
+  "CUI_Documente_Companii_Stat/25344972/CV_Adrian_George_Foghis.pdf",
+  "CUI_Documente_Companii_Stat/25344972/CV_Constantin_Alexandru_Havris_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/25344972/CV_Dan_Laurentiu_Tudor_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/25344972/CV_Dascalu-Vasile__Redacted.pdf",
+  "CUI_Documente_Companii_Stat/25344972/CV_Elena_Popescu.pdf",
+  "CUI_Documente_Companii_Stat/25344972/CV_Mustafa_Sinan.pdf",
+  "CUI_Documente_Companii_Stat/25344972/CV_Oana_Cristina_Balacciu.pdf",
+  "CUI_Documente_Companii_Stat/26308846/CM/CM_Template_CA.pdf",
+  "CUI_Documente_Companii_Stat/26308846/CM/CM_Template_CA_Presedinte.pdf",
+  "CUI_Documente_Companii_Stat/26308846/CV_Alexandra_Bogdan.pdf",
+  "CUI_Documente_Companii_Stat/26308846/CV_Alina_Petre_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/26308846/CV_Mircea_Cristian_Staicu.pdf",
+  "CUI_Documente_Companii_Stat/26308846/RAR_FRC.pdf",
+  "CUI_Documente_Companii_Stat/26490194/CONTRACTE DE MANDAT (ANONIMIZATE LA ADMINISTRATORI)_/AA1_CM_Constantin_Gabriel_Bunduc.pdf",
+  "CUI_Documente_Companii_Stat/26490194/CONTRACTE DE MANDAT (ANONIMIZATE LA ADMINISTRATORI)_/AA2_CM_Constantin_Gabriel_Bunduc.pdf",
+  "CUI_Documente_Companii_Stat/26490194/CONTRACTE DE MANDAT (ANONIMIZATE LA ADMINISTRATORI)_/AA3_CM_Constantin_Gabriel_Bunduc.pdf",
+  "CUI_Documente_Companii_Stat/26490194/CONTRACTE DE MANDAT (ANONIMIZATE LA ADMINISTRATORI)_/AA_CM_Bogdan_Stelian_Mindrescu.pdf",
+  "CUI_Documente_Companii_Stat/26490194/CONTRACTE DE MANDAT (ANONIMIZATE LA ADMINISTRATORI)_/AA_CM_Madalina_Ruxandra_Rusu.pdf",
+  "CUI_Documente_Companii_Stat/26490194/CONTRACTE DE MANDAT (ANONIMIZATE LA ADMINISTRATORI)_/CM_Bogdan_Stelian_Mindrescu.pdf",
+  "CUI_Documente_Companii_Stat/26490194/CONTRACTE DE MANDAT (ANONIMIZATE LA ADMINISTRATORI)_/CM_Madalina_Ruxandra_Rusu.pdf",
+  "CUI_Documente_Companii_Stat/26490194/CONTRACTE DE MANDAT (ANONIMIZATE LA ADMINISTRATORI)_/CM_Template_CA1.pdf",
+  "CUI_Documente_Companii_Stat/26490194/CONTRACTE DE MANDAT (ANONIMIZATE LA ADMINISTRATORI)_/CM_Template_CA2.pdf",
+  "CUI_Documente_Companii_Stat/26490194/CONTRACTE DE MANDAT (ANONIMIZATE LA ADMINISTRATORI)_/CM_Template_CA3(1).pdf",
+  "CUI_Documente_Companii_Stat/26490194/CONTRACTE DE MANDAT (ANONIMIZATE LA ADMINISTRATORI)_/CM_Template_CA3.pdf",
+  "CUI_Documente_Companii_Stat/26490194/CONTRACTE DE MANDAT (ANONIMIZATE LA ADMINISTRATORI)_/CM_Template_CA4.pdf",
+  "CUI_Documente_Companii_Stat/26490194/CONTRACTE DE MANDAT (ANONIMIZATE LA ADMINISTRATORI)_/CM_Template_CA5.pdf",
+  "CUI_Documente_Companii_Stat/26490194/CV_Bogdan_Stelian_Mindrescu_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/26490194/CV_Catalin_Diaconu.pdf",
+  "CUI_Documente_Companii_Stat/26490194/CV_Constantin_Gabriel_Bunduc_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/26490194/CV_Cosmin_Florin_Mihaltan_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/26490194/CV_Eduard_Bachide.pdf",
+  "CUI_Documente_Companii_Stat/26490194/CV_Georgeta_Bumbac.pdf",
+  "CUI_Documente_Companii_Stat/26490194/CV_Ileana_Mirela_Birchi.pdf",
+  "CUI_Documente_Companii_Stat/26490194/RAR_AEROPROTURI.pdf",
+  "CUI_Documente_Companii_Stat/27787860/CONTRACT DE MANDAT/CM_Template_CA.pdf",
+  "CUI_Documente_Companii_Stat/27787860/CONTRACT DE MANDAT/CM_Template_DE.pdf",
+  "CUI_Documente_Companii_Stat/27787860/CONTRACT DE MANDAT/CM_Template_DG.pdf",
+  "CUI_Documente_Companii_Stat/27787860/CV-Andronic-Bogdan-Constantin_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/27787860/CV_Cornelia_Nastase.pdf",
+  "CUI_Documente_Companii_Stat/27787860/CV_Cristian_Ioan_Anton_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/27787860/CV_Eliza_Rusu.pdf",
+  "CUI_Documente_Companii_Stat/27787860/CV_Manuela_Petronela_Stan_Olteanu_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/27787860/CV_Mircea_Titus_Dobre.pdf",
+  "CUI_Documente_Companii_Stat/27787860/CV_Mustafa_Sinan.pdf",
+  "CUI_Documente_Companii_Stat/27787860/RAR_CNCIR.pdf",
+  "CUI_Documente_Companii_Stat/2779625/CM/CM_Template_CA.pdf",
+  "CUI_Documente_Companii_Stat/2779625/CM/CM_Template_CA_Provizoriu.pdf",
+  "CUI_Documente_Companii_Stat/2779625/CV_Ciprian_Ladunca.pdf",
+  "CUI_Documente_Companii_Stat/2779625/CV_Cristian_Virgilius_Iorgulescu_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/2779625/CV_Liviu_Alexandru_Moraru_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/2779625/CV_Madalina_Gheorghe.pdf",
+  "CUI_Documente_Companii_Stat/2779625/CV_Maria_Mirabela_Miron_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/2779625/CV_Nicolae_Tudor.pdf",
+  "CUI_Documente_Companii_Stat/2779625/CV_Sorin_Toader.pdf",
+  "CUI_Documente_Companii_Stat/2779625/CV_Valeriu_Andrei_Steriu.pdf",
+  "CUI_Documente_Companii_Stat/29136150/CV_Anca_Mihaela_Cotirta_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/29136150/CV_Liviu_Stanoiu_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/29136150/CV_Simona_Cojocaru_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/29136150/RAR-ROARMY.pdf",
+  "CUI_Documente_Companii_Stat/2978636/CONTRACTE DE MANDAT/CM_Cecilia_Sandela_Banciu.pdf",
+  "CUI_Documente_Companii_Stat/2978636/CONTRACTE DE MANDAT/CM_Constanta_Nicolau.pdf",
+  "CUI_Documente_Companii_Stat/2978636/CONTRACTE DE MANDAT/CM_Gheorghe_Voican.pdf",
+  "CUI_Documente_Companii_Stat/2978636/CONTRACTE DE MANDAT/CM_Marius_Angelo_Dinca_Oprea.pdf",
+  "CUI_Documente_Companii_Stat/2978636/CONTRACTE DE MANDAT/CM_Radu_Nicolae_Toader.pdf",
+  "CUI_Documente_Companii_Stat/2978636/CV_Cecilia_Sandela_Banciu_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/2978636/CV_Constanta_Nicolau_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/2978636/CV_Gheorghe_Voican_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/2978636/CV_Marius_Angelo_Dinca_Oprea_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/2978636/CV_Radu_Nicolae_Toader_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/30267310/CM/CM_Adrian_Daianu_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/30267310/CM/CM_Constantin_Adrian_Marinescu_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/30267310/CM/CM_Constantin_Cosmin_Trufelea_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/30267310/CM/CM_Ion_Balasoiu_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/30267310/CM/CM_Ion_Petroniu_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/30267310/CM/CM_Ion_Valeriu_Ionita_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/30267310/CM/CM_Ionel_Catalin_Calinoiu_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/30267310/CM/CM_Luminita_Georgeta_Popescu_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/30267310/CM/CM_Mihai_Adrian_Vintila_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/30267310/CM/CM_Victor_Banta_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/30267310/CV_Adrian_Daianu_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/30267310/CV_Constantin_Adrian_Marinescu_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/30267310/CV_Constantin_Cosmin_Trufelea_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/30267310/CV_Ion_Balasoiu_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/30267310/CV_Ion_Petroniu_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/30267310/CV_Ion_Valeriu_Ionita_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/30267310/CV_Ionel_Catalin_Calinoiu_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/30267310/CV_Luminita_Georgeta_Popescu_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/30267310/CV_Mihai_Adrian_Vintila_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/30267310/CV_Victor_Banta_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/30267310/RAR_CEO.pdf",
+  "CUI_Documente_Companii_Stat/30859649/CM/CM_Template_CA.pdf",
+  "CUI_Documente_Companii_Stat/30859649/CM/CM_Template_DG.pdf",
+  "CUI_Documente_Companii_Stat/30859649/CV_Dan_Constantin_Marinescu_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/30859649/CV_Gheorghe_Buda_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/30859649/CV_Ioan_Cristian_Rosu_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/30859649/CV_Liviu_Ioan_Biris_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/30859649/CV_Marius_Viorel_Posa.pdf",
+  "CUI_Documente_Companii_Stat/30859649/CV_Samuel_Dione_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/30859649/RAR CEVJ_2024.pdf",
+  "CUI_Documente_Companii_Stat/31029694/CM/CM_Template_CA.pdf",
+  "CUI_Documente_Companii_Stat/31029694/CM/CM_Template_DG.pdf",
+  "CUI_Documente_Companii_Stat/31029694/CV_Adrian_Marcut_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/31029694/CV_Alina_Roxana_Irimia.pdf",
+  "CUI_Documente_Companii_Stat/31029694/CV_Daniel_Bivol_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/31029694/CV_Daniela_Vintilescu_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/31029694/CV_Dumitru_Alin_Nicolae_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/31029694/CV_Vasile_Bruma_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/31029694/RAR_ACTIVE CONEXE SA.pdf",
+  "CUI_Documente_Companii_Stat/3180070/CM/CM_Template_CA.pdf",
+  "CUI_Documente_Companii_Stat/3180070/CM/CM_Template_DG.pdf",
+  "CUI_Documente_Companii_Stat/3180070/CV_Adrian_Hlistei_Muresan_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/3180070/CV_Constantin_Tocan_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/3180070/CV_Elena_Claudia_Florea_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/3180070/CV_Gabriela_Catalina_Danciu_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/3180070/RAR_UPS.pdf",
+  "CUI_Documente_Companii_Stat/32097794/CM/CM_Dinca_Levendi.pdf",
+  "CUI_Documente_Companii_Stat/32097794/CM/CM_Felix_Florin_Braniste.pdf",
+  "CUI_Documente_Companii_Stat/32097794/CM/CM_Marius_Cristian_Grecu.pdf",
+  "CUI_Documente_Companii_Stat/32097794/CV_Dinca_Levendi.pdf",
+  "CUI_Documente_Companii_Stat/32097794/CV_Felix_Florin_Braniste.pdf",
+  "CUI_Documente_Companii_Stat/32097794/CV_Marius_Cristian_Grecu.pdf",
+  "CUI_Documente_Companii_Stat/32097794/RAR CNR.pdf",
+  "CUI_Documente_Companii_Stat/32306920/CM/AA_CM_Ion_Octavian_Uta_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/32306920/CM/AA_CM_Marian_Catalin_Ducu_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/32306920/CM/AA_CM_Sorin_Apostoliceanu_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/32306920/CM/CM_Ion_Octavian_Uta_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/32306920/CM/CM_Marian_Catalin_Ducu_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/32306920/CM/CM_Sorin_Apostoliceanu_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/32306920/CM/CM_Template_CA.pdf",
+  "CUI_Documente_Companii_Stat/32306920/CV Barica Gheorghe_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/32306920/CV_Daniela_Trancota_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/32306920/CV_Gheorghe_Ionita_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/32306920/CV_Ion_Octavian_Uta_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/32306920/CV_Ionut_Misa_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/32306920/CV_Marian_Catalin_Ducu_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/32306920/CV_Nicolae_Fulger_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/32306920/CV_Sorin_Apostoliceanu_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/32306920/RAR_RATEN.pdf",
+  "CUI_Documente_Companii_Stat/33134190/CM/CM_Template_CA.pdf",
+  "CUI_Documente_Companii_Stat/33134190/CM/CM_Template_Directorat.pdf",
+  "CUI_Documente_Companii_Stat/33134190/CV_Adrian_George_Foghis.pdf",
+  "CUI_Documente_Companii_Stat/33134190/CV_Andrei_Jean_Vasile_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/33134190/CV_Bogdan_Pirvulescu_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/33134190/CV_Dumitru_Nancu_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/33134190/CV_Laura_Vadan.pdf",
+  "CUI_Documente_Companii_Stat/33134190/CV_Sorin_Chirita_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/33134190/RAR SAPE.pdf",
+  "CUI_Documente_Companii_Stat/338819/CM/AA_CM_Template_CA.pdf",
+  "CUI_Documente_Companii_Stat/338819/CM/CM_Template_CA.pdf",
+  "CUI_Documente_Companii_Stat/338819/CV_Elisabeta_Covaliu_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/338819/CV_Gheorghe_Paun_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/338819/RAR_ANIMAFILM.pdf",
+  "CUI_Documente_Companii_Stat/340312/CV Macaveiu Mihai.pdf",
+  "CUI_Documente_Companii_Stat/340312/CV_Adrian_Jan_Colomar.pdf",
+  "CUI_Documente_Companii_Stat/340312/CV_Camelia_Andreea_Mina.pdf",
+  "CUI_Documente_Companii_Stat/340312/CV_Daniel_Oancea.pdf",
+  "CUI_Documente_Companii_Stat/340312/CV_Gabriel_Radu.pdf",
+  "CUI_Documente_Companii_Stat/340312/CV_Ioana_Marius.pdf",
+  "CUI_Documente_Companii_Stat/340312/CV_Mihai_Ion_Macaveiu.pdf",
+  "CUI_Documente_Companii_Stat/340312/Contract Mandat/CM_Adrian_Jan_Colomar_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/340312/Contract Mandat/CM_Camelia_Andreea_Mina-redacted.pdf",
+  "CUI_Documente_Companii_Stat/340312/Contract Mandat/CM_Daniel_Oancea-redacted.pdf",
+  "CUI_Documente_Companii_Stat/340312/Contract Mandat/CM_Gabriel_Radu-redacted.pdf",
+  "CUI_Documente_Companii_Stat/340312/Contract Mandat/CM_Ioana_Marius-redacted.pdf",
+  "CUI_Documente_Companii_Stat/340312/Contract Mandat/CM_Mihai_Ion_Macaveiu-redacted.pdf",
+  "CUI_Documente_Companii_Stat/34915261/CM/CM_Anca_Isabela_Ciornea.pdf",
+  "CUI_Documente_Companii_Stat/34915261/CM/CM_Ileana_Tarinda.pdf",
+  "CUI_Documente_Companii_Stat/34915261/CM/CM_Pavel_Casian_Nitulescu.pdf",
+  "CUI_Documente_Companii_Stat/34915261/CM/CM_Sanda_Madalina_Moise.pdf",
+  "CUI_Documente_Companii_Stat/34915261/CV_Anca_Isabela_Ciornea.pdf",
+  "CUI_Documente_Companii_Stat/34915261/CV_Ileana_Tarinda.pdf",
+  "CUI_Documente_Companii_Stat/34915261/CV_Pavel_Casian_Nitulescu.pdf",
+  "CUI_Documente_Companii_Stat/34915261/CV_Sanda_Madalina_Moise.pdf",
+  "CUI_Documente_Companii_Stat/34915261/RAR_DEPOGAZ.pdf",
+  "CUI_Documente_Companii_Stat/360557/CM/CM_Dumitru_Viorel_Ionescu_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/360557/CM/CM_Sorin_Marica_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/360557/CM/CM_Traian_Pana_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/360557/CM/CM_Vasile_Cocos_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/360557/CV_Dumitru_Viorel_Ionescu_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/360557/CV_Sorin_Marica_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/360557/CV_Traian_Pana_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/360557/CV_Vasile_Cocos_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/360557/RAR_EUROTEST_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/36727850/CM/Bogdan PASCU AA1.pdf",
+  "CUI_Documente_Companii_Stat/36727850/CM/Bogdan PASCU CM.pdf",
+  "CUI_Documente_Companii_Stat/36727850/CM/CM_Gabriel_Budescu_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/36727850/CM/Ion Cosmin PETRESCU AA1.pdf",
+  "CUI_Documente_Companii_Stat/36727850/CM/Ion Cosmin PETRESCU CM.pdf",
+  "CUI_Documente_Companii_Stat/36727850/CM/Stefan IONITA AA1.pdf",
+  "CUI_Documente_Companii_Stat/36727850/CM/Stefan IONITA CM.pdf",
+  "CUI_Documente_Companii_Stat/36727850/CV_Bogdan_Pascu.pdf",
+  "CUI_Documente_Companii_Stat/36727850/CV_Budescu_Gabriel_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/36727850/CV_Ion_Cosmin_Petrescu_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/36727850/CV_Lucian_Eduard_Simion_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/36727850/CV_Mirela_Adriana_Pavel.pdf",
+  "CUI_Documente_Companii_Stat/36727850/CV_Stefan_Ionita_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/39669478/CM/CM_Template_CA.pdf",
+  "CUI_Documente_Companii_Stat/39669478/CV_Andrei_Ioan_Costina_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/39669478/CV_Florin_Calin_Mircea_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/39669478/CV_Roxana_Andreea_Tirpe_Manasia_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/40379770/CONTRACTE DE MANDAT/AA1_CM_Ionut_Victor_Radu_CA_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/40379770/CONTRACTE DE MANDAT/AA2_CM_Ionut_Victor_Radu_CA_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/40379770/CONTRACTE DE MANDAT/AA3_CM_Ionut_Victor_Radu_CA_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/40379770/CONTRACTE DE MANDAT/AA4_CM_Ionut_Victor_Radu_CA.pdf",
+  "CUI_Documente_Companii_Stat/40379770/CONTRACTE DE MANDAT/CM_Camelia_Beres.pdf",
+  "CUI_Documente_Companii_Stat/40379770/CONTRACTE DE MANDAT/CM_Ionut_Victor_Radu_CA.pdf",
+  "CUI_Documente_Companii_Stat/40379770/CONTRACTE DE MANDAT/CM_Roxana_Capatoiu_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/40379770/CV_Camelia_Beres.pdf",
+  "CUI_Documente_Companii_Stat/40379770/CV_Roxana_Capatoiu_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/40379770/RAR_UNIREA.pdf",
+  "CUI_Documente_Companii_Stat/40379770/RAR_UNIREA_2026.pdf",
+  "CUI_Documente_Companii_Stat/40817209/CONTRACTE DE MANDAT/CM_Ionel_Georgescu.pdf",
+  "CUI_Documente_Companii_Stat/40817209/CONTRACTE DE MANDAT/CM_Iulian_Offenberg.pdf",
+  "CUI_Documente_Companii_Stat/40817209/CONTRACTE DE MANDAT/CM_Luiza_Marian.pdf",
+  "CUI_Documente_Companii_Stat/40817209/CONTRACTE DE MANDAT/CM_Mirela_Ionescu.pdf",
+  "CUI_Documente_Companii_Stat/40817209/CV_Ionel_Georgescu_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/40817209/CV_Iulian_Offenberg.pdf",
+  "CUI_Documente_Companii_Stat/40817209/CV_Luiza_Marian_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/40817209/CV_Mirela_Ionescu_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/40817209/RAR_TITANPOWER.pdf",
+  "CUI_Documente_Companii_Stat/427282/CV_Adriana_Constantina_Costescu_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/427282/CV_Andreea_Mirela_Stancescu.pdf",
+  "CUI_Documente_Companii_Stat/427282/CV_Dorina_Stan.pdf",
+  "CUI_Documente_Companii_Stat/427282/CV_Ioan_Raceu.pdf",
+  "CUI_Documente_Companii_Stat/427282/CV_Iulian_Ardeleanu.pdf",
+  "CUI_Documente_Companii_Stat/427282/CV_Mariana_Stancu.pdf",
+  "CUI_Documente_Companii_Stat/427282/Contract Mandat/CM_Template_CA.pdf",
+  "CUI_Documente_Companii_Stat/427282/Contract Mandat/CM_Template_DG.pdf",
+  "CUI_Documente_Companii_Stat/427282/RAR_MO.pdf",
+  "CUI_Documente_Companii_Stat/427410/CV_Alina_Prahoveanu.pdf",
+  "CUI_Documente_Companii_Stat/427410/CV_Ciprian_Bozian.pdf",
+  "CUI_Documente_Companii_Stat/427410/CV_Daniel_Cateliu.pdf",
+  "CUI_Documente_Companii_Stat/427410/CV_Florin_Alexandru_Zaharia.pdf",
+  "CUI_Documente_Companii_Stat/427410/CV_Florin_Valentin_Stefan.pdf",
+  "CUI_Documente_Companii_Stat/427410/CV_Gabriela_Anghel.pdf",
+  "CUI_Documente_Companii_Stat/427410/CV_Madalin_Bondalici.pdf",
+  "CUI_Documente_Companii_Stat/427410/CV_Mircea_Stoian.pdf",
+  "CUI_Documente_Companii_Stat/427410/Contract de Mandat/AA1_CM_Alina_Prahoveanu.pdf",
+  "CUI_Documente_Companii_Stat/427410/Contract de Mandat/AA1_CM_Daniel_Cateliu.pdf",
+  "CUI_Documente_Companii_Stat/427410/Contract de Mandat/AA1_CM_Florin_Alexandru_Zaharia.pdf",
+  "CUI_Documente_Companii_Stat/427410/Contract de Mandat/AA1_CM_Madalin_Mihai_Bondalici.pdf",
+  "CUI_Documente_Companii_Stat/427410/Contract de Mandat/AA2_CM_Alina_Prahoveanu.pdf",
+  "CUI_Documente_Companii_Stat/427410/Contract de Mandat/AA2_CM_Daniel_Cateliu.pdf",
+  "CUI_Documente_Companii_Stat/427410/Contract de Mandat/AA2_CM_Florin_Alexandru_Zaharia.pdf",
+  "CUI_Documente_Companii_Stat/427410/Contract de Mandat/AA2_CM_Madalin_Mihai_Bondalici.pdf",
+  "CUI_Documente_Companii_Stat/427410/Contract de Mandat/AA3_CM_Alina_Prahoveanu.pdf",
+  "CUI_Documente_Companii_Stat/427410/Contract de Mandat/AA3_CM_Daniel_Cateliu.pdf",
+  "CUI_Documente_Companii_Stat/427410/Contract de Mandat/AA3_CM_Florin_Alexandru_Zaharia.pdf",
+  "CUI_Documente_Companii_Stat/427410/Contract de Mandat/AA3_CM_Madalin_Mihai_Bondalici.pdf",
+  "CUI_Documente_Companii_Stat/427410/Contract de Mandat/AA_CM_Florin_Valentin_Stefan.pdf",
+  "CUI_Documente_Companii_Stat/427410/Contract de Mandat/CM_Alina_Prahoveanu.pdf",
+  "CUI_Documente_Companii_Stat/427410/Contract de Mandat/CM_Ciprian_Bozian.pdf",
+  "CUI_Documente_Companii_Stat/427410/Contract de Mandat/CM_Daniel_Cateliu.pdf",
+  "CUI_Documente_Companii_Stat/427410/Contract de Mandat/CM_Florin_Alexandru_Zaharia.pdf",
+  "CUI_Documente_Companii_Stat/427410/Contract de Mandat/CM_Florin_Valentin_Stefan.pdf",
+  "CUI_Documente_Companii_Stat/427410/Contract de Mandat/CM_Gabriela_Anghel.pdf",
+  "CUI_Documente_Companii_Stat/427410/Contract de Mandat/CM_Madalin_Mihai_Bondalici.pdf",
+  "CUI_Documente_Companii_Stat/427410/Contract de Mandat/CM_Mircea_Stoian.pdf",
+  "CUI_Documente_Companii_Stat/427410/RAR_POSTA2025.pdf",
+  "CUI_Documente_Companii_Stat/42790517/CONTRACTE DE MANDAT/CM_Aurelia_Vaduva_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/42790517/CONTRACTE DE MANDAT/CM_Marius_Alexandru_Dragu_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/42790517/CONTRACTE DE MANDAT/CM_Mircea_Oancea_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/42790517/CV_Aurelia_Vaduva_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/42790517/CV_Marius_Dragu.pdf",
+  "CUI_Documente_Companii_Stat/42790517/CV_Mircea_Oancea_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/42790517/RAR_BLUEAIR_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/4282451/CM/CM_Template_CA.pdf",
+  "CUI_Documente_Companii_Stat/4282451/CONSILIUL-DE-ADMINISTRATIE-remuneratie.pdf",
+  "CUI_Documente_Companii_Stat/4282451/CV_Flavius_Valeriu_Cladoveanu_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/4282451/CV_Gabriela_Andreea_Nica_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/4282451/CV_Ioan_Cristian_Chirtes.pdf",
+  "CUI_Documente_Companii_Stat/4282451/CV_Miron_Zapciu.pdf",
+  "CUI_Documente_Companii_Stat/4282451/CV_Nicusor_Marian_Buica_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/4475150/CV_Alexandru_Marius_Dragu.pdf",
+  "CUI_Documente_Companii_Stat/4475150/CV_Andrei_Rosca.pdf",
+  "CUI_Documente_Companii_Stat/4475150/CV_Elena_Motoc-Redacted.pdf",
+  "CUI_Documente_Companii_Stat/4475150/Contract Mandat/CM_Template_CA.pdf",
+  "CUI_Documente_Companii_Stat/4475150/RAR_BTTPERLA.pdf",
+  "CUI_Documente_Companii_Stat/44958790/CONTRACTE DE MANDAT/AA_CM_Cristina_Bacaintan.pdf",
+  "CUI_Documente_Companii_Stat/44958790/CONTRACTE DE MANDAT/AA_CM_Silvia_Vlasceanu.pdf",
+  "CUI_Documente_Companii_Stat/44958790/CONTRACTE DE MANDAT/CM_Cristina_Bacaitan.pdf",
+  "CUI_Documente_Companii_Stat/44958790/CONTRACTE DE MANDAT/CM_Cristina_Bacaitan3.pdf",
+  "CUI_Documente_Companii_Stat/44958790/CONTRACTE DE MANDAT/CM_Florian_Cucu.pdf",
+  "CUI_Documente_Companii_Stat/44958790/CONTRACTE DE MANDAT/CM_Raluca_Dobre.pdf",
+  "CUI_Documente_Companii_Stat/44958790/CONTRACTE DE MANDAT/CM_Raluca_Dobre2.pdf",
+  "CUI_Documente_Companii_Stat/44958790/CONTRACTE DE MANDAT/CM_Raluca_Dobre3.pdf",
+  "CUI_Documente_Companii_Stat/44958790/CONTRACTE DE MANDAT/CM_Vlasceanu_Silvia.pdf",
+  "CUI_Documente_Companii_Stat/44958790/CONTRACTE DE MANDAT/CM_Vlasceanu_Silvia2.pdf",
+  "CUI_Documente_Companii_Stat/44958790/CV_Cristina_Bacaitan_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/44958790/CV_Florin_Iulian_Cucu.pdf",
+  "CUI_Documente_Companii_Stat/44958790/CV_Raluca_Dobre_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/44958790/CV_Silvia_Vlasceanu_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/44958790/RAR_FELDIOARA.pdf",
+  "CUI_Documente_Companii_Stat/45374854/CM/CM_Template_CA.pdf",
+  "CUI_Documente_Companii_Stat/45374854/CM/CM_Template_CF.pdf",
+  "CUI_Documente_Companii_Stat/45374854/CM/CM_Template_DG.pdf",
+  "CUI_Documente_Companii_Stat/45374854/CV_Bogdan_Termegan.pdf",
+  "CUI_Documente_Companii_Stat/45374854/CV_Constantin_Saragea_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/45374854/CV_Cristian_Ioan_Anton_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/45374854/CV_Dragos_Stefan_Roibu_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/45374854/CV_Ionut_Sorin_Purica_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/45374854/CV_Sorin_Chirita_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/45374854/RAR_NUCLEARSERV_2026.pdf",
+  "CUI_Documente_Companii_Stat/457747/CM/CM_Template_CA.pdf",
+  "CUI_Documente_Companii_Stat/457747/CM/CM_Template_DG.pdf",
+  "CUI_Documente_Companii_Stat/457747/CM/CM_Template_DGA.pdf",
+  "CUI_Documente_Companii_Stat/457747/CV_Codruta_Coiculescu.pdf",
+  "CUI_Documente_Companii_Stat/457747/CV_Florin_Andrei.pdf",
+  "CUI_Documente_Companii_Stat/457747/CV_George_Boroda.pdf",
+  "CUI_Documente_Companii_Stat/457747/CV_Maria_Laura_Avacaritei.pdf",
+  "CUI_Documente_Companii_Stat/457747/CV_Marius_Mihail_Stoianovici.pdf",
+  "CUI_Documente_Companii_Stat/457747/CV_Mihail_Cristian_Laslo.pdf",
+  "CUI_Documente_Companii_Stat/472771/CM/CM_Template_CA.pdf",
+  "CUI_Documente_Companii_Stat/472771/CV_Adrian_Ioan_Rus.pdf",
+  "CUI_Documente_Companii_Stat/472771/CV_Dragos_Catalin_Vasilachi.pdf",
+  "CUI_Documente_Companii_Stat/472771/CV_Fanica_Carnu.pdf",
+  "CUI_Documente_Companii_Stat/472771/CV_Robert_Stefan_Lisenche.pdf",
+  "CUI_Documente_Companii_Stat/472771/RAR_ROMTEHNICA.pdf",
+  "CUI_Documente_Companii_Stat/477647/CM/AA_CM_Template_CA.pdf",
+  "CUI_Documente_Companii_Stat/477647/CM/CM_Template_CA.pdf",
+  "CUI_Documente_Companii_Stat/477647/CV_Anca_Daniela_Boagiu.pdf",
+  "CUI_Documente_Companii_Stat/477647/CV_Dorian_Farkas.pdf",
+  "CUI_Documente_Companii_Stat/477647/CV_Iulian_Daniel_Idolu.pdf",
+  "CUI_Documente_Companii_Stat/477647/CV_Iuliana_Cristiana_Barca.pdf",
+  "CUI_Documente_Companii_Stat/477647/CV_Mirel_Alexandru_Marcu.pdf",
+  "CUI_Documente_Companii_Stat/477647/CV_Monica_Sasarman_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/477647/RAR_TAROM.pdf",
+  "CUI_Documente_Companii_Stat/48790613/CM/CM_Template_CA.pdf",
+  "CUI_Documente_Companii_Stat/48790613/CV_Adela_Brinzan_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/48790613/CV_Dorina_Jianu.pdf",
+  "CUI_Documente_Companii_Stat/48790613/CV_Mihaela_Popovici.pdf",
+  "CUI_Documente_Companii_Stat/48790613/CV_Olga_Costescu_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/48790613/CV_Ovidiu_Balu.pdf",
+  "CUI_Documente_Companii_Stat/48790613/RAR_CCGT_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/49176892/CV_Ioana_Tanase.pdf",
+  "CUI_Documente_Companii_Stat/49176892/CV_Mioara_Popescu.pdf",
+  "CUI_Documente_Companii_Stat/49176892/CV_Raluca_Ana_Maria_Nicolescu.pdf",
+  "CUI_Documente_Companii_Stat/49176892/CV_Razvan_Iuliu_Prundeanu.pdf",
+  "CUI_Documente_Companii_Stat/49176892/CV_Simina_Ana_Bossennec.pdf",
+  "CUI_Documente_Companii_Stat/49176892/CV_Stefan_Nanu.pdf",
+  "CUI_Documente_Companii_Stat/49176892/RAR_BID.pdf",
+  "CUI_Documente_Companii_Stat/49594720/CONTRACTE DE MANDAT/CM_Antonie_Marius_Negru_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/49594720/CONTRACTE DE MANDAT/CM_Cornel_Dan_Fara.pdf",
+  "CUI_Documente_Companii_Stat/49594720/CONTRACTE DE MANDAT/CM_Liviu_Marsavina_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/49594720/CONTRACTE DE MANDAT/CM_Pavel_Casian_Nitulescu_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/49594720/CV_Antonie_Marius_Negru_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/49594720/CV_Cornel_Dan_Fara_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/49594720/CV_Liviu_Marsavina.pdf",
+  "CUI_Documente_Companii_Stat/49594720/CV_Pavel_Casian_Nitulescu_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/50826310/CONTRACTE DE MANDAT/AA1_CM_Daniel_Apostolache1_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/50826310/CONTRACTE DE MANDAT/AA1_CM_Daniel_Apostolache2_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/50826310/CONTRACTE DE MANDAT/CM_Adrian_Daniel_Gavruta.pdf",
+  "CUI_Documente_Companii_Stat/50826310/CONTRACTE DE MANDAT/CM_Daniel_Apostolache1_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/50826310/CONTRACTE DE MANDAT/CM_Daniel_Apostolache2_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/50826310/CONTRACTE DE MANDAT/CM_Daniel_Apostolache3_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/50826310/CONTRACTE DE MANDAT/CM_Gabriel_Budescu.pdf",
+  "CUI_Documente_Companii_Stat/50826310/CV_Adrian_Daniel_Gavruta_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/50826310/CV_Daniel_Apostolache_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/50826310/CV_Gabriel_Budescu_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/50826310/RAR_CARPATICA.pdf",
+  "CUI_Documente_Companii_Stat/5205651/CM/CM_Alexandru_Anghel.pdf",
+  "CUI_Documente_Companii_Stat/5205651/CM/CM_Bogdan_Stelian_Mindrescu.pdf",
+  "CUI_Documente_Companii_Stat/5205651/CM/CM_Eduard_Mike.pdf",
+  "CUI_Documente_Companii_Stat/5205651/CM/CM_George_Bogdan_Ilea.pdf",
+  "CUI_Documente_Companii_Stat/5205651/CM/CM_Lucian_Dorel_Taropa.pdf",
+  "CUI_Documente_Companii_Stat/5205651/CM/CM_Mihai_Neacsu.pdf",
+  "CUI_Documente_Companii_Stat/5205651/CM/CM_Nicolae_Octavian_Stoica_CA.pdf",
+  "CUI_Documente_Companii_Stat/5205651/CM/CM_Nicolae_Octavian_Stoica_DG.pdf",
+  "CUI_Documente_Companii_Stat/5205651/CV_Alexandru_Anghel.pdf",
+  "CUI_Documente_Companii_Stat/5205651/CV_Bogdan_Stelian_Mindrescu.pdf",
+  "CUI_Documente_Companii_Stat/5205651/CV_Eduard_Mike.pdf",
+  "CUI_Documente_Companii_Stat/5205651/CV_George_Bogdan_Ilea.pdf",
+  "CUI_Documente_Companii_Stat/5205651/CV_Lucian_Dorel_Taropa.pdf",
+  "CUI_Documente_Companii_Stat/5205651/CV_Mihai_Neacsu_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/5205651/CV_Nicolae_Octavian_Stoica_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/5205651/RAR_CAA.pdf",
+  "CUI_Documente_Companii_Stat/5439903/CONTRACTE DE MANDAT/CM_Alina_Mihaela_Toma(1)_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/5439903/CONTRACTE DE MANDAT/CM_Alina_Mihaela_Toma_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/5439903/CONTRACTE DE MANDAT/CM_Ciprian_Chiorean_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/5439903/CONTRACTE DE MANDAT/CM_Diana_Lazar_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/5439903/CONTRACTE DE MANDAT/CM_Robert_Stefan_Lisenche_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/5439903/CONTRACTE DE MANDAT/CM_Vladimir_Mihai_Selaru_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/5439903/CV_Alina_Mihaela_Toma.pdf",
+  "CUI_Documente_Companii_Stat/5439903/CV_Ciprian_Chiorean.pdf",
+  "CUI_Documente_Companii_Stat/5439903/CV_Diana_Lazar.pdf",
+  "CUI_Documente_Companii_Stat/5439903/CV_Robert_Stefan_Lisenche.pdf",
+  "CUI_Documente_Companii_Stat/5439903/CV_Vladimir_Mihai_Selaru.pdf",
+  "CUI_Documente_Companii_Stat/7061781/CM_Template_CA.pdf",
+  "CUI_Documente_Companii_Stat/7061781/CV_Andrei_Gabriel_Benghea_Malaies_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/7061781/CV_Bogdan_Laurentiu_Voicu_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/7061781/CV_Laurentiu_Trocan_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/7061781/RAR_RASIROM.pdf",
+  "CUI_Documente_Companii_Stat/8359779/CM/CM_Template_CA_Piatadegros.pdf",
+  "CUI_Documente_Companii_Stat/8359779/CV_Cristian_Munteanu_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/8359779/CV_Sergiu_Vaduva_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/938970/CM/AA_CM_Ioan_Manu_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/938970/CM/CM_Dumitru_Mischie.pdf",
+  "CUI_Documente_Companii_Stat/938970/CM/CM_Gabriela_Anghel_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/938970/CM/CM_Ioan_Manu_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/938970/CM/CM_Iulia_Tanase_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/938970/CV_Dumitru_Mischie_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/938970/CV_Gabriela_Anghel_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/938970/CV_Ioan_Manu.pdf",
+  "CUI_Documente_Companii_Stat/938970/CV_Iulia_Tanase_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/938970/CV_Laurentiu_Dinu.pdf",
+  "CUI_Documente_Companii_Stat/938970/RAR_UAMORENI.pdf",
+  "CUI_Documente_Companii_Stat/9825567/CM/CM_Ionut_Costea_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/9825567/CM/CM_Razvan_Matei_Marian_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/9825567/CM/CM_Stefanita_Munteanu_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/9825567/CV_Gabriel_Sorin_Batalu_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/9825567/CV_Ionut_Costea_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/9825567/CV_Razvan_Matei_Marian_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/9825567/CV_Sorin_Batalu_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/9825567/CV_Stefanita_Munteanu.pdf"
  ],
  "mari": [
   "CUI_Documente_Companii_Stat/13863739/CM/CM_Ioana_Diaconu.pdf",
   "CUI_Documente_Companii_Stat/13863739/CM/CM_Mariana_Miclaus.pdf",
   "CUI_Documente_Companii_Stat/14325290/CM/CM_Template_CA.pdf",
   "CUI_Documente_Companii_Stat/14373832/CM/CM_Cornelia_Nastase-redacted.pdf",
-  "CUI_Documente_Companii_Stat/14373832/CM/CM_Dumitru_Mischie_Redacted.pdf"
+  "CUI_Documente_Companii_Stat/14373832/CM/CM_Dumitru_Mischie_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/14373832/CM/CM_Mihaela_Cotiga_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/1769224/CM/CM_Nicusor_Ciulea.pdf",
+  "CUI_Documente_Companii_Stat/1890659/CONTRACTE MANDAT/CM_Corneliu_Buzu-redacted.pdf",
+  "CUI_Documente_Companii_Stat/1890659/CONTRACTE MANDAT/CM_Florin_Aurel_Neghina.pdf",
+  "CUI_Documente_Companii_Stat/2351555/CM/CM_Vasilica_Grigoriu.pdf",
+  "CUI_Documente_Companii_Stat/2978636/CONTRACTE DE MANDAT/CM_Constanta_Nicolau.pdf",
+  "CUI_Documente_Companii_Stat/30267310/CM/CM_Constantin_Cosmin_Trufelea_Redacted.pdf",
+  "CUI_Documente_Companii_Stat/30267310/CM/CM_Ion_Balasoiu_Redacted.pdf"
  ],
  "mascate": [
   {
@@ -702,6 +1544,759 @@
    ],
    "sha256_original": "887ccfbf55083a3838e34b16e7fdfb7c08a6f8660a16a5ab320edc3f53dd2df5",
    "sha256_publicat": "254b8431306146950b322ab3dcc1c85e2e4172ba5f1b4c12d7f238dcc670772c"
+  },
+  {
+   "cale": "CUI_Documente_Companii_Stat/14373832/CM/CM_Mihaela_Cotiga_Redacted.pdf",
+   "tip_date": [
+    "date deja acoperite în original"
+   ],
+   "sha256_original": "9eea0990999adc687ef7c5809a8e4dfbd4c219c674a3bbcb67098ac69b8250c7",
+   "sha256_publicat": "d3415be427d6760506da74172fef8213da66b733714dfa91631cc125e503355b"
+  },
+  {
+   "cale": "CUI_Documente_Companii_Stat/14373832/CV_Nastase_Cornelia.pdf",
+   "tip_date": [
+    "date deja acoperite în original"
+   ],
+   "sha256_original": "c664bbdc6c4f9d538397da37baac1318a804ee022fda9852a7dcfd2c459aa8ba",
+   "sha256_publicat": "fd3418ff7af1c1a6e4a59ab18dc50d1822678458099b037145eafac841dd7c49"
+  },
+  {
+   "cale": "CUI_Documente_Companii_Stat/14423850/CM/CM_Ion_Popescu.pdf",
+   "tip_date": [
+    "date deja acoperite în original"
+   ],
+   "sha256_original": "be056235de332da59297f546bd96c770dc2d341943f9bd9e4be48340659da4f9",
+   "sha256_publicat": "9bee82e9ab8ae0e4a7266076be46b63b1592611d8b939e8bf78d4439fff7e959"
+  },
+  {
+   "cale": "CUI_Documente_Companii_Stat/14423850/CV_Aurelia_Vaduva.pdf",
+   "tip_date": [
+    "date deja acoperite în original"
+   ],
+   "sha256_original": "d341b2844f0e2c514032ccf7e8539e0c242655cbb5a3aeafa43917981b42f627",
+   "sha256_publicat": "a082f8835a76378764ff3478f160e27cacd246a895490ba2d77260a627768f2c"
+  },
+  {
+   "cale": "CUI_Documente_Companii_Stat/14469423/CV_Ioan_Barsan_Redacted.pdf",
+   "tip_date": [
+    "telefon personal"
+   ],
+   "sha256_original": "988783f48a6aa438ff4ccc23bb99978b1bdedc75ce800b00742c3fdf6f6623f2",
+   "sha256_publicat": "389b2aba5fdcba5cab51ee6a094f4e7d9e8ecca979251a454631ce28f42e050e"
+  },
+  {
+   "cale": "CUI_Documente_Companii_Stat/14469423/CV_Marius_Cristian_Sava.pdf",
+   "tip_date": [
+    "date deja acoperite în original"
+   ],
+   "sha256_original": "4ec19bf0e86c0338cdcdb2d4ebe470e90c0407b836305f2daa4958e3d0557ad1",
+   "sha256_publicat": "4827f32607a76fd78ae7d35813936c82659f3da7b623d442c89aa5ba2fc664bb"
+  },
+  {
+   "cale": "CUI_Documente_Companii_Stat/14531223/Contract de mandat/CM_Chifelea_Marin_Redacted.pdf",
+   "tip_date": [
+    "CNP",
+    "serie de buletin",
+    "adresă de domiciliu"
+   ],
+   "sha256_original": "d2f4d56f32b43c79c8cb8b7e653d55af25c32511178753e453dbe5eee4ad38af",
+   "sha256_publicat": "b592bc8a45ee48ffe0ce19e23ed72bd428f90f2f8c3a2f4414b0d03079829a0f"
+  },
+  {
+   "cale": "CUI_Documente_Companii_Stat/14814475/CV_Ecaterina_Paun.pdf",
+   "tip_date": [
+    "adresă de domiciliu"
+   ],
+   "sha256_original": "a62d00d3184114e087e698ee6281cabf887a71e5be0f7adf51b58e008c63fe4f",
+   "sha256_publicat": "af174f7f23b451fb37c9e27207259afef1b1720e5d337d473f5d98eb608c1c4b"
+  },
+  {
+   "cale": "CUI_Documente_Companii_Stat/14893410/CV_Adrian_Olteanu.pdf",
+   "tip_date": [
+    "adresă de domiciliu",
+    "telefon personal"
+   ],
+   "sha256_original": "401f8562ef16496bd440f1d6e3647e082b85f613a0870cdcc880f3e79f2536bd",
+   "sha256_publicat": "b986703630cac4ba9a35254bf9955336d22ae9536a233546970b74c85931a079"
+  },
+  {
+   "cale": "CUI_Documente_Companii_Stat/14893410/CV_George_Adrian_Turmac.pdf",
+   "tip_date": [
+    "date deja acoperite în original"
+   ],
+   "sha256_original": "19a115c69233f7463a0d93276b0e4f9ea645c13356db099b16613cba2b9ec71d",
+   "sha256_publicat": "f80a30cfd191b6ac2120c6f46d7df2e06dde6cc216ef09f6013f856afc27fefa"
+  },
+  {
+   "cale": "CUI_Documente_Companii_Stat/14893410/CV_Nelu_Vasile_Barbu.pdf",
+   "tip_date": [
+    "date deja acoperite în original"
+   ],
+   "sha256_original": "26c2d78db8623a8979d7e99ced47cab2cce2fc481592184a2e2f71b827ba3165",
+   "sha256_publicat": "fa2cb063399efcf2cd970594c3f75c097ec03b21502605a3cfbddd5f841fa0c8"
+  },
+  {
+   "cale": "CUI_Documente_Companii_Stat/14893410/CV_Osman_Akan.pdf",
+   "tip_date": [
+    "date deja acoperite în original"
+   ],
+   "sha256_original": "4ed62bbbd219e1c0150d3e8f960f6033566160906afc60b87d831699cdb40970",
+   "sha256_publicat": "e1bf3cc238ee0c70014687284133f96fa31111b79c6f09c08d2bd1bc7fdd003d"
+  },
+  {
+   "cale": "CUI_Documente_Companii_Stat/14923006/CONTRACTE DE MANDAT/CM_Alexandru_Cosmin_Gheorghe.pdf",
+   "tip_date": [
+    "date deja acoperite în original"
+   ],
+   "sha256_original": "c45c6a00e1e68413123ee7050801cb79002a137c341eaab7b5d79d45f49b5dd9",
+   "sha256_publicat": "3b00b575a6a5d0f534c569145de39d23bd87df3cc9dd2b2875aac8ce06848619"
+  },
+  {
+   "cale": "CUI_Documente_Companii_Stat/14923006/CONTRACTE DE MANDAT/CM_Dan_Artur_Stratan.pdf",
+   "tip_date": [
+    "date deja acoperite în original"
+   ],
+   "sha256_original": "c36c21afede32e829fbbb62c0d5e05af396c9c57b0422725497d8558e1a77884",
+   "sha256_publicat": "957e574455b984fcddb2a30ce49956e8d1655b144f0cbf4d6b414e0886c97b86"
+  },
+  {
+   "cale": "CUI_Documente_Companii_Stat/14923006/CONTRACTE DE MANDAT/CM_Gavrila_Marius_Baias.pdf",
+   "tip_date": [
+    "date deja acoperite în original"
+   ],
+   "sha256_original": "69c621d6111d9a4a75907a9af6842a0aece31093fd0fb6866467f7b8d464c35e",
+   "sha256_publicat": "382eb4397974101a1d40e19145d947eaa90ebe31fd74cfa9360cfd3ca724d1bf"
+  },
+  {
+   "cale": "CUI_Documente_Companii_Stat/14923006/CONTRACTE DE MANDAT/CM_Laura_Daniela_Mihai.pdf",
+   "tip_date": [
+    "date deja acoperite în original"
+   ],
+   "sha256_original": "6ccdadf4a1e64be6d074e969a23253f1a9b5ca5b4bc715d8735f60af81914f82",
+   "sha256_publicat": "e1f713d7a67aa95c1d85effbac9533e62bcf8907d2c641a341ddb14a898209ce"
+  },
+  {
+   "cale": "CUI_Documente_Companii_Stat/14923006/CONTRACTE DE MANDAT/CM_Liviu_Malureanu.pdf",
+   "tip_date": [
+    "date deja acoperite în original"
+   ],
+   "sha256_original": "c0916d2b8bd923c16a68f5c8b17c7ff51b81146192eb6b9382b9e69e44678d66",
+   "sha256_publicat": "1e531384ccf2b9f8f9f347b53cd51081766b930791958f93c47affa4356a8f71"
+  },
+  {
+   "cale": "CUI_Documente_Companii_Stat/14923006/CV_Dan_Artur_Stratan.pdf",
+   "tip_date": [
+    "date deja acoperite în original"
+   ],
+   "sha256_original": "4d193d47eb389510b5a9daf92ed781b7c3efa58b97df9acf98262c302a061a95",
+   "sha256_publicat": "4c1a49b738752f9d6674f4364a8e72ab3bc8c029b5430b714fdc0ec699fb6ef8"
+  },
+  {
+   "cale": "CUI_Documente_Companii_Stat/14923006/CV_Gavrila_Marius_Baias.pdf",
+   "tip_date": [
+    "date deja acoperite în original"
+   ],
+   "sha256_original": "c65e868896c47799a012f1f911353091c65cc48b48f4ad7731e3b13c06f1d3cd",
+   "sha256_publicat": "d44b876cb78a690c35d716f47b6c0d685b2c971c2cc82430503b8aaedb292e2b"
+  },
+  {
+   "cale": "CUI_Documente_Companii_Stat/14923006/CV_Laura_Daniela_Mihai.pdf",
+   "tip_date": [
+    "date deja acoperite în original"
+   ],
+   "sha256_original": "c1fe2a707385a847c15b90758264be6d0d14008b9b5d3980089dd13a7c8231e9",
+   "sha256_publicat": "0643b5600790ba3ff9c753506af2ead1efccd3b087fdacc8acaf36073564140a"
+  },
+  {
+   "cale": "CUI_Documente_Companii_Stat/14923006/CV_Liviu_Malureanu.pdf",
+   "tip_date": [
+    "date deja acoperite în original"
+   ],
+   "sha256_original": "84add04c5ec328bad66143f42f1c125f18704cca2c4290f5e30cf1783788851d",
+   "sha256_publicat": "fe451d8348f57cfd8fd7e802ea9e66e03a1962532925a577ccdbd14e58973ea6"
+  },
+  {
+   "cale": "CUI_Documente_Companii_Stat/15189596/CONTRACTE DE MANDAT/CM_Marcel_Vilca.pdf",
+   "tip_date": [
+    "date deja acoperite în original"
+   ],
+   "sha256_original": "c9f409d6b7160dabe9e769d98bcc76b1416d1c85f0991ea62a9340e8b14ef3d2",
+   "sha256_publicat": "2e7dc1da183ba7db22cc05336a9bde712ddfe6246cbb8f086dfdf80a748517fe"
+  },
+  {
+   "cale": "CUI_Documente_Companii_Stat/15189596/CV_Ionut_Ciucur.pdf",
+   "tip_date": [
+    "date deja acoperite în original"
+   ],
+   "sha256_original": "a5e6219a06a208e8f652352ad903dfddf53b7a1a43fa5c1b62f656ca2dd3986c",
+   "sha256_publicat": "ae935bd78467e27475db1fb9c0098cdd57b32ad9005c94a72f96f8bfa75fde79"
+  },
+  {
+   "cale": "CUI_Documente_Companii_Stat/15189596/CV_Irina_Mihaela_Barbu.pdf",
+   "tip_date": [
+    "date deja acoperite în original"
+   ],
+   "sha256_original": "6ea38d951f87f65583438b1cfa643b399f113d4b12ccad56ce70cda3fb5a491b",
+   "sha256_publicat": "262d054f7b524e156524275346661d6c901e765b003acce8ea9160d7d28f5bf1"
+  },
+  {
+   "cale": "CUI_Documente_Companii_Stat/15189596/CV_Marcel_Vilca.pdf",
+   "tip_date": [
+    "telefon personal",
+    "date deja acoperite în original"
+   ],
+   "sha256_original": "b9fb12341e08d409b0808b7a63bcd3ebbe780e1494edf653d6f4c1064d7df2fc",
+   "sha256_publicat": "a66b38bb1fbad4347778fa847c41dba186c233a02b13e61b9bd1a07fc9a20c83"
+  },
+  {
+   "cale": "CUI_Documente_Companii_Stat/15551423/CM/CM_Liviu_Malureanu_Redacted.pdf",
+   "tip_date": [
+    "date deja acoperite în original"
+   ],
+   "sha256_original": "2425d77f12bf0871d5c5ef5f575c88d7dc37b24ad5a13ea9b91a489ba81145db",
+   "sha256_publicat": "6e4f630f627673b87da67dd24de74a8f527ffde68d4ab7f0e15e9787635d2694"
+  },
+  {
+   "cale": "CUI_Documente_Companii_Stat/1573170/CONTRACTE DE MANDAT/CM_Claudiu_Daniel_Teliceanu.pdf",
+   "tip_date": [
+    "CNP"
+   ],
+   "sha256_original": "5827b0715257ab78f33a680febb3424964d2c109015868eb212b70ae304d43fe",
+   "sha256_publicat": "aa1e95b6f8971bc1700eca15704a61bafe93635d014f82f514b8b04cba6c5ed0"
+  },
+  {
+   "cale": "CUI_Documente_Companii_Stat/1589932/CM/CM_CA_ Marius_Adrian_Cojoc.pdf",
+   "tip_date": [
+    "adresă de domiciliu"
+   ],
+   "sha256_original": "f9fa0b16930f3865d396b9433edb121807d4e5bbc122f3a0ad4c749312c1fadd",
+   "sha256_publicat": "422d378e7acf1ac1662f7a8761f91289f3ce2f73653d96d876992e2a4154a93f"
+  },
+  {
+   "cale": "CUI_Documente_Companii_Stat/1589932/CM/CM_Constanta_Coman.pdf",
+   "tip_date": [
+    "date deja acoperite în original"
+   ],
+   "sha256_original": "5a0aae857ee192f6ca5988c47de8b8c296c117de2191b1356db2a0c3d196bcb0",
+   "sha256_publicat": "47b804dbab20b2365ad1d8d3c49750e183ff0ef2c5a303ff407463e35913974b"
+  },
+  {
+   "cale": "CUI_Documente_Companii_Stat/1589932/CM/CM_Cristian_Citu_Radu.pdf",
+   "tip_date": [
+    "adresă de domiciliu"
+   ],
+   "sha256_original": "e70cec6285f0f3803c6f0d140326b1d22a24a76f891ed8a60f657177743c095e",
+   "sha256_publicat": "812f1b46b6c6fd033b590936364046e9211da79b275fc6bd2027c9df9ea9be10"
+  },
+  {
+   "cale": "CUI_Documente_Companii_Stat/1589932/CM/CM_Laurentiu_Andrei_Ilie.pdf",
+   "tip_date": [
+    "adresă de domiciliu"
+   ],
+   "sha256_original": "7f3065d74f7ec64491bcb0220a13dee6e8dc8838f5b39bc29360aaca341e3e9f",
+   "sha256_publicat": "3c16f1fd51addd0bd287729107900de8b79a273ad80dc0663ebd0ffa700aea18"
+  },
+  {
+   "cale": "CUI_Documente_Companii_Stat/1590040/CM/CM_Mihnea_Jida_Redacted.pdf",
+   "tip_date": [
+    "date deja acoperite în original"
+   ],
+   "sha256_original": "0ae5165359fa28861bb90c39c04ab679f9aa5ee83c77961e62c0dd3a44d97b82",
+   "sha256_publicat": "c1901f3aa515ce85b034a6ab96feb270283a3b378b44e9aaf35d90d9a13f8f8e"
+  },
+  {
+   "cale": "CUI_Documente_Companii_Stat/1590040/CV_Cristian_Bordei.pdf",
+   "tip_date": [
+    "date deja acoperite în original"
+   ],
+   "sha256_original": "ff63af557c8164943e9002d4ec488f3b800ff349b485f01eb8953700ea7f1cc8",
+   "sha256_publicat": "b4a79917d29a30437c6639920b5c993c870219dd1ddfc19138ebbd786ce25f01"
+  },
+  {
+   "cale": "CUI_Documente_Companii_Stat/1590040/CV_Dragos_Octavian_Constantin.pdf",
+   "tip_date": [
+    "date deja acoperite în original"
+   ],
+   "sha256_original": "4ebeb3ead37760664af3ca4b86d12e54aaf98d36a24ac852ac37b1bade651bb0",
+   "sha256_publicat": "da58610c6feeb3ff8da90ec41347ddf0600771d3f4e302a10038713616db4fd1"
+  },
+  {
+   "cale": "CUI_Documente_Companii_Stat/1590040/RAR SNAM.pdf",
+   "tip_date": [
+    "date deja acoperite în original"
+   ],
+   "sha256_original": "29795392a22b5920118cdea338a2ffa6a5f2f7c47d87804320919e5e3213d253",
+   "sha256_publicat": "f47defc6c4f37c8bf9f058fc58ee172ea86771a3a9aa39b1acd50c8014276683"
+  },
+  {
+   "cale": "CUI_Documente_Companii_Stat/1590236/CM/CM_Mihai_Alecu.pdf",
+   "tip_date": [
+    "CNP",
+    "serie de buletin",
+    "adresă de domiciliu"
+   ],
+   "sha256_original": "4947abe59b7e94bd0b51878bf4ce188eadd296d4fcc0b8908220c57493134905",
+   "sha256_publicat": "165938ccae6e34504025c9d3a4ac3f1050224c04d42b27c00130e963594968aa"
+  },
+  {
+   "cale": "CUI_Documente_Companii_Stat/16054368/CV_Alin_Nicolae_Dumitru.pdf",
+   "tip_date": [
+    "date deja acoperite în original"
+   ],
+   "sha256_original": "686492ac70200dbebb5cb51b0ddcf60d2128ed8581dbe83800323e480b5dc289",
+   "sha256_publicat": "846bc6d4d93e52f2dae35ed1b1d4f38244c821bea48665bedf8ecc56bbd0eb74"
+  },
+  {
+   "cale": "CUI_Documente_Companii_Stat/16054368/Contarcte mandat/CM_Costin_Mihalache.pdf",
+   "tip_date": [
+    "serie de buletin",
+    "adresă de domiciliu"
+   ],
+   "sha256_original": "20793019b6ca2f840f7b7320461471a6cecdce33ce93d909787d2b1516283f5b",
+   "sha256_publicat": "36ef2fbda4f9acb54f70fa25bf31e80274a909a8aa5efc99f17c469499b97e42"
+  },
+  {
+   "cale": "CUI_Documente_Companii_Stat/16054368/Contarcte mandat/CM_Ionut_Masala.pdf",
+   "tip_date": [
+    "CNP",
+    "serie de buletin",
+    "adresă de domiciliu"
+   ],
+   "sha256_original": "27364b856dc870deef4a4b9a7af69012ce742c3777991aef130e4ee30a2774da",
+   "sha256_publicat": "2b411b68f4a6edc28d0ceea2322c9ca83b9917ba03f21b31acc5a426335da20c"
+  },
+  {
+   "cale": "CUI_Documente_Companii_Stat/16054368/RAR_CNAIR.pdf",
+   "tip_date": [
+    "date deja acoperite în original"
+   ],
+   "sha256_original": "e2a53fff00b89da9c42a5c94eeaa539863b3ad8ca34cbf38ebfec053922dca6e",
+   "sha256_publicat": "af842557a6070352beef03aa9cc13ab3544c969c49f064346d27567333abfa20"
+  },
+  {
+   "cale": "CUI_Documente_Companii_Stat/16368506/CV_Marius_Rof.pdf",
+   "tip_date": [
+    "date deja acoperite în original"
+   ],
+   "sha256_original": "c51bfae76e71487d8b9eb4726e83d5aaaa2d70c108021cf749d8c3eafcfa711c",
+   "sha256_publicat": "fb69feda4ff1296bcbbafa023a3d3aab8d5fa16a5472b01cba69d2375058b8ec"
+  },
+  {
+   "cale": "CUI_Documente_Companii_Stat/1644670/CV_Romeo_Marin.pdf",
+   "tip_date": [
+    "date deja acoperite în original"
+   ],
+   "sha256_original": "02eea3c63e7e7cae0dfc534ba713ff6b4dcfbd3025e3a6d3a7dedec3de2004be",
+   "sha256_publicat": "9b02e74dde918762625ac6f67b35d944086ee6244f76ef50bd3f38124c551597"
+  },
+  {
+   "cale": "CUI_Documente_Companii_Stat/16695222/CM/CM_Silviana_Mateescu.pdf",
+   "tip_date": [
+    "date deja acoperite în original"
+   ],
+   "sha256_original": "d4bc81846082d2798355cfe93697c13879c48c220c49301706466ee8e23d4ea4",
+   "sha256_publicat": "0ca938f1dbaa1133c89b4e8ada16b024b6b5c1ae236f24bb1b7755988a7e0a48"
+  },
+  {
+   "cale": "CUI_Documente_Companii_Stat/16695222/CM/CM_Vasile_Cocos.pdf",
+   "tip_date": [
+    "date deja acoperite în original"
+   ],
+   "sha256_original": "ef970ea78fb32dd013e8c212d06cf190c55f147749585a4604470e80f2b012d9",
+   "sha256_publicat": "9fbb5f90dec923ee8423177192d5aabb820dffc717d0a13159596be6d930b515"
+  },
+  {
+   "cale": "CUI_Documente_Companii_Stat/1890659/CONTRACTE MANDAT/CM_Corneliu_Buzu-redacted.pdf",
+   "tip_date": [
+    "date deja acoperite în original"
+   ],
+   "sha256_original": "ac8796d7afea8e239d3737b4fa8221b43a6add698c01cc83a519acd01411954e",
+   "sha256_publicat": "30b038f33c0f74839b5816bd685c501ec45a42c0bb98cf6f40e30865a28568ce"
+  },
+  {
+   "cale": "CUI_Documente_Companii_Stat/1890659/CONTRACTE MANDAT/CM_Florin_Aurel_Neghina.pdf",
+   "tip_date": [
+    "date deja acoperite în original"
+   ],
+   "sha256_original": "3e7ec87f6034ccadccb66a9f1e7a6ce2ed42ac3e092149f963fa0ddaf4c1bb6f",
+   "sha256_publicat": "f238972f34ac1b8a82b3642ccafade3be037f1bb6678c2d5fa348676307266b7"
+  },
+  {
+   "cale": "CUI_Documente_Companii_Stat/2117946/CONTRACTE DE MANDAT/CM_Ioan_Narcis_Chisalita.pdf",
+   "tip_date": [
+    "date deja acoperite în original"
+   ],
+   "sha256_original": "7bdadc020b430ba6c265b6262814e82ff0c290f9cb3d481b5e1abc8551186784",
+   "sha256_publicat": "8ed5d68cffd9ec9dbad10608c3ad1f78a8a91c291b632f221f1ea1b37045d924"
+  },
+  {
+   "cale": "CUI_Documente_Companii_Stat/2326144/CV_Nicolae_Tutunaru.pdf",
+   "tip_date": [
+    "adresă de domiciliu",
+    "telefon personal",
+    "date deja acoperite în original"
+   ],
+   "sha256_original": "501ca6def89dc26487b4639d0dc931b49d0c64fe4e8fc614655f4ae3c9ae5a14",
+   "sha256_publicat": "ad8996ea61b77fe8aa4608901bfcb03d57a9e0a492df4efa626ff34b4a1ed3db"
+  },
+  {
+   "cale": "CUI_Documente_Companii_Stat/2326144/CV_Simona_Smarandache.pdf",
+   "tip_date": [
+    "date deja acoperite în original"
+   ],
+   "sha256_original": "b9b33e75524b5699b2aa942de6fbfb86a84ba14fbfa8a4d17807766b96359631",
+   "sha256_publicat": "7ce90debd1016c1ba36ef4a590d2058a43850699369759b30635c67ae70a1c70"
+  },
+  {
+   "cale": "CUI_Documente_Companii_Stat/2351555/CV_Anca_Mitu.pdf",
+   "tip_date": [
+    "date deja acoperite în original"
+   ],
+   "sha256_original": "28605e5ebb681db5c3c667ccbbd667840bd8908c6cc739d37c2c3e88a39f7c1a",
+   "sha256_publicat": "6dba904a424ba4b7456f8ae1fbc24dc3ebe5ebe69c069209de6bfc9fd6cee93d"
+  },
+  {
+   "cale": "CUI_Documente_Companii_Stat/2413593/CM/CM_Constantin_Brezoi_Redacted.pdf",
+   "tip_date": [
+    "date deja acoperite în original"
+   ],
+   "sha256_original": "1cad1b1d89ac7ccfa9752a5f087cbdd4b3a6bf8a6f85bad93982819929bc50d4",
+   "sha256_publicat": "74e987bc7cfc5b1a2fac75492c25db545ce3afe5b123f4a1486ecd40a280add2"
+  },
+  {
+   "cale": "CUI_Documente_Companii_Stat/2423562/CM/CM_Constantin Marian Mihai.pdf",
+   "tip_date": [
+    "date deja acoperite în original"
+   ],
+   "sha256_original": "88c697e5cd34c24893bcc49d462ca0203cce72f762cd802a24c64692425d3d5b",
+   "sha256_publicat": "d2fcf4636755ad5501773f7d8c13ed6810a59db23dbc63a794e9abc97d5206b4"
+  },
+  {
+   "cale": "CUI_Documente_Companii_Stat/2423562/CM/CM_Florin_Aurel_Neghina1_Redacted.pdf",
+   "tip_date": [
+    "date deja acoperite în original"
+   ],
+   "sha256_original": "0d16bacfe3933a0adb58353e96908217e127a026fbdca3fe9036ba79377b2cd5",
+   "sha256_publicat": "3bb875373bd175a585ad5566f9500fe8435ef52283c7c3fbd4c06464e929e9af"
+  },
+  {
+   "cale": "CUI_Documente_Companii_Stat/2423562/CM/CM_Ioana_Dumitrache_Redacted.pdf",
+   "tip_date": [
+    "date deja acoperite în original"
+   ],
+   "sha256_original": "d99b5374085e40be2b006195937a5e5b46fd205c0170ba6232482969e38f5a69",
+   "sha256_publicat": "d81eea455bd033453be368f99e546a16f0239b4a5b8af7185b722016f793a642"
+  },
+  {
+   "cale": "CUI_Documente_Companii_Stat/2423562/CV_Florin_Aurel_Neghina.pdf",
+   "tip_date": [
+    "adresă de domiciliu",
+    "telefon personal"
+   ],
+   "sha256_original": "0a60f5812cb5da38ffb96da7d7a48a28f658b32edccb0b1cf603c9352308b82e",
+   "sha256_publicat": "369df24c45750b239b9b16919be315c71c9c4cdc44b254aa458a46b4f7fb0595"
+  },
+  {
+   "cale": "CUI_Documente_Companii_Stat/2423562/CV_Lascu_Dima.pdf",
+   "tip_date": [
+    "adresă de domiciliu",
+    "telefon personal"
+   ],
+   "sha256_original": "510809c326ffaee2aa8f012a1383d867b900e21fedb5fbd71e935f0deecfa78a",
+   "sha256_publicat": "4a3187aac2a0dfed21e6606e3cdae5e9270564991e50bb3ef8f4c2973a13b973"
+  },
+  {
+   "cale": "CUI_Documente_Companii_Stat/26490194/CONTRACTE DE MANDAT (ANONIMIZATE LA ADMINISTRATORI)_/AA3_CM_Constantin_Gabriel_Bunduc.pdf",
+   "tip_date": [
+    "date deja acoperite în original"
+   ],
+   "sha256_original": "d3e7ee5cd5c39056b2e29af0b24ba1b2d4e6b2c00cda0cb9b37078a02ccbd877",
+   "sha256_publicat": "53d4d88477e7381ca2034173b2634ae8f7c35368866e38467ea0f9f63e53ae23"
+  },
+  {
+   "cale": "CUI_Documente_Companii_Stat/26490194/CV_Ileana_Mirela_Birchi.pdf",
+   "tip_date": [
+    "date deja acoperite în original"
+   ],
+   "sha256_original": "b19cc15b8498c6f2cfbe733e106c06ec877339866eb3f4b82d03bc2ab3020dbf",
+   "sha256_publicat": "ad5e69223d123dfafc53fef5c55fccc873f3fb6febb97a5d6f486ecd356e709a"
+  },
+  {
+   "cale": "CUI_Documente_Companii_Stat/27787860/CV_Mustafa_Sinan.pdf",
+   "tip_date": [
+    "date deja acoperite în original"
+   ],
+   "sha256_original": "2dc812a9eb6dea498ac8f433c8193bb3e8eece691cd90b9bceee4894a85de1e1",
+   "sha256_publicat": "e070a935f502e6a5cead13f08f6883fedf6002361a3c3ab5801b8c6020a9dc3b"
+  },
+  {
+   "cale": "CUI_Documente_Companii_Stat/2978636/CONTRACTE DE MANDAT/CM_Cecilia_Sandela_Banciu.pdf",
+   "tip_date": [
+    "adresă de domiciliu"
+   ],
+   "sha256_original": "5e8fe02d33f359b455d12e2d3c2cdffeb992182529a2b62c04da146e7d8f3bb9",
+   "sha256_publicat": "9f100b842f77505d804b3159cbb62f34260166de9510b2427a1b5aa34efb4da2"
+  },
+  {
+   "cale": "CUI_Documente_Companii_Stat/2978636/CONTRACTE DE MANDAT/CM_Marius_Angelo_Dinca_Oprea.pdf",
+   "tip_date": [
+    "date deja acoperite în original"
+   ],
+   "sha256_original": "059e4b111f84ba9b292024b7c871997d15ddbd26b2a72c655f472cea53cfbf5c",
+   "sha256_publicat": "ca9c2eec68a5005b295c8f15c083b064b33b126e1c17a4071c0bec8c9fad4911"
+  },
+  {
+   "cale": "CUI_Documente_Companii_Stat/2978636/CONTRACTE DE MANDAT/CM_Radu_Nicolae_Toader.pdf",
+   "tip_date": [
+    "date deja acoperite în original"
+   ],
+   "sha256_original": "48027f57cea58be07ca7c32a35e7269dcfee3cd416c879364420b53c1ebf2343",
+   "sha256_publicat": "89056e7abea717e18208ef5b0f6f6f9dfdaa3d10d5c1526b00a6754ce3832a55"
+  },
+  {
+   "cale": "CUI_Documente_Companii_Stat/2978636/CV_Cecilia_Sandela_Banciu_Redacted.pdf",
+   "tip_date": [
+    "date deja acoperite în original"
+   ],
+   "sha256_original": "ce0578b5840c1145d6c00950a1f900239714dc30ec86aff5f1356a19c2005505",
+   "sha256_publicat": "57b783e89ce02288f06666266bb7bf39d649794b042bd732b1e32a8cbbeecdcd"
+  },
+  {
+   "cale": "CUI_Documente_Companii_Stat/30267310/CM/CM_Adrian_Daianu_Redacted.pdf",
+   "tip_date": [
+    "adresă de domiciliu"
+   ],
+   "sha256_original": "f94e4fd6c9953ef3b6a151b6af70204bd8d64fee3b3837004130b5f9ea4c4fd9",
+   "sha256_publicat": "5d72186341624c7436badcf9d42c004a1b9e470bfdbc888d3ba6113b804ed2df"
+  },
+  {
+   "cale": "CUI_Documente_Companii_Stat/30267310/CM/CM_Constantin_Adrian_Marinescu_Redacted.pdf",
+   "tip_date": [
+    "date deja acoperite în original"
+   ],
+   "sha256_original": "8c371a92860648313268cf7e3e694cd89ac83b9d51ab36d1529bf1356279f2c7",
+   "sha256_publicat": "42ab24a8759d03654d39bc601f230a686f4ee119399021a7d1045b2597855989"
+  },
+  {
+   "cale": "CUI_Documente_Companii_Stat/30267310/CM/CM_Ion_Valeriu_Ionita_Redacted.pdf",
+   "tip_date": [
+    "date deja acoperite în original"
+   ],
+   "sha256_original": "d218a08d477b0730e1293cffdf576a9a9132444ebffea9196380e608ddc62c3a",
+   "sha256_publicat": "267c8ec6486b5874d942e1cf3c94ba47c87c4fdeb07ca4d6571a4bb008570ecb"
+  },
+  {
+   "cale": "CUI_Documente_Companii_Stat/30267310/CM/CM_Luminita_Georgeta_Popescu_Redacted.pdf",
+   "tip_date": [
+    "date deja acoperite în original"
+   ],
+   "sha256_original": "fb148b0aff18eede1ea76a52cd578e0c49a421d9f9b4e63a1d3e86ff2462f494",
+   "sha256_publicat": "533e6897ab0185af123c52c2ca2aa73009726c7beb280488bf94c6424802c75e"
+  },
+  {
+   "cale": "CUI_Documente_Companii_Stat/30267310/CV_Adrian_Daianu_Redacted.pdf",
+   "tip_date": [
+    "telefon personal"
+   ],
+   "sha256_original": "5bbd22f67b6cfa2d3761aba1f6c3e5f120cb0ba70c019431c280bab1f061ec6a",
+   "sha256_publicat": "33a62da7cf414e80076e0bf549e840c754f47434dee77baba47c5a4a1bfb881f"
+  },
+  {
+   "cale": "CUI_Documente_Companii_Stat/30267310/RAR_CEO.pdf",
+   "tip_date": [
+    "date deja acoperite în original"
+   ],
+   "sha256_original": "757b54d5595fb42f3b7573ae804141aa00df7079cf6a2852b74d744425676e8e",
+   "sha256_publicat": "49aa6c49708a6c1680cb2bebb59e8b74b44391390049e030b36e5f8291293d3f"
+  },
+  {
+   "cale": "CUI_Documente_Companii_Stat/30859649/RAR CEVJ_2024.pdf",
+   "tip_date": [
+    "date deja acoperite în original"
+   ],
+   "sha256_original": "4cf02d633353df83cafc30e1aec25eda1f533c964083d5083bb1773122be31ea",
+   "sha256_publicat": "fbc1eaf40117eced50c3bb88ef6768ba27a24df24d1e9ef00a823094d7af7f57"
+  },
+  {
+   "cale": "CUI_Documente_Companii_Stat/31029694/CV_Alina_Roxana_Irimia.pdf",
+   "tip_date": [
+    "date deja acoperite în original"
+   ],
+   "sha256_original": "59a95fbb6daaaaa0d4bca7389005ff67364e5d265477be9574a018c2644e6639",
+   "sha256_publicat": "69866ef8331b872336ce04c865e93e9283bcb6be22b9daeed5941a1f126342a5"
+  },
+  {
+   "cale": "CUI_Documente_Companii_Stat/32306920/CM/CM_Marian_Catalin_Ducu_Redacted.pdf",
+   "tip_date": [
+    "date deja acoperite în original"
+   ],
+   "sha256_original": "50c0691a5ce6ff5141496249c6e2601aed84e22c3b09a39e79709c065ff57ca0",
+   "sha256_publicat": "684e54bf5b114bd68e831936d4ceafc66cd78770099130aface16cc4df344791"
+  },
+  {
+   "cale": "CUI_Documente_Companii_Stat/32306920/CM/CM_Sorin_Apostoliceanu_Redacted.pdf",
+   "tip_date": [
+    "date deja acoperite în original"
+   ],
+   "sha256_original": "7e17c4c27cfdd8aac1582dc0dddc2f3eb5b30ef68742e5ea8c21a77e2300bf11",
+   "sha256_publicat": "57aab20a46332c08958dad06c88c9d3391429a6f939a3a79ea571a7b3de0edcc"
+  },
+  {
+   "cale": "CUI_Documente_Companii_Stat/340312/CV_Adrian_Jan_Colomar.pdf",
+   "tip_date": [
+    "date deja acoperite în original"
+   ],
+   "sha256_original": "e89dd8be635c9613ed9ff008436fdb52fdab3dfad69f5423ebb40161bd71687b",
+   "sha256_publicat": "06774772f47a03e9d7f2804fd14ab53ea3fe615cd9b27c997f197561e7c1d2cd"
+  },
+  {
+   "cale": "CUI_Documente_Companii_Stat/340312/Contract Mandat/CM_Camelia_Andreea_Mina-redacted.pdf",
+   "tip_date": [
+    "date deja acoperite în original"
+   ],
+   "sha256_original": "6f10d8f109993ef92898482444c631c83fa0342cb34e5aa76d73f8b627de4773",
+   "sha256_publicat": "87f2b08f48f06c023f6c18fbc0f4716c2afa550b6139b82fcc9a458d3a508b25"
+  },
+  {
+   "cale": "CUI_Documente_Companii_Stat/340312/Contract Mandat/CM_Daniel_Oancea-redacted.pdf",
+   "tip_date": [
+    "date deja acoperite în original"
+   ],
+   "sha256_original": "bfcf1afda2c306bfbf56158adad556fead0ea0caeadbc1168a1188eb83bac652",
+   "sha256_publicat": "d631e82dc9b3e233ed5348d04c7a159e4ea56adae6959a94da5ae15f2931cf46"
+  },
+  {
+   "cale": "CUI_Documente_Companii_Stat/340312/Contract Mandat/CM_Gabriel_Radu-redacted.pdf",
+   "tip_date": [
+    "date deja acoperite în original"
+   ],
+   "sha256_original": "d6492e0c604a9656756baaad9370126ab1a18ac1d9a7fffb7011dd90978c6c7d",
+   "sha256_publicat": "50cc1f598bac1c17f1724a632cd47da4023894ae30e5849e31a990db25128511"
+  },
+  {
+   "cale": "CUI_Documente_Companii_Stat/340312/Contract Mandat/CM_Ioana_Marius-redacted.pdf",
+   "tip_date": [
+    "date deja acoperite în original"
+   ],
+   "sha256_original": "a519db09770f530e3e29b2691167fef6c5cf4353ecbf5b66ff59d572b0857613",
+   "sha256_publicat": "e078a99262a0ba801cd2badee05fa3da1a2ff713440806a60ba7b0a8a4c9d3af"
+  },
+  {
+   "cale": "CUI_Documente_Companii_Stat/340312/Contract Mandat/CM_Mihai_Ion_Macaveiu-redacted.pdf",
+   "tip_date": [
+    "date deja acoperite în original"
+   ],
+   "sha256_original": "aed899a3fcb4a57f5646a0553a21d4bd2b8224d8b6092ae865a7727c9456acf9",
+   "sha256_publicat": "a75834faffb7495c216f770b5fbfb8680fb39f00504b33d7a92b8586b387737d"
+  },
+  {
+   "cale": "CUI_Documente_Companii_Stat/360557/CM/CM_Traian_Pana_Redacted.pdf",
+   "tip_date": [
+    "date deja acoperite în original"
+   ],
+   "sha256_original": "d336238c14ffe9babfbf1920529ff83f1bad2d886070c792377a1cde7e6a9560",
+   "sha256_publicat": "8f8c4c41698310aefd3eda791183a68028559e4f9fbb701e7b6ad4ebd1209d7b"
+  },
+  {
+   "cale": "CUI_Documente_Companii_Stat/36727850/CM/Bogdan PASCU AA1.pdf",
+   "tip_date": [
+    "date deja acoperite în original"
+   ],
+   "sha256_original": "4e7fc4f70d82c4c704c2b34f53aa672bbab80c6c3cff53da65f89c421303121a",
+   "sha256_publicat": "38e561227284f58af8cf98035ce36eab074b17c2ef0447abca17b98533110fd8"
+  },
+  {
+   "cale": "CUI_Documente_Companii_Stat/427282/CV_Dorina_Stan.pdf",
+   "tip_date": [
+    "adresă de domiciliu",
+    "telefon personal",
+    "date deja acoperite în original"
+   ],
+   "sha256_original": "60779643b9fda7bba516cb1b9e81d3a99161d10570f125f5f4c917b949515b50",
+   "sha256_publicat": "b2c791d7f706b5961047f9b29712b13f0c387683657a7bf4fb197ea1e321c26a"
+  },
+  {
+   "cale": "CUI_Documente_Companii_Stat/427410/CV_Daniel_Cateliu.pdf",
+   "tip_date": [
+    "date deja acoperite în original"
+   ],
+   "sha256_original": "886365ef31306e30028f15c2c2c958e58d28bcdf03a29a02d694d0f1aaecf8e2",
+   "sha256_publicat": "f1faa0f20a2606b63e9d96656085da9e43ce85f0ff01609d8288c3048875251d"
+  },
+  {
+   "cale": "CUI_Documente_Companii_Stat/427410/CV_Florin_Alexandru_Zaharia.pdf",
+   "tip_date": [
+    "date deja acoperite în original"
+   ],
+   "sha256_original": "e10bbbab66c655bae33b842c01d0136c24b8dd0767bb601a6e48915d51fd98eb",
+   "sha256_publicat": "fd07bb2fc6c5849df6adb433c615bc1821c23c21f96b0dc3deb072c94db2f4d0"
+  },
+  {
+   "cale": "CUI_Documente_Companii_Stat/427410/Contract de Mandat/CM_Florin_Alexandru_Zaharia.pdf",
+   "tip_date": [
+    "date deja acoperite în original"
+   ],
+   "sha256_original": "04cedce4f526dd5b0477726261132c8bfa62af39ba0fd00e4d24da9f8593e684",
+   "sha256_publicat": "2e15ed447ad905242622b777bb01d3fead4f4f7ed4205eb9a0bfb05372df1814"
+  },
+  {
+   "cale": "CUI_Documente_Companii_Stat/477647/CV_Iulian_Daniel_Idolu.pdf",
+   "tip_date": [
+    "adresă de domiciliu"
+   ],
+   "sha256_original": "b6a71d7edf6037260bd19bfbc10174c95ddbb1f2bae203d090c20074b5d04e40",
+   "sha256_publicat": "60de068310346b6e8d23266980368d737b5c938023233a48ec43791d8440cade"
+  },
+  {
+   "cale": "CUI_Documente_Companii_Stat/48790613/CV_Mihaela_Popovici.pdf",
+   "tip_date": [
+    "date deja acoperite în original"
+   ],
+   "sha256_original": "1c0739fee429f14cba630539e9f04d2bca3b0ac7c974118938025f9756741882",
+   "sha256_publicat": "646b54ff2b35fc09cc2d42bd5014efe25076ede3b63ab65a2990dd5497e06f92"
+  },
+  {
+   "cale": "CUI_Documente_Companii_Stat/50826310/RAR_CARPATICA.pdf",
+   "tip_date": [
+    "date deja acoperite în original"
+   ],
+   "sha256_original": "816db6b13aedccfda5472f28caee8e8bea11a0057d137445ce9c7f3a1459a551",
+   "sha256_publicat": "e5f61e2f64adfa1d330430ca4b7eaa3d7e63987fba614736d91988474602f460"
+  },
+  {
+   "cale": "CUI_Documente_Companii_Stat/5205651/CM/CM_Mihai_Neacsu.pdf",
+   "tip_date": [
+    "CNP",
+    "serie de buletin",
+    "adresă de domiciliu"
+   ],
+   "sha256_original": "71c1c8f24de7f2b1419feb42cab7ce714e22a2ead8b4ae5ec84db2c2e7feb735",
+   "sha256_publicat": "f0d0b6783d3e981426a9e842c32c8fac4865f8abd979deb65de02db8a33a7eff"
+  },
+  {
+   "cale": "CUI_Documente_Companii_Stat/938970/CM/CM_Gabriela_Anghel_Redacted.pdf",
+   "tip_date": [
+    "adresă de domiciliu"
+   ],
+   "sha256_original": "26a179f681180876d920912ffb6bf38067b932602ee09331fa55fa9869c6c5da",
+   "sha256_publicat": "a01c6221f791eb748ad0fbd718423e8f6d9e01a17286b2782bbfed708ae2a4ab"
+  },
+  {
+   "cale": "CUI_Documente_Companii_Stat/938970/CM/CM_Iulia_Tanase_Redacted.pdf",
+   "tip_date": [
+    "date deja acoperite în original"
+   ],
+   "sha256_original": "483dd495c8a57aa8cb5fab96123ac7b8e25d276d7be5f4899087ebd72529fe96",
+   "sha256_publicat": "6a3ba571fead5467f5e08ca200bcc1358ec963a3bbfab32a64331b00707513e7"
+  },
+  {
+   "cale": "CUI_Documente_Companii_Stat/9825567/CM/CM_Razvan_Matei_Marian_Redacted.pdf",
+   "tip_date": [
+    "date deja acoperite în original"
+   ],
+   "sha256_original": "2ec893af58c4b889137854927e73e79caacad3bf3ff23a3b38a06bbd98bc4452",
+   "sha256_publicat": "5bcc20576528cec67e2a588519a4d1b722f48dccb42853f8b60b3adf1442743f"
   }
  ],
  "companii": [

@@ -21,9 +21,9 @@
     arhiva.then(({ total, publicate, companii = [] }) => {
       const numar = n => n.toLocaleString("ro-RO");
       const stare = publicate.length === total ? `Toate cele ${numar(total)} de documente sunt publicate.`
-        : publicate.length ? `Documente publicate: ${numar(publicate.length)} din ${numar(total)}. Restul urmează după recuperare și verificare.`
+        : publicate.length ? `Documente publicate: ${numar(publicate.length)} din ${numar(total)}. ${total - publicate.length === 1 ? "Unul nu este publicat" : `Celelalte ${numar(total - publicate.length)} nu sunt publicate`}: au date de lămurit sau nu au fost găsite.`
           : `Cele ${numar(total)} de documente urmează după recuperare și verificare.`;
-      const inPlus = companii.length ? ` În plus, ${numar(companii.length)} de documente luate de pe site-urile companiilor.` : "";
+      const inPlus = companii.length ? ` În repo sunt și ${numar(companii.length)} de documente luate de pe site-urile companiilor.` : "";
       text(nota, "span", stare + inPlus).className = "arhiva-stare";
     }).catch(() => {});
   }
@@ -48,7 +48,7 @@
     }).catch(() => { stare.textContent = "Lista nu a putut fi încărcată."; });
   }
 
-  // Butoanele documentelor care nu sunt încă publicate spun asta înainte de click.
+  // Butoanele documentelor care nu sunt publicate spun asta înainte de click.
   arhiva.then(({ publicate, companii = [] }) => {
     const publice = new Set(publicate);
     const deLaCompanii = new Set(companii.flatMap(d => d.pentru));
@@ -59,7 +59,7 @@
     const marcheaza = () => {
       for (const buton of document.querySelectorAll("[data-document-url]:not([data-arhiva])")) {
         const cale = caleDocument(buton.dataset.documentUrl);
-        const stare = publice.has(cale) ? "publicat" : deLaCompanii.has(cale) ? "de la companie" : "în curând";
+        const stare = publice.has(cale) ? "publicat" : deLaCompanii.has(cale) ? "de la companie" : "nepublicat";
         buton.dataset.arhiva = stare;
         if (stare === "publicat") continue;
         const actiune = buton.querySelector("em");
@@ -99,7 +99,7 @@
       }
       if (!publicate.some(alDocumentului)) {
         dialog.classList.add("document-lipsa");
-        arata("Documentul nu este încă în arhivă. Îl publicăm după ce îl recuperăm și îl verificăm.");
+        arata("Documentul nu este în arhivă: are date de lămurit sau nu a fost găsit.");
         const gasite = companii.filter(x => x.pentru.some(alDocumentului));
         if (gasite.length) {
           const p = document.getElementById("documentNota");

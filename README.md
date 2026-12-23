@@ -6,7 +6,7 @@ Acesta nu este un site oficial al Guvernului României.
 
 Corecturi și cereri privind datele personale: [gata-mentenanta@proton.me](mailto:gata-mentenanta@proton.me)
 
-**Stadiu:** site-ul și baza de date sunt recuperate din [Wayback Machine](https://web.archive.org/web/20261002083210/https://guvernanta.gov.ro/). Datele despre companii și persoane sunt cele din captura din 2 octombrie 2026 și pot fi depășite. Documentele (CV-uri, contracte de mandat, rapoarte de remunerare) se adaugă în loturi, după verificare; nota din capul site-ului arată câte sunt publicate, iar la celelalte site-ul spune că nu sunt încă în arhivă. Logourile nu mai erau disponibile pe guvernanta.gov.ro, așa că le-am luat de pe site-urile oficiale ale companiilor. Pot diferi de cele folosite de Guvern. Unde lipsește un logo, site-ul arată inițialele companiei.
+**Stadiu:** site-ul și baza de date sunt recuperate din [Wayback Machine](https://web.archive.org/web/20261002083210/https://guvernanta.gov.ro/). Datele despre companii și persoane sunt cele din captura din 2 octombrie 2026 și pot fi depășite. Documentele (CV-uri, contracte de mandat, rapoarte de remunerare) sunt în arhivă, cu excepția a 11 din 1.316: 10 au date de lămurit, iar unul nu a mai fost găsit. La acestea, site-ul arată „nepublicat”. Logourile nu mai erau disponibile pe guvernanta.gov.ro: 17 sunt originalele din Wayback Machine, iar 77 sunt luate de pe site-urile oficiale ale companiilor și pot diferi de cele folosite de Guvern. Unde lipsește un logo, site-ul arată inițialele companiei.
 
 Față de original, am scos stema și marcajul Guvernului, Google Analytics și Google Fonts, și am adăugat nota de arhivă independentă, cartonul „Gata mentenanța” de la intrare și banda cu semnătura. Baza de date nu a fost modificată.
 
@@ -14,7 +14,7 @@ Față de original, am scos stema și marcajul Guvernului, Google Analytics și 
 
 Ai nevoie doar de [Python 3](https://www.python.org/downloads/).
 
-1. Apasă **Code → Download ZIP** pe pagina acestui repo și dezarhivează fișierul.
+1. Apasă **Code → Download ZIP** pe pagina acestui repo și dezarhivează fișierul. Arhiva are câțiva GB. Dacă descărcarea se întrerupe, folosește `git clone --depth 1 ADRESA`.
 2. Deschide un terminal în folderul dezarhivat.
 3. Rulează `python3 -m http.server 8000 --bind 127.0.0.1 --directory site` (pe Windows, `py` în loc de `python3`).
 4. Deschide http://localhost:8000 în browser.
@@ -40,7 +40,7 @@ Comanda compară fiecare fișier din `site/` și `documente-mari/` cu amprenta l
 
 `SURSE.csv` notează, pentru fiecare fișier de date al site-ului (documentele sunt în `DOCUMENTE.csv` și `DOCUMENTE-COMPANII.csv`), adresa de unde a fost luat, data descărcării și modificările făcute.
 
-`LOGOURI.csv` arată, pentru fiecare logo, pagina de unde a fost luat și modificările făcute (de exemplu, conversia în PNG). `sha256_imagine` este amprenta imaginii înainte de publicare, iar `sha256_publicat` este amprenta fișierului din repo. Ele diferă, pentru că la salvare fișierul a primit o etichetă de proveniență (C2PA), care nu schimbă imaginea.
+`LOGOURI.csv` arată, pentru fiecare logo, pagina de unde a fost luat și modificările făcute (de exemplu, conversia în PNG). `sha256_imagine` este amprenta imaginii înainte de publicare, iar `sha256_publicat` este amprenta fișierului din repo. La logourile luate de pe site-urile companiilor ele diferă, pentru că la salvare fișierul a primit o etichetă de proveniență (C2PA), care nu schimbă imaginea.
 
 ## Documente identice și documente cu date personale mascate
 
@@ -52,7 +52,7 @@ Comanda compară fiecare fișier din `site/` și `documente-mari/` cu amprenta l
 
 ## Documente luate de pe site-urile companiilor
 
-Când un document de pe platformă nu este încă recuperat, am căutat documente pe site-ul oficial al companiei. Cele găsite sunt în `documente-companii/`, separat de cele de pe platformă, și **pot fi alte versiuni sau din alți ani**. Site-ul le arată doar când documentul de pe platformă lipsește, cu această mențiune, și nu le numără printre documentele platformei. `DOCUMENTE-COMPANII.csv` are pentru fiecare documentul de pe platformă căruia ar putea să-i corespundă, sursa și amprentele. Pentru ele se aplică aceleași reguli de mascare, iar scriptul este `unelte/adauga_surse_companii.py`.
+Înainte să recuperăm documentele de pe platformă, am căutat documente pe site-ul oficial al companiei. Cele găsite sunt în `documente-companii/`, separat de cele de pe platformă, și **pot fi alte versiuni sau din alți ani**. Site-ul le arată doar când documentul de pe platformă lipsește, cu această mențiune, și nu le numără printre documentele platformei. `DOCUMENTE-COMPANII.csv` are pentru fiecare documentul de pe platformă căruia ar putea să-i corespundă, sursa și amprentele. Pentru ele se aplică aceleași reguli de mascare, iar scriptul este `unelte/adauga_surse_companii.py`.
 
 Baza de date este în `site/data/registry.json`, iar topul financiar în `site/top_companii.json`.
 
