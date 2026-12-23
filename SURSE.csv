@@ -1,1 +1,16 @@
 fisier,url_sursa,data_descarcarii,modificari
+site/data/registry.json,https://web.archive.org/web/20261002083210/https://guvernanta.gov.ro/data/registry.json,2026-12-23,fără modificări
+site/top_companii.json,https://web.archive.org/web/20260924211520/https://guvernanta.gov.ro/top_companii.json,2026-12-23,fără modificări
+site/app.js,https://web.archive.org/web/20260928142829/https://guvernanta.gov.ro/app.js,2026-12-23,la logourile lipsă apar inițialele companiei
+site/people-data.js,https://web.archive.org/web/20260925134548/https://guvernanta.gov.ro/people-data.js,2026-12-23,fără modificări
+site/politic.js,https://web.archive.org/web/20260924215244/https://guvernanta.gov.ro/politic.js,2026-12-23,fără modificări
+site/top-companii.js,https://web.archive.org/web/20260924222126/https://guvernanta.gov.ro/top-companii.js,2026-12-23,fără modificări
+site/styles.css,https://web.archive.org/web/20260924222203/https://guvernanta.gov.ro/styles.css,2026-12-23,fără modificări
+site/index.html,https://web.archive.org/web/20261020000000/https://guvernanta.gov.ro/,2026-12-23,"fără stema și marcajul Guvernului, fără Google Analytics și Google Fonts; notă de arhivă independentă; căi relative"
+site/politic.html,https://web.archive.org/web/20261020000000/https://guvernanta.gov.ro/politic.html,2026-12-23,"fără stema și marcajul Guvernului, fără Google Analytics și Google Fonts; notă de arhivă independentă; căi relative"
+site/top-companii.html,https://web.archive.org/web/20261020000000/https://guvernanta.gov.ro/top-companii.html,2026-12-23,"fără stema și marcajul Guvernului, fără Google Analytics și Google Fonts; notă de arhivă independentă; căi relative"
+site/venituri.html,https://web.archive.org/web/20261020000000/https://guvernanta.gov.ro/venituri.html,2026-12-23,"fără stema și marcajul Guvernului, fără Google Analytics și Google Fonts; notă de arhivă independentă; căi relative"
+site/cv-uri.html,https://web.archive.org/web/20261020000000/https://guvernanta.gov.ro/cv-uri.html,2026-12-23,"fără stema și marcajul Guvernului, fără Google Analytics și Google Fonts; notă de arhivă independentă; căi relative"
+site/mai-multe-ca.html,https://web.archive.org/web/20261105225315/https://guvernanta.gov.ro/mai-multe-ca.html,2026-12-23,"fără stema și marcajul Guvernului, fără Google Analytics și Google Fonts; notă de arhivă independentă; căi relative"
+site/vendor/pdfjs/,https://www.npmjs.com/package/pdfjs-dist,2026-12-23,"vizualizator PDF, licență Apache-2.0"
+site/vendor/inter/,https://www.npmjs.com/package/@fontsource-variable/inter,2026-12-23,"font, licență OFL-1.1"

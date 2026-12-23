@@ -4,7 +4,9 @@ Copie independentă a datelor publice de pe guvernanta.gov.ro, platforma despre 
 
 Acesta nu este un site oficial al Guvernului României.
 
-**Stadiu:** datele sunt în curs de recuperare. Folderul `site/` conține deocamdată doar o pagină provizorie.
+**Stadiu:** site-ul și baza de date sunt recuperate din [Wayback Machine](https://web.archive.org/web/20261002083210/https://guvernanta.gov.ro/). Datele despre companii și persoane sunt cele din captura din 2 octombrie 2026 și pot fi depășite. Lipsesc deocamdată logourile companiilor și documentele: CV-uri, contracte de mandat și rapoarte de remunerare. Până când le adăugăm, butoanele lor afișează un mesaj de eroare.
+
+Față de original, am scos stema și marcajul Guvernului, Google Analytics și Google Fonts, și am adăugat nota de arhivă independentă. Baza de date nu a fost modificată.
 
 ## Rulează site-ul pe calculatorul tău
 
@@ -35,6 +37,8 @@ Comanda compară fiecare fișier din `site/` cu amprenta lui SHA-256 din `SHA256
 
 `SURSE.csv` notează, pentru fiecare fișier de date sau document, adresa de unde a fost luat, data descărcării și modificările făcute.
 
+Baza de date este în `site/data/registry.json`, iar topul financiar în `site/top_companii.json`.
+
 ## Dacă adaugi date
 
 1. Folosește numai surse publice și trece fiecare fișier în `SURSE.csv`.
@@ -43,4 +47,4 @@ Comanda compară fiecare fișier din `site/` cu amprenta lui SHA-256 din `SHA256
 
 ## Licență
 
-Codul este sub licența MIT (vezi `LICENSE`). Licența nu acoperă documentele și datele arhivate, care rămân sub regimul sursei lor.
+Instrucțiunile și uneltele din acest repo sunt sub licența MIT (vezi `LICENSE`). Fontul Inter și PDF.js au licențele lor, în `site/vendor/`. Licența MIT nu acoperă codul original al site-ului, documentele și datele arhivate, care rămân sub regimul sursei lor.
