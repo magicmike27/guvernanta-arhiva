@@ -41,7 +41,7 @@
     arhiva.then(({ total, publicate, companii = [] }) => {
       const numar = n => n.toLocaleString("ro-RO");
       const stare = publicate.length === total ? `Toate cele ${numar(total)} de documente sunt publicate.`
-        : publicate.length ? `Documente publicate: ${numar(publicate.length)} din ${numar(total)}. ${total - publicate.length === 1 ? "Unul nu este publicat" : `Celelalte ${numar(total - publicate.length)} nu sunt publicate`}: au date de lămurit sau nu au fost găsite.`
+        : publicate.length ? `Documente publicate: ${numar(publicate.length)} din ${numar(total)}. ${total - publicate.length === 1 ? "Unul nu a mai fost găsit." : `Celelalte ${numar(total - publicate.length)} nu sunt publicate.`}`
           : `Cele ${numar(total)} de documente urmează după recuperare și verificare.`;
       const inPlus = companii.length ? ` În repo sunt și ${numar(companii.length)} de documente luate de pe site-urile companiilor.` : "";
       text(nota, "span", stare + inPlus).className = "arhiva-stare";
@@ -119,7 +119,7 @@
       }
       if (!publicate.some(alDocumentului)) {
         dialog.classList.add("document-lipsa");
-        arata("Documentul nu este în arhivă: are date de lămurit sau nu a fost găsit.");
+        arata("Documentul nu este în arhivă: nu a mai fost găsit pe guvernanta.gov.ro.");
         const gasite = companii.filter(x => x.pentru.some(alDocumentului));
         if (gasite.length) {
           const p = document.getElementById("documentNota");

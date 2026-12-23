@@ -6,7 +6,7 @@ Acesta nu este un site oficial al Guvernului României.
 
 Corecturi și cereri privind datele personale: [gata-mentenanta@proton.me](mailto:gata-mentenanta@proton.me)
 
-**Stadiu:** site-ul și baza de date sunt recuperate din [Wayback Machine](https://web.archive.org/web/20261002083210/https://guvernanta.gov.ro/). Datele despre companii și persoane sunt cele din captura din 2 octombrie 2026 și pot fi depășite. Documentele (CV-uri, contracte de mandat, rapoarte de remunerare) sunt în arhivă, cu excepția a 11 din 1.316: 10 au date de lămurit, iar unul nu a mai fost găsit. La acestea, site-ul arată „nepublicat”. Logourile nu mai erau disponibile pe guvernanta.gov.ro: 17 sunt originalele din Wayback Machine, iar 77 sunt luate de pe site-urile oficiale ale companiilor și pot diferi de cele folosite de Guvern. Unde lipsește un logo, site-ul arată inițialele companiei.
+**Stadiu:** site-ul și baza de date sunt recuperate din [Wayback Machine](https://web.archive.org/web/20261002083210/https://guvernanta.gov.ro/). Datele despre companii și persoane sunt cele din captura din 2 octombrie 2026 și pot fi depășite. Documentele (CV-uri, contracte de mandat, rapoarte de remunerare) sunt în arhivă, cu excepția unuia din 1.316, pe care nu l-am mai găsit. La el, site-ul arată „nepublicat”. Logourile nu mai erau disponibile pe guvernanta.gov.ro: 17 sunt originalele din Wayback Machine, iar 77 sunt luate de pe site-urile oficiale ale companiilor și pot diferi de cele folosite de Guvern. Unde lipsește un logo, site-ul arată inițialele companiei.
 
 Față de original, am scos stema și marcajul Guvernului, Google Analytics și Google Fonts, și am adăugat nota de arhivă independentă, cartonul „Gata mentenanța” de la intrare și banda cu semnătura. Baza de date nu a fost modificată.
 
@@ -47,7 +47,7 @@ Comanda compară fiecare fișier din `site/` și `documente-mari/` cu amprenta l
 ## Documente identice și documente cu date personale mascate
 
 - **Documentele fără date private** se publică identice cu originalul, octet cu octet.
-- **Documentele cu CNP, serie de buletin, adresă de domiciliu, telefon personal sau e-mail personal** se publică în copii în care doar aceste date sunt acoperite vizibil. Site-ul afișează la ele mențiunea „Date personale mascate”. Restul conținutului nu se schimbă.
+- **Documentele cu CNP, serie de buletin, adresă de domiciliu, telefon personal sau e-mail personal** se publică în copii în care doar aceste date sunt acoperite vizibil. La fel tratăm adresa unui cabinet sau a unei firme care poate fi și locuință. Site-ul afișează la ele mențiunea „Date personale mascate”. Restul conținutului nu se schimbă.
 - **Documentele cu date deja acoperite în original:** Guvernul sau compania acoperise vizual unele date, dar ele se puteau citi din fișier. În copie am scos doar datele ascunse; pagina arată la fel ca originalul.
 
 `DOCUMENTE.csv` are pentru fiecare starea, data descărcării, amprenta SHA-256 a originalului și amprenta fișierului publicat. La documentele identice, cele două amprente sunt egale. La cele mascate, lista arată tipul de date acoperite, fără valori și fără adresa originalului. Aceeași listă se vede pe pagina `mascate.html` a site-ului.
