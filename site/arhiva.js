@@ -17,6 +17,26 @@
   };
 
   const nota = document.querySelector(".arhiva-nota");
+
+  // De câte zile e închis site-ul oficial. Când revine, pune în `revenit` data revenirii („AAAA-LL-ZZ”) și numărătoarea se oprește.
+  const MENTENANTA = { inceput: "2026-12-23", revenit: null };
+  const aziInRomania = () => new Intl.DateTimeFormat("en-CA", { timeZone: "Europe/Bucharest", year: "numeric", month: "2-digit", day: "2-digit" }).format(new Date());
+  const zile = Math.max(0, Math.round((Date.parse(MENTENANTA.revenit || aziInRomania()) - Date.parse(MENTENANTA.inceput)) / 864e5));
+  const durata = zile === 1 ? "1 zi" : `${zile.toLocaleString("ro-RO")} ${zile === 0 || (zile % 100 > 0 && zile % 100 < 20) ? "" : "de "}zile`;
+  const contor = MENTENANTA.revenit ? ["Site-ul oficial a fost jos pentru „mentenanță” ", durata, ""]
+    : zile ? ["Site-ul oficial e jos pentru „mentenanță” de ", durata, ""]
+      : ["Site-ul oficial e jos pentru „mentenanță” de ", "azi", ", 23 decembrie 2026"];
+  const puneContor = (parinte, inainteDe) => {
+    const el = document.createElement("span");
+    el.className = "arhiva-contor";
+    el.append(contor[0]);
+    text(el, "strong", contor[1]);
+    el.append(contor[2]);
+    parinte.insertBefore(el, inainteDe);
+  };
+  if (nota) puneContor(nota, nota.firstChild);
+  const directPeSite = document.querySelector(".intro-direct");
+  if (directPeSite) puneContor(directPeSite.parentNode, directPeSite);
   if (nota) {
     arhiva.then(({ total, publicate, companii = [] }) => {
       const numar = n => n.toLocaleString("ro-RO");

@@ -10,6 +10,8 @@ Corecturi și cereri privind datele personale: [gata-mentenanta@proton.me](mailt
 
 Față de original, am scos stema și marcajul Guvernului, Google Analytics și Google Fonts, și am adăugat nota de arhivă independentă, cartonul „Gata mentenanța” de la intrare și banda cu semnătura. Baza de date nu a fost modificată.
 
+Numărătoarea zilelor de „mentenanță” începe pe 23 decembrie 2026, ziua în care [presa a scris](https://www.cotidianul.ro/de-ce-a-devenit-inaccesibila-platforma-care-dezvaluia-salariile-sefilor-din-companiile-de-stat-guvernul-niculescu-invoca-probleme-de-legalitate/) că platforma a devenit inaccesibilă. Dacă site-ul oficial revine, pune data în `MENTENANTA.revenit`, în `site/arhiva.js`, și numărătoarea se oprește.
+
 ## Rulează site-ul pe calculatorul tău
 
 Ai nevoie doar de [Python 3](https://www.python.org/downloads/).

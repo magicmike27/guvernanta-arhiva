@@ -29,3 +29,8 @@
 [data-arhiva="nepublicat"]{background:#f1f3f6!important;color:#5b6878!important;border:1px dashed #a9b4c0!important}
 [data-arhiva="de la companie"]{background:#fff!important;color:var(--blue,#1f4d7a)!important;border:1px dashed var(--blue,#1f4d7a)!important}
 .arhiva-semn{margin-left:4px;font-weight:500}
+.arhiva-contor{display:block;font:600 17px/1.4 Inter,system-ui,sans-serif}
+.arhiva-contor strong{display:inline-block;padding:1px 10px;border-radius:8px;background:#ffd34d;color:#102343;font-weight:800;font-variant-numeric:tabular-nums}
+.arhiva-nota .arhiva-contor{margin-bottom:6px}
+.intro .arhiva-contor{position:relative;color:#102343;text-align:center}
+.cu-intro .intro.porneste .arhiva-contor{visibility:hidden}
