@@ -14,3 +14,5 @@ site/cv-uri.html,https://web.archive.org/web/20261020000000/https://guvernanta.g
 site/mai-multe-ca.html,https://web.archive.org/web/20261105225315/https://guvernanta.gov.ro/mai-multe-ca.html,2026-12-23,"fără stema și marcajul Guvernului, fără Google Analytics și Google Fonts; notă de arhivă independentă; căi relative"
 site/vendor/pdfjs/,https://www.npmjs.com/package/pdfjs-dist,2026-12-23,"vizualizator PDF, licență Apache-2.0"
 site/vendor/inter/,https://www.npmjs.com/package/@fontsource-variable/inter,2026-12-23,"font, licență OFL-1.1"
+site/arhiva.js,,2026-12-23,adăugat de arhivă: mențiunea „Date personale mascate”
+site/mascate.html,,2026-12-23,adăugat de arhivă: lista documentelor mascate

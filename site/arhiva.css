@@ -3,3 +3,9 @@
 @font-face{font-family:Inter;font-weight:100 900;font-display:swap;src:url(vendor/inter/inter-latin.woff2) format("woff2");unicode-range:U+0000-00FF,U+2000-206F,U+20AC,U+2190-21FF,U+2212}
 .arhiva-nota{background:#102343;color:#fff;padding:12px 20px;font:14px/1.5 Inter,system-ui,sans-serif;text-align:center}
 .arhiva-nota a{color:#fff;font-weight:700}
+.document-mascat-nota{margin:6px 0 0;font-size:13px;line-height:1.4;color:#7a3d00;font-weight:600}
+.document-mascat-nota a{color:inherit}
+.mascate-tabel{width:100%;border-collapse:collapse;font-size:14px}
+.mascate-tabel th,.mascate-tabel td{padding:10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top;overflow-wrap:anywhere}
+.mascate-tabel code{font-size:12px}
+.mascate-scroll{overflow-x:auto}

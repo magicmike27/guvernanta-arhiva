@@ -37,15 +37,20 @@ Comanda compară fiecare fișier din `site/` cu amprenta lui SHA-256 din `SHA256
 
 `SURSE.csv` notează, pentru fiecare fișier de date sau document, adresa de unde a fost luat, data descărcării și modificările făcute.
 
-La publicarea documentelor, `DOCUMENTE.csv` va avea adresa, data descărcării și amprenta SHA-256 a fiecărui original, calculată la descărcare. Oricine poate compara astfel un document din arhivă cu originalul.
+## Documente identice și documente cu date personale mascate
+
+- **Documentele fără date private** se publică identice cu originalul, octet cu octet.
+- **Documentele cu CNP, serie de buletin, adresă de domiciliu sau telefon personal** se publică în copii în care doar aceste date sunt acoperite vizibil. Site-ul afișează la ele mențiunea „Date personale mascate”. Restul conținutului nu se schimbă.
+
+La publicarea documentelor, `DOCUMENTE.csv` va avea pentru fiecare starea, data descărcării, amprenta SHA-256 a originalului și amprenta fișierului publicat. La documentele identice, cele două amprente sunt egale. La cele mascate, lista arată tipul de date acoperite, fără valori și fără adresa originalului. Aceeași listă se vede pe pagina `mascate.html` a site-ului.
 
 Baza de date este în `site/data/registry.json`, iar topul financiar în `site/top_companii.json`.
 
 ## Dacă adaugi date
 
 1. Folosește numai surse publice și trece fiecare fișier în `SURSE.csv`.
-2. Nu modifica documentele. Le publicăm octet cu octet, așa cum au fost descărcate, iar textul extras prin OCR stă separat.
-3. Nu urca documente cu CNP, serie de buletin, adresă de domiciliu sau telefon personal. Ce ajunge în istoricul Git rămâne accesibil și după ștergere.
+2. Nu modifica documentele, cu o singură excepție: maschează vizibil CNP-ul, seria de buletin, adresa de domiciliu și telefonul personal **înainte** de primul commit. Ce ajunge în istoricul Git rămâne accesibil și după ștergere.
+3. Folosește `unelte/adauga_documente.py`, care verifică amprentele și scrie listele.
 4. Rulează `python3 unelte/integritate.py actualizeaza`.
 
 ## Licență
