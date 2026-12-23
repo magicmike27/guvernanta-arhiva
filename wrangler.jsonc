@@ -2,6 +2,9 @@
 {
   "name": "gata-mentenanta",
   "compatibility_date": "2026-12-01",
+  "workers_dev": true,
+  // Fără adrese de previzualizare: fiecare versiune veche ar rămâne publică la adresa ei.
+  "preview_urls": false,
   "assets": {
     "directory": "./site",
     "not_found_handling": "404-page"
