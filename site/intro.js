@@ -77,16 +77,30 @@
     anima(durata, t => { ridicat = de + (tinta - de) * lin(t); deseneaza(repaus() * ridicat); });
   }
 
-  function intra() {
+  /* Cadranul navy vine spre privitor: crește până acoperă ecranul și ajunge atunci la opacitate 0. */
+  function creste() {
+    const spate = $(".intro-spate"), r = spate.getBoundingClientRect();
+    const x = innerWidth / 2 - (r.left + r.width / 2), y = innerHeight / 2 - (r.top + r.height / 2);
+    const scara = Math.max(innerWidth / r.width, innerHeight / r.height);
+    $(".intro-fundal").animate({ opacity: [1, 0] }, { duration: 1100, easing: "ease-in-out", fill: "forwards" });
+    return spate.animate(
+      { transform: ["none", `translate(${x}px,${y}px) scale(${scara})`], opacity: [1, 0] },
+      { duration: 1500, easing: "cubic-bezier(.45,0,.4,1)", fill: "forwards" });
+  }
+
+  function intra(iesire) {
     try { sessionStorage.setItem("introVazut", "1"); } catch {}
+    /* Pagina se așază sub carton înainte de animație, ca să nu tresară la final. */
+    radacina.classList.add("intro-pleaca");
     for (const el of document.querySelectorAll("[data-sub-intro]")) el.inert = false;
-    intro.classList.add("pleaca");
-    setTimeout(() => {
-      radacina.classList.remove("cu-intro");
-      intro.remove();
-      document.removeEventListener("keydown", tasta);
-      if (dinTastatura) $("#pageTitle")?.focus({ preventScroll: true });
-    }, 900);
+    requestAnimationFrame(() => requestAnimationFrame(() => {
+      iesire().finished.finally(() => {
+        radacina.classList.remove("cu-intro", "intro-pleaca");
+        intro.remove();
+        document.removeEventListener("keydown", tasta);
+        if (dinTastatura) $("#pageTitle")?.focus({ preventScroll: true });
+      });
+    }));
   }
 
   function dezlipeste() {
@@ -99,17 +113,19 @@
       deseneaza(de + (la - de) * e, e);
     }, () => {
       fata.style.visibility = "hidden";
+      colt.style.willChange = "transform,opacity";
       /* Foaia s-a desprins de tot: continuă în aceeași direcție și cade. */
       anima(520, t => {
         colt.style.transform = `translate(${-t * w * 0.4}px,${(t * 0.25 + t * t * 0.55) * h}px)`;
         colt.style.opacity = 1 - t * t;
-      }, () => { colt.remove(); setTimeout(intra, 1100); });
+      }, () => { colt.remove(); setTimeout(() => intra(creste), 900); });
     });
   }
 
   function direct() {
     if (pornit) return;
-    pornit = true; cancelAnimationFrame(cadru); intra();
+    pornit = true; cancelAnimationFrame(cadru);
+    intra(() => intro.animate({ opacity: [1, 0] }, { duration: 500, easing: "ease", fill: "forwards" }));
   }
   function tasta(e) { if (e.key === "Escape") { dinTastatura = true; direct(); } }
 
