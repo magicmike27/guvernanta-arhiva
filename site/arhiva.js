@@ -48,6 +48,29 @@
     }).catch(() => { stare.textContent = "Lista nu a putut fi încărcată."; });
   }
 
+  // Butoanele documentelor care nu sunt încă publicate spun asta înainte de click.
+  arhiva.then(({ publicate, companii = [] }) => {
+    const publice = new Set(publicate);
+    const deLaCompanii = new Set(companii.flatMap(d => d.pentru));
+    const caleDocument = url => {
+      const cale = decodeURIComponent(new URL(url, location.href).pathname);
+      return cale.slice(Math.max(0, cale.indexOf("CUI_Documente_Companii_Stat/")));
+    };
+    const marcheaza = () => {
+      for (const buton of document.querySelectorAll("[data-document-url]:not([data-arhiva])")) {
+        const cale = caleDocument(buton.dataset.documentUrl);
+        const stare = publice.has(cale) ? "publicat" : deLaCompanii.has(cale) ? "de la companie" : "în curând";
+        buton.dataset.arhiva = stare;
+        if (stare === "publicat") continue;
+        const actiune = buton.querySelector("em");
+        if (actiune) actiune.textContent = stare;
+        else text(buton, "span", ` · ${stare}`).className = "arhiva-semn";
+      }
+    };
+    marcheaza();
+    new MutationObserver(marcheaza).observe(document.body, { childList: true, subtree: true });
+  }).catch(() => {});
+
   if (typeof openDocument !== "function") return;
   const deschide = openDocument;
   let cerere = 0;
