@@ -4,6 +4,8 @@ Copie independentă a datelor publice de pe guvernanta.gov.ro, platforma despre 
 
 Acesta nu este un site oficial al Guvernului României.
 
+Corecturi și cereri privind datele personale: [gata-mentenanta@proton.me](mailto:gata-mentenanta@proton.me)
+
 **Stadiu:** site-ul și baza de date sunt recuperate din [Wayback Machine](https://web.archive.org/web/20261002083210/https://guvernanta.gov.ro/). Datele despre companii și persoane sunt cele din captura din 2 octombrie 2026 și pot fi depășite. Documentele (CV-uri, contracte de mandat, rapoarte de remunerare) se adaugă în loturi, după verificare; nota din capul site-ului arată câte sunt publicate, iar la celelalte site-ul spune că nu sunt încă în arhivă. Logourile nu mai erau disponibile pe guvernanta.gov.ro, așa că le-am luat de pe site-urile oficiale ale companiilor. Pot diferi de cele folosite de Guvern. Unde lipsește un logo, site-ul arată inițialele companiei.
 
 Față de original, am scos stema și marcajul Guvernului, Google Analytics și Google Fonts, și am adăugat nota de arhivă independentă, cartonul „Gata mentenanța” de la intrare și banda cu semnătura. Baza de date nu a fost modificată.
