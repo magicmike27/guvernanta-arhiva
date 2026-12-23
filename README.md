@@ -45,7 +45,7 @@ Comanda compară fiecare fișier din `site/` și `documente-mari/` cu amprenta l
 ## Documente identice și documente cu date personale mascate
 
 - **Documentele fără date private** se publică identice cu originalul, octet cu octet.
-- **Documentele cu CNP, serie de buletin, adresă de domiciliu sau telefon personal** se publică în copii în care doar aceste date sunt acoperite vizibil. Site-ul afișează la ele mențiunea „Date personale mascate”. Restul conținutului nu se schimbă.
+- **Documentele cu CNP, serie de buletin, adresă de domiciliu, telefon personal sau e-mail personal** se publică în copii în care doar aceste date sunt acoperite vizibil. Site-ul afișează la ele mențiunea „Date personale mascate”. Restul conținutului nu se schimbă.
 - **Documentele cu date deja acoperite în original:** Guvernul sau compania acoperise vizual unele date, dar ele se puteau citi din fișier. În copie am scos doar datele ascunse; pagina arată la fel ca originalul.
 
 `DOCUMENTE.csv` are pentru fiecare starea, data descărcării, amprenta SHA-256 a originalului și amprenta fișierului publicat. La documentele identice, cele două amprente sunt egale. La cele mascate, lista arată tipul de date acoperite, fără valori și fără adresa originalului. Aceeași listă se vede pe pagina `mascate.html` a site-ului.
@@ -59,7 +59,7 @@ Baza de date este în `site/data/registry.json`, iar topul financiar în `site/t
 ## Dacă adaugi date
 
 1. Folosește numai surse publice și trece fiecare fișier în `SURSE.csv`.
-2. Nu modifica documentele, cu o excepție: maschează vizibil CNP-ul, seria de buletin, adresa de domiciliu și telefonul personal și scoate datele rămase sub o acoperire **înainte** de primul commit. Ce ajunge în istoricul Git rămâne accesibil și după ștergere.
+2. Nu modifica documentele, cu o excepție: maschează vizibil CNP-ul, seria de buletin, adresa de domiciliu, telefonul personal și e-mailul personal (nu pe cel de serviciu) și scoate datele rămase sub o acoperire **înainte** de primul commit. Ce ajunge în istoricul Git rămâne accesibil și după ștergere.
 3. Folosește `unelte/adauga_documente.py`, care verifică amprentele și scrie listele.
 4. Rulează `python3 unelte/integritate.py actualizeaza`.
 

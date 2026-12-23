@@ -482,6 +482,14 @@
  ],
  "mascate": [
   {
+   "cale": "CUI_Documente_Companii_Stat/10874881/CV_Vasilica_Grajdan.pdf",
+   "tip_date": [
+    "e-mail personal"
+   ],
+   "sha256_original": "af3c69562dd0d1bc854765c02d3fc8db1c8f8ab91914e189b78c72fee4888404",
+   "sha256_publicat": "569967198566b437f05a98bbbe1b0b50c57b7850dd9ee1103cebc9fca4bd9c92"
+  },
+  {
    "cale": "CUI_Documente_Companii_Stat/10881986/Contract de mandat/AA_CM_Diana_Olivia_Novac_Redacted.pdf",
    "tip_date": [
     "adresă de domiciliu"
@@ -624,10 +632,11 @@
   {
    "cale": "CUI_Documente_Companii_Stat/13554423/CV_Mihail_Dan_Stan.pdf",
    "tip_date": [
+    "e-mail personal",
     "date deja acoperite în original"
    ],
    "sha256_original": "4055424e011e660fa5ba20458e620ad994406a72f1229635eac577d677fc0770",
-   "sha256_publicat": "5d75af8f418659c55a16260a9106db88dcb795034b143de55b8db6f80cbedf2f"
+   "sha256_publicat": "2c6910853c1f0f6fe5b345600fd07e71f5357e3d7edf58153cda6e61c3ee07dd"
   },
   {
    "cale": "CUI_Documente_Companii_Stat/13554423/Contract de mandat/CM_Daniel_Butunoi.pdf",
@@ -669,6 +678,14 @@
    ],
    "sha256_original": "246b4dcf3b67cd3fac6915a01b4753bd9fd6c93d0002839511c5235d8d7e9f6c",
    "sha256_publicat": "9cf5a87c0b81207e25fce3e1767754088929f738bb8e40ad24f0d62aca8afb59"
+  },
+  {
+   "cale": "CUI_Documente_Companii_Stat/14322197/CV_Viorel_Traian_Lascu_Redacted.pdf",
+   "tip_date": [
+    "e-mail personal"
+   ],
+   "sha256_original": "ced0a11b1994f0d885b79614b223c4a1d535b750a028100dec852e0987aa5c53",
+   "sha256_publicat": "b7e12017cc358772154670823b2643a534088d3206271d6e2bc1d18b08000963"
   },
   {
    "cale": "CUI_Documente_Companii_Stat/14325363/CM/CM_Albert_Suleimanov_Redacted.pdf",
@@ -868,10 +885,11 @@
     "CNP",
     "serie de buletin",
     "adresă de domiciliu",
-    "telefon personal"
+    "telefon personal",
+    "e-mail personal"
    ],
    "sha256_original": "c0ae495c9989e729b35bc92edbbb44b1cd01d1bae294600f608bf43cd9dad248",
-   "sha256_publicat": "03e771fdf586b91dca280ab19c2d7539535200e9f4064c53d060b8e49df602f3",
+   "sha256_publicat": "12fd6476ae9143671fd577458f38e79c18bad24924b9aa777765ff3188607d8e",
    "url_sursa": "",
    "mare": false
   },
@@ -882,10 +900,11 @@
    ],
    "tip_date": [
     "telefon personal",
+    "e-mail personal",
     "date deja acoperite în original"
    ],
    "sha256_original": "9e412798785662cd69376cc2c651632a4de833cd5accec5e6051803ee2c090c2",
-   "sha256_publicat": "7c3f605de01aa374aea8bc63122b51dc91358cc85401b583194707aab2330b50",
+   "sha256_publicat": "3514b8722edc9f5760127de85331f008d5b76be6fbe0b52de918aa7cb687c9dd",
    "url_sursa": "",
    "mare": false
   },
@@ -1056,10 +1075,11 @@
     "CUI_Documente_Companii_Stat/14966210/CV_Cristian_Alexandru_Micu_Redacted.pdf"
    ],
    "tip_date": [
-    "telefon personal"
+    "telefon personal",
+    "e-mail personal"
    ],
    "sha256_original": "41d0d54e9893d56e0023651b09559b90d307c15d67f7db9e0a75cffcbd7f2ebc",
-   "sha256_publicat": "3373f46fb2a73475370681fbd38ce492435d0ad3b44caf0f37e857eebf3452a0",
+   "sha256_publicat": "f65f91540a69df32497a9e53e7daa66f802475cb284691a51f68dc7a517b668b",
    "url_sursa": "",
    "mare": false
   },
@@ -1081,10 +1101,11 @@
    ],
    "tip_date": [
     "adresă de domiciliu",
-    "telefon personal"
+    "telefon personal",
+    "e-mail personal"
    ],
    "sha256_original": "884939e9e992ba4b3831ab347f03e1ef1ee5a212b22c6283641ce5e0010c3b0e",
-   "sha256_publicat": "dee865e9a6978673433e48cf0b9ff63536a42f287cf88bbb723647b8e1cf4bc1",
+   "sha256_publicat": "8857b2f73797014d56150b430f4a2cb32ae5d8eea2c79b2396eddd803ae03b32",
    "url_sursa": "",
    "mare": false
   },
@@ -1495,10 +1516,11 @@
    "tip_date": [
     "adresă de domiciliu",
     "telefon personal",
+    "e-mail personal",
     "date deja acoperite în original"
    ],
    "sha256_original": "e942800bf78ebbcf2cfdddde772e007e5edb2e8b405415b43e2938473c97fcb2",
-   "sha256_publicat": "40098a90df1567e20c48aff61bae692b36624d0e958d983c70a19eb67a00248d",
+   "sha256_publicat": "269f71197193f1793353cd84f241c6c8cae338d91c9361f34fabf6868f99ee48",
    "url_sursa": "",
    "mare": false
   },
@@ -1685,10 +1707,12 @@
    "pentru": [
     "CUI_Documente_Companii_Stat/1589983/CV_Claudiu_Saftoiu_Redacted.pdf"
    ],
-   "tip_date": [],
+   "tip_date": [
+    "e-mail personal"
+   ],
    "sha256_original": "4e9a204fee7dcb94e6d32db4e4e791d606f355d31bd3c9eb88bca6d30764c1c4",
-   "sha256_publicat": "4e9a204fee7dcb94e6d32db4e4e791d606f355d31bd3c9eb88bca6d30764c1c4",
-   "url_sursa": "https://edituradp.ro/wp-content/uploads/2026/04/cv-claudiu-saftoiu-director-general.pdf",
+   "sha256_publicat": "4392d2f39fdaf2f1ba5950a34e11e04a2009be61626aa7177e7ce3f6d0d15a76",
+   "url_sursa": "",
    "mare": false
   },
   {
@@ -1963,10 +1987,11 @@
     "CUI_Documente_Companii_Stat/1590120/CV_Dan_Achim_Redacted.pdf"
    ],
    "tip_date": [
+    "e-mail personal",
     "date deja acoperite în original"
    ],
    "sha256_original": "cee003e6e1cb3807899fbf49b582ed32f0500870c0f61c1b9ade46193e0f563f",
-   "sha256_publicat": "8b62444af7836cf0b35c7e9fdde39c21f0ef0dd57fd00735b1d84d164b7d3c87",
+   "sha256_publicat": "1c763f115295e13e0b2fa466cffe898ee17b08eb4065f1334744ae721a551f2c",
    "url_sursa": "",
    "mare": false
   },
@@ -1999,10 +2024,12 @@
    "pentru": [
     "CUI_Documente_Companii_Stat/1590120/CV_Ion_Chisalita_Redacted.pdf"
    ],
-   "tip_date": [],
+   "tip_date": [
+    "e-mail personal"
+   ],
    "sha256_original": "54829ff48cb089c6fb533a4d7f5b3044fff5cb6dec612544b6c980c5951725e3",
-   "sha256_publicat": "54829ff48cb089c6fb533a4d7f5b3044fff5cb6dec612544b6c980c5951725e3",
-   "url_sursa": "https://www.rosilva.ro/files/content/bucuresti/meniu/ca/consiliul_de_administratie/componenta_consiliului_de_administratie/componenta/ChisalitaI.pdf",
+   "sha256_publicat": "57d6f19a598b0777418a98cba230d886b83064072b0adb94416436f1b20032fa",
+   "url_sursa": "",
    "mare": false
   },
   {
@@ -2023,10 +2050,12 @@
    "pentru": [
     "CUI_Documente_Companii_Stat/1590120/CV_Corneliu_Mugurel_Cozmanciuc_Redacted.pdf"
    ],
-   "tip_date": [],
+   "tip_date": [
+    "e-mail personal"
+   ],
    "sha256_original": "12dec4b2cb3bfae26e8b1cb3b867bf811cc5120f83569b1bf5b159cd9be435ae",
-   "sha256_publicat": "12dec4b2cb3bfae26e8b1cb3b867bf811cc5120f83569b1bf5b159cd9be435ae",
-   "url_sursa": "https://www.rosilva.ro/files/content/bucuresti/meniu/ca/consiliul_de_administratie/componenta_consiliului_de_administratie/componenta/CozmanciucM.pdf",
+   "sha256_publicat": "eac0f856547b253b24d98ed73a85708263329152f94bef550ac7619756b4b975",
+   "url_sursa": "",
    "mare": false
   },
   {
@@ -2034,10 +2063,12 @@
    "pentru": [
     "CUI_Documente_Companii_Stat/1590120/CV_Speranta_Georgeta_Ionescu_Redacted.pdf"
    ],
-   "tip_date": [],
+   "tip_date": [
+    "e-mail personal"
+   ],
    "sha256_original": "658772e4528f5c9073f2fb63f90fbfebc077226839e7a023dc8c110b83681b07",
-   "sha256_publicat": "658772e4528f5c9073f2fb63f90fbfebc077226839e7a023dc8c110b83681b07",
-   "url_sursa": "https://www.rosilva.ro/files/content/bucuresti/meniu/ca/consiliul_de_administratie/componenta_consiliului_de_administratie/componenta/IonescuS.pdf",
+   "sha256_publicat": "0263b69fe8faf0f96541199f2a54491a1563c5d7932985df480c280af27a481b",
+   "url_sursa": "",
    "mare": false
   },
   {
@@ -2410,10 +2441,11 @@
    ],
    "tip_date": [
     "adresă de domiciliu",
-    "telefon personal"
+    "telefon personal",
+    "e-mail personal"
    ],
    "sha256_original": "d36ccdfecfd930e9109cd043198a8c08ebdbc72c675a0a3c6642fe5512569bee",
-   "sha256_publicat": "e31a0d4c19c72f1dc0ebe5f3a833d8c68846d976dda2a51a72a4dc603bfd27da",
+   "sha256_publicat": "d452e0e55263309db09c2d280f28c16f3e586882aa16eaa0261aaba8450a48e2",
    "url_sursa": "",
    "mare": false
   },
@@ -2424,10 +2456,11 @@
    ],
    "tip_date": [
     "adresă de domiciliu",
-    "telefon personal"
+    "telefon personal",
+    "e-mail personal"
    ],
    "sha256_original": "bba040c8cfd2d48410d4bd5ed310acde29a5335b62303d5e71a2f5e1e72b8726",
-   "sha256_publicat": "4ebb6e96cb80add596c74e204ca5a6be2fa8461bc142281ee38e0aa1d40893a1",
+   "sha256_publicat": "e9e1b4fe71704524cc95bb73d8eae7aa2f49b991b52a604cc6afb62005bce1e0",
    "url_sursa": "",
    "mare": false
   },
@@ -2438,10 +2471,11 @@
    ],
    "tip_date": [
     "adresă de domiciliu",
-    "telefon personal"
+    "telefon personal",
+    "e-mail personal"
    ],
    "sha256_original": "573a44fb694d03820b186f449efb7c16b54e577d1e8609865d6da0d008ca49b5",
-   "sha256_publicat": "e3ba6b857ed5326964207bd498405a3e1bcffa4dd0085b559df046ec80481e6b",
+   "sha256_publicat": "02829f96f35c5efed705904db3bb2e6f1b40d945a0b3e149ae34ab25554f2b09",
    "url_sursa": "",
    "mare": false
   },
@@ -2633,10 +2667,11 @@
    ],
    "tip_date": [
     "telefon personal",
+    "e-mail personal",
     "date deja acoperite în original"
    ],
    "sha256_original": "29f936d4a4996f8e3e878a4b4c3cae364986c6583a60fc75fcce880b6b13921f",
-   "sha256_publicat": "315f164ce0f59dbc6b557f69857f54fe1286e1e1e8ad33e5944808ac090c2fa7",
+   "sha256_publicat": "f3f99eddaa59f4d2997133d69e42b97bdff2327f9ff2a4caccbf92855a548a23",
    "url_sursa": "",
    "mare": false
   },
@@ -2658,10 +2693,11 @@
    ],
    "tip_date": [
     "telefon personal",
+    "e-mail personal",
     "date deja acoperite în original"
    ],
    "sha256_original": "5003c77db1f353c1ee236595b8093a402ea42167cf652f9ab53020ffd6d3e03f",
-   "sha256_publicat": "f3c8d2e00bb80ee457841f042cae63bc7dfd6064bad37e66da2574033e9574c6",
+   "sha256_publicat": "6c0472d26612c7e25f0329a1a3a76875efd16cff8e9cdf2ace6fa57be8c639d9",
    "url_sursa": "",
    "mare": false
   },
@@ -2791,10 +2827,13 @@
    "pentru": [
     "CUI_Documente_Companii_Stat/1890659/CV_Corneliu_Buzu-redacted.pdf"
    ],
-   "tip_date": [],
+   "tip_date": [
+    "e-mail personal",
+    "date deja acoperite în original"
+   ],
    "sha256_original": "c20903f58c1e64179dce3e0d67284c9642d4352b22c0b5d9cc6087dbf219f9a6",
-   "sha256_publicat": "c20903f58c1e64179dce3e0d67284c9642d4352b22c0b5d9cc6087dbf219f9a6",
-   "url_sursa": "https://mamaialitoral.com/wp-content/uploads/2023/09/Buzu-Corneliu-CV.pdf",
+   "sha256_publicat": "ebd0c69d7c3093065974c2c6ab8b6a6f82a001ed5047a8c9d81c447f92d56ce1",
+   "url_sursa": "",
    "mare": false
   },
   {
@@ -2805,10 +2844,11 @@
    "tip_date": [
     "adresă de domiciliu",
     "telefon personal",
+    "e-mail personal",
     "date deja acoperite în original"
    ],
    "sha256_original": "77552c88d4aaefd29a3f3f4bc4b1228e8771d415c4ecbcb60cbefbf1629115c4",
-   "sha256_publicat": "b208c1a35fe289a762674bba31762b0177b7db0d7f2ca6fa8ad90eea390c12bd",
+   "sha256_publicat": "3ad24f9466ce7da840149d01a80b0db7efdf23e82e332bbdcc4a01b7fa600c3d",
    "url_sursa": "",
    "mare": false
   },
@@ -3346,10 +3386,12 @@
    "pentru": [
     "CUI_Documente_Companii_Stat/2326144/CV_Simona_Smarandache.pdf"
    ],
-   "tip_date": [],
+   "tip_date": [
+    "date deja acoperite în original"
+   ],
    "sha256_original": "b9b33e75524b5699b2aa942de6fbfb86a84ba14fbfa8a4d17807766b96359631",
-   "sha256_publicat": "b9b33e75524b5699b2aa942de6fbfb86a84ba14fbfa8a4d17807766b96359631",
-   "url_sursa": "https://www.acv.ro/wp-content/uploads/2026/01/CV-Smarandache-Simona.pdf",
+   "sha256_publicat": "7bc08d47062b81c8f38c06c60f2ebc6781c46a9fcae6304a8e6637403d041054",
+   "url_sursa": "",
    "mare": false
   },
   {

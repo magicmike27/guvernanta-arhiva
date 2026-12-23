@@ -25,7 +25,7 @@ from integritate import RADACINA, amprenta
 PREFIX = "CUI_Documente_Companii_Stat/"
 MAXIM = 100 * 1024 * 1024  # GitHub refuză fișierele mai mari
 MAXIM_SITE = 25 * 1024 * 1024  # Cloudflare Pages refuză fișierele mai mari
-TIPURI = {"CNP", "serie de buletin", "adresă de domiciliu", "telefon personal",
+TIPURI = {"CNP", "serie de buletin", "adresă de domiciliu", "telefon personal", "e-mail personal",
           "date deja acoperite în original"}  # ascunse vizual de Guvern, dar rămase în fișier
 CAMPURI = ["cale", "stare", "tip_date", "sha256_original", "sha256_publicat", "url_sursa", "data"]
 
