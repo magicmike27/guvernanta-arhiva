@@ -23,3 +23,4 @@
 .document-nota li button{padding:.15rem 0;border:0;background:none;color:inherit;font:inherit;text-align:left;text-decoration:underline;cursor:pointer}
 .arhiva-banda{flex-direction:column;gap:4px}
 .arhiva-semnatura{display:inline-flex;align-items:center;justify-content:center;gap:12px}
+@media(max-width:480px){.arhiva-banda{padding:14px 8px;font-size:13.5px}.arhiva-semnatura{gap:4px}.arhiva-profiluri{gap:0}}
