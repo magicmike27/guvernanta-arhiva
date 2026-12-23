@@ -37,13 +37,16 @@ Comanda compară fiecare fișier din `site/` cu amprenta lui SHA-256 din `SHA256
 
 `SURSE.csv` notează, pentru fiecare fișier de date sau document, adresa de unde a fost luat, data descărcării și modificările făcute.
 
+La publicarea documentelor, `DOCUMENTE.csv` va avea adresa, data descărcării și amprenta SHA-256 a fiecărui original, calculată la descărcare. Oricine poate compara astfel un document din arhivă cu originalul.
+
 Baza de date este în `site/data/registry.json`, iar topul financiar în `site/top_companii.json`.
 
 ## Dacă adaugi date
 
 1. Folosește numai surse publice și trece fiecare fișier în `SURSE.csv`.
-2. Ascunde CNP-urile, adresele de acasă, telefoanele, e-mailurile personale și semnăturile **înainte** de primul commit. Ce ajunge în istoricul Git rămâne accesibil și după ștergere.
-3. Rulează `python3 unelte/integritate.py actualizeaza`.
+2. Nu modifica documentele. Le publicăm octet cu octet, așa cum au fost descărcate, iar textul extras prin OCR stă separat.
+3. Nu urca documente cu CNP, serie de buletin, adresă de domiciliu sau telefon personal. Ce ajunge în istoricul Git rămâne accesibil și după ștergere.
+4. Rulează `python3 unelte/integritate.py actualizeaza`.
 
 ## Licență
 
